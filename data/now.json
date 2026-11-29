@@ -1,63 +1,31 @@
 {
-  "updatedAt": "2026-11-29T02:34:14.893Z",
+  "updatedAt": "2026-11-29T19:29:03.227Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "Rein Me In",
-        "artists": "Sam Fender",
-        "album": "People Watching (Deluxe Edition)",
-        "art": "https://i.scdn.co/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
-        "url": "https://open.spotify.com/track/7MywHtSabWIzoj30WhGdfk",
-        "playedAt": "2026-11-28T21:32:10.715Z"
+        "name": "Let Alone The One You Love",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/3Vd4fHzwS6pBS3muymjiDi",
+        "playedAt": "2026-11-29T16:47:01.769Z"
       },
       {
-        "name": "Boston",
-        "artists": "STELLA LEFTY",
-        "album": "Long Way Home",
-        "art": "https://i.scdn.co/image/ab67616d00001e027b6c2112750367e20464b6b7",
-        "url": "https://open.spotify.com/track/2QihEF7BIfPCJjkB0c4Rrv",
-        "playedAt": "2026-11-28T21:18:14.255Z"
+        "name": "Baby Steps",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P",
+        "playedAt": "2026-11-29T16:43:55.263Z"
       },
       {
-        "name": "Stop The Wedding!",
-        "artists": "Ashe",
-        "album": "The Girl Of Your Dreams",
-        "art": "https://i.scdn.co/image/ab67616d00001e02efe09b635b15763133198101",
-        "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
-        "playedAt": "2026-11-28T21:15:22.848Z"
-      },
-      {
-        "name": "Never Getting Laid",
-        "artists": "Sabrina Carpenter",
-        "album": "Man’s Best Friend",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b1863bf95557ea7f357c4947",
-        "url": "https://open.spotify.com/track/1PdUyYYw9sGU0yhLrpeHKt",
-        "playedAt": "2026-11-28T16:24:30.968Z"
-      },
-      {
-        "name": "stupid song",
-        "artists": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
-        "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
-        "playedAt": "2026-11-28T16:21:02.264Z"
-      },
-      {
-        "name": "My Body Isn't Ready",
-        "artists": "sombr",
-        "album": "My Body Isn't Ready",
-        "art": "https://i.scdn.co/image/ab67616d00001e0255615e9242bd96706c68a743",
-        "url": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
-        "playedAt": "2026-11-28T16:17:32.061Z"
-      },
-      {
-        "name": "Good Reason",
-        "artists": "Gracie Abrams",
-        "album": "Daughter from Hell",
-        "art": "https://i.scdn.co/image/ab67616d00001e0299bc33b47a0a67fd50783055",
-        "url": "https://open.spotify.com/track/11GUkH18CKNFLKCHORkceJ",
-        "playedAt": "2026-11-28T16:13:54.257Z"
+        "name": "Dive",
+        "artists": "Olivia Dean",
+        "album": "Messy",
+        "art": "https://i.scdn.co/image/ab67616d00001e02cac9b52107643faf13a7587b",
+        "url": "https://open.spotify.com/track/36vmaZyO0iAE6FZ7287fg2",
+        "playedAt": "2026-11-29T16:40:37.787Z"
       },
       {
         "name": "The Hardest Part",
@@ -65,7 +33,39 @@
         "album": "Messy",
         "art": "https://i.scdn.co/image/ab67616d00001e02cac9b52107643faf13a7587b",
         "url": "https://open.spotify.com/track/3cPoiK69oQ1SdbB2j2ulGm",
-        "playedAt": "2026-11-28T16:09:45.593Z"
+        "playedAt": "2026-11-29T16:37:16.484Z"
+      },
+      {
+        "name": "Nice To Each Other",
+        "artists": "Olivia Dean",
+        "album": "Nice To Each Other",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
+        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l",
+        "playedAt": "2026-11-29T16:34:19.978Z"
+      },
+      {
+        "name": "A Couple Minutes",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
+        "playedAt": "2026-11-29T16:30:50.448Z"
+      },
+      {
+        "name": "Rein Me In (with Olivia Dean)",
+        "artists": "Sam Fender, Olivia Dean",
+        "album": "People Watching (Deluxe Edition)",
+        "art": "https://i.scdn.co/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
+        "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
+        "playedAt": "2026-11-29T16:27:17.968Z"
+      },
+      {
+        "name": "Linger - SiriusXM Session",
+        "artists": "Royel Otis",
+        "album": "Linger / Heading For The Door (Sirius XM Session)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02ccaa2ab01efad107f3952454",
+        "url": "https://open.spotify.com/track/2dono2Koz7DEvGwxUsmMLq",
+        "playedAt": "2026-11-29T16:21:03.256Z"
       }
     ],
     "top": [
