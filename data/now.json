@@ -1,74 +1,81 @@
 {
-  "updatedAt": "2026-11-29T19:29:03.227Z",
+  "updatedAt": "2026-12-01T15:07:52.577Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "Let Alone The One You Love",
+        "name": "Fall Again",
+        "artists": "Olivia Dean",
+        "album": "Growth",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a67c5c1aa5192977c669a736",
+        "url": "https://open.spotify.com/track/5zj2SeupnlWgrRnyMJOwT2",
+        "playedAt": "2026-12-01T13:24:06.359Z"
+      },
+      {
+        "name": "Loved by You",
+        "artists": "KIRBY",
+        "album": "Loved by You",
+        "art": "https://i.scdn.co/image/ab67616d00001e020a00215cf0256e1d75a6c451",
+        "url": "https://open.spotify.com/track/5bYOsPMgWyQc94vtLz92ZH",
+        "playedAt": "2026-12-01T13:21:14.859Z"
+      },
+      {
+        "name": "undressed",
+        "artists": "sombr",
+        "album": "I Barely Know Her",
+        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
+        "url": "https://open.spotify.com/track/0TFTAtCYhp2tQ9KcJIZb55",
+        "playedAt": "2026-12-01T13:16:58.350Z"
+      },
+      {
+        "name": "ghostin",
+        "artists": "Ariana Grande",
+        "album": "thank u, next",
+        "art": "https://i.scdn.co/image/ab67616d00001e0279826f235cf8bc00256db3a6",
+        "url": "https://open.spotify.com/track/4lD7gHKF1e8Y9stQuVezZB",
+        "playedAt": "2026-12-01T13:13:55.753Z"
+      },
+      {
+        "name": "Anyways, I Love You",
+        "artists": "Wild Rivers",
+        "album": "Never Better",
+        "art": "https://i.scdn.co/image/ab67616d00001e02fc1e893ba1ca37eb84e572c2",
+        "url": "https://open.spotify.com/track/6VnosvUghW97WXBPTWHDet",
+        "playedAt": "2026-12-01T13:09:23.882Z"
+      },
+      {
+        "name": "I Love You, I'm Sorry",
+        "artists": "Gracie Abrams",
+        "album": "The Secret of Us",
+        "art": "https://i.scdn.co/image/ab67616d00001e026e2101520787791370f4a96b",
+        "url": "https://open.spotify.com/track/51rfRCiUSvxXlCSCfIztBy",
+        "playedAt": "2026-12-01T13:05:37.002Z"
+      },
+      {
+        "name": "DAISIES",
+        "artists": "Justin Bieber",
+        "album": "SWAG",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
+        "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
+        "playedAt": "2026-12-01T13:02:59.366Z"
+      },
+      {
+        "name": "So Easy (To Fall In Love)",
         "artists": "Olivia Dean",
         "album": "The Art of Loving",
         "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/3Vd4fHzwS6pBS3muymjiDi",
-        "playedAt": "2026-11-29T16:47:01.769Z"
-      },
-      {
-        "name": "Baby Steps",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P",
-        "playedAt": "2026-11-29T16:43:55.263Z"
-      },
-      {
-        "name": "Dive",
-        "artists": "Olivia Dean",
-        "album": "Messy",
-        "art": "https://i.scdn.co/image/ab67616d00001e02cac9b52107643faf13a7587b",
-        "url": "https://open.spotify.com/track/36vmaZyO0iAE6FZ7287fg2",
-        "playedAt": "2026-11-29T16:40:37.787Z"
-      },
-      {
-        "name": "The Hardest Part",
-        "artists": "Olivia Dean",
-        "album": "Messy",
-        "art": "https://i.scdn.co/image/ab67616d00001e02cac9b52107643faf13a7587b",
-        "url": "https://open.spotify.com/track/3cPoiK69oQ1SdbB2j2ulGm",
-        "playedAt": "2026-11-29T16:37:16.484Z"
-      },
-      {
-        "name": "Nice To Each Other",
-        "artists": "Olivia Dean",
-        "album": "Nice To Each Other",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
-        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l",
-        "playedAt": "2026-11-29T16:34:19.978Z"
-      },
+        "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
+        "playedAt": "2026-12-01T13:00:02.402Z"
+      }
+    ],
+    "top": [
       {
         "name": "A Couple Minutes",
         "artists": "Olivia Dean",
         "album": "The Art of Loving",
         "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
-        "playedAt": "2026-11-29T16:30:50.448Z"
+        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
       },
-      {
-        "name": "Rein Me In (with Olivia Dean)",
-        "artists": "Sam Fender, Olivia Dean",
-        "album": "People Watching (Deluxe Edition)",
-        "art": "https://i.scdn.co/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
-        "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
-        "playedAt": "2026-11-29T16:27:17.968Z"
-      },
-      {
-        "name": "Linger - SiriusXM Session",
-        "artists": "Royel Otis",
-        "album": "Linger / Heading For The Door (Sirius XM Session)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02ccaa2ab01efad107f3952454",
-        "url": "https://open.spotify.com/track/2dono2Koz7DEvGwxUsmMLq",
-        "playedAt": "2026-11-29T16:21:03.256Z"
-      }
-    ],
-    "top": [
       {
         "name": "Leader Of The Landslide",
         "artists": "The Lumineers",
@@ -105,34 +112,27 @@
         "url": "https://open.spotify.com/track/6FRo3Zj550jo20vJzhH5UC"
       },
       {
+        "name": "Rein Me In (with Olivia Dean)",
+        "artists": "Sam Fender, Olivia Dean",
+        "album": "People Watching (Deluxe Edition)",
+        "art": "https://i.scdn.co/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
+        "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV"
+      },
+      {
         "name": "Coming Up Roses",
         "artists": "Harry Styles",
         "album": "Kiss All The Time. Disco, Occasionally.",
         "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
         "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"
-      },
-      {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
-      },
-      {
-        "name": "Beyond",
-        "artists": "Leon Bridges",
-        "album": "Good Thing",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d8ba7edac14684336ba0f507",
-        "url": "https://open.spotify.com/track/1Omt5bfz1tZUCqd26HxbS0"
       }
     ],
     "genres": [
       "Pop",
-      "Rock",
       "Alternative Rock",
+      "Rock",
       "Pop Rock",
       "Indie Rock",
-      "Folk Pop"
+      "Pop Punk"
     ]
   },
   "letterboxd": {
