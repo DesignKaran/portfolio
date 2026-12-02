@@ -1,138 +1,81 @@
 {
-  "updatedAt": "2026-12-01T15:07:52.577Z",
+  "updatedAt": "2026-12-02T13:11:22.977Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "Fall Again",
+        "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+        "artists": "Black Sabbath",
+        "album": "Paranoid (Remaster)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
+        "playedAt": "2026-12-02T13:03:38.616Z"
+      },
+      {
+        "name": "Man I Need",
         "artists": "Olivia Dean",
-        "album": "Growth",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a67c5c1aa5192977c669a736",
-        "url": "https://open.spotify.com/track/5zj2SeupnlWgrRnyMJOwT2",
-        "playedAt": "2026-12-01T13:24:06.359Z"
+        "album": "Man I Need",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
+        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+        "playedAt": "2026-12-02T04:21:19.015Z"
       },
       {
-        "name": "Loved by You",
-        "artists": "KIRBY",
-        "album": "Loved by You",
-        "art": "https://i.scdn.co/image/ab67616d00001e020a00215cf0256e1d75a6c451",
-        "url": "https://open.spotify.com/track/5bYOsPMgWyQc94vtLz92ZH",
-        "playedAt": "2026-12-01T13:21:14.859Z"
-      },
-      {
-        "name": "undressed",
-        "artists": "sombr",
-        "album": "I Barely Know Her",
-        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
-        "url": "https://open.spotify.com/track/0TFTAtCYhp2tQ9KcJIZb55",
-        "playedAt": "2026-12-01T13:16:58.350Z"
-      },
-      {
-        "name": "ghostin",
-        "artists": "Ariana Grande",
-        "album": "thank u, next",
-        "art": "https://i.scdn.co/image/ab67616d00001e0279826f235cf8bc00256db3a6",
-        "url": "https://open.spotify.com/track/4lD7gHKF1e8Y9stQuVezZB",
-        "playedAt": "2026-12-01T13:13:55.753Z"
-      },
-      {
-        "name": "Anyways, I Love You",
-        "artists": "Wild Rivers",
-        "album": "Never Better",
-        "art": "https://i.scdn.co/image/ab67616d00001e02fc1e893ba1ca37eb84e572c2",
-        "url": "https://open.spotify.com/track/6VnosvUghW97WXBPTWHDet",
-        "playedAt": "2026-12-01T13:09:23.882Z"
-      },
-      {
-        "name": "I Love You, I'm Sorry",
-        "artists": "Gracie Abrams",
-        "album": "The Secret of Us",
-        "art": "https://i.scdn.co/image/ab67616d00001e026e2101520787791370f4a96b",
-        "url": "https://open.spotify.com/track/51rfRCiUSvxXlCSCfIztBy",
-        "playedAt": "2026-12-01T13:05:37.002Z"
-      },
-      {
-        "name": "DAISIES",
-        "artists": "Justin Bieber",
-        "album": "SWAG",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-        "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-        "playedAt": "2026-12-01T13:02:59.366Z"
-      },
-      {
-        "name": "So Easy (To Fall In Love)",
+        "name": "Nice To Each Other",
         "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
-        "playedAt": "2026-12-01T13:00:02.402Z"
-      }
-    ],
-    "top": [
-      {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
+        "album": "Nice To Each Other",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
+        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l",
+        "playedAt": "2026-12-02T02:15:01.637Z"
       },
       {
         "name": "Leader Of The Landslide",
         "artists": "The Lumineers",
         "album": "III",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a0597558ceea871c35de00ab",
-        "url": "https://open.spotify.com/track/1GobnJwog1V9M7UsITz8u5"
+        "art": "https://i.scdn.co/image/ab67616d00001e02b2c968addfb1c26ab117877a",
+        "url": "https://open.spotify.com/track/6hsJk3xqDGDHb9brnKysNw",
+        "playedAt": "2026-12-02T02:04:39.866Z"
       },
       {
-        "name": "sweetener",
-        "artists": "Ariana Grande",
-        "album": "Sweetener",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
-        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
+        "name": "Scherzo in F Minor - Strings",
+        "artists": "Nicholas Britell",
+        "album": "Succession: Season 3 (HBO Original Series Soundtrack)",
+        "art": "https://i.scdn.co/image/ab67616d00001e026d40664403c68c903e59c4f8",
+        "url": "https://open.spotify.com/track/681Q0ngEIOMctYw2I5qd3m",
+        "playedAt": "2026-12-02T01:57:19.050Z"
       },
       {
-        "name": "Soft Spot",
-        "artists": "keshi",
-        "album": "Requiem",
-        "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
-        "url": "https://open.spotify.com/track/2aL4lMGhWdPpyPL6COPou7"
-      },
-      {
-        "name": "Sleep On The Floor",
+        "name": "A.M. RADIO",
         "artists": "The Lumineers",
-        "album": "Cleopatra",
-        "art": "https://i.scdn.co/image/ab67616d00001e0221b550b66cf1391c6642088c",
-        "url": "https://open.spotify.com/track/4RvW5ggYKC7bCDX4UUSSDc"
+        "album": "BRIGHTSIDE",
+        "art": "https://i.scdn.co/image/ab67616d00001e0237ff1d816fca4dec18be406b",
+        "url": "https://open.spotify.com/track/32mcz82FOIucA49qkynFVB",
+        "playedAt": "2026-12-02T01:56:34.059Z"
       },
       {
-        "name": "Patience",
+        "name": "Slow It Down",
         "artists": "The Lumineers",
-        "album": "Cleopatra",
-        "art": "https://i.scdn.co/image/ab67616d00001e0221b550b66cf1391c6642088c",
-        "url": "https://open.spotify.com/track/6FRo3Zj550jo20vJzhH5UC"
+        "album": "The Lumineers",
+        "art": "https://i.scdn.co/image/ab67616d00001e02f350c13195ce048876b5fea4",
+        "url": "https://open.spotify.com/track/4OEtHWJffG6hwDsFjvnv9q",
+        "playedAt": "2026-12-02T01:52:36.939Z"
       },
       {
-        "name": "Rein Me In (with Olivia Dean)",
-        "artists": "Sam Fender, Olivia Dean",
-        "album": "People Watching (Deluxe Edition)",
-        "art": "https://i.scdn.co/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
-        "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV"
-      },
-      {
-        "name": "Coming Up Roses",
-        "artists": "Harry Styles",
-        "album": "Kiss All The Time. Disco, Occasionally.",
-        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
-        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"
+        "name": "Strawberries & Cigarettes",
+        "artists": "Troye Sivan",
+        "album": "Strawberries & Cigarettes",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c9eb4c87e1d7f5353908b712",
+        "url": "https://open.spotify.com/track/3afkJSKX0EAMsJXTZnDXXJ",
+        "playedAt": "2026-12-02T01:47:30.032Z"
       }
     ],
+    "top": [],
     "genres": [
       "Pop",
       "Alternative Rock",
       "Rock",
       "Pop Rock",
-      "Indie Rock",
-      "Pop Punk"
+      "Folk Pop",
+      "Indie Rock"
     ]
   },
   "letterboxd": {
