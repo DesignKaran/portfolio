@@ -1,71 +1,71 @@
 {
-  "updatedAt": "2026-12-05T17:43:15.235Z",
+  "updatedAt": "2026-12-05T23:47:11.815Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "Landslide",
-        "artists": "Fleetwood Mac",
-        "album": "Fleetwood Mac",
-        "art": "https://i.scdn.co/image/ab67616d00001e024fb043195e8d07e72edc7226",
-        "url": "https://open.spotify.com/track/5ihS6UUlyQAfmp48eSkxuQ",
-        "playedAt": "2026-12-05T15:00:10.735Z"
+        "name": "NOBODY'S GIRL",
+        "artists": "Tate McRae",
+        "album": "SO CLOSE TO WHAT??? (deluxe)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02177ea3a7cc03eeb677eebdc4",
+        "url": "https://open.spotify.com/track/3B2ZpJeewPvhAkjXtTkdtJ",
+        "playedAt": "2026-12-05T22:45:32.893Z"
       },
       {
-        "name": "The Reason",
-        "artists": "Hoobastank",
-        "album": "Best Of",
-        "art": "https://i.scdn.co/image/ab67616d00001e0284366df7e9b8adcb2ccf71e5",
-        "url": "https://open.spotify.com/track/58AwxWLaRHn2lTqqH9dLkU",
-        "playedAt": "2026-12-05T14:57:44.542Z"
+        "name": "Backwards",
+        "artists": "Jonas Brothers",
+        "album": "Greetings From Your Hometown",
+        "art": "https://i.scdn.co/image/ab67616d00001e027b65cfeb8531165690538f0f",
+        "url": "https://open.spotify.com/track/4sUreUOAY8aJEGxqPwIWI9",
+        "playedAt": "2026-12-05T22:42:44.308Z"
       },
       {
-        "name": "Complicated",
-        "artists": "Avril Lavigne",
-        "album": "Let Go",
-        "art": "https://i.scdn.co/image/ab67616d00001e02f7ec724fbf97a30869d06240",
-        "url": "https://open.spotify.com/track/5xEM5hIgJ1jjgcEBfpkt2F",
-        "playedAt": "2026-12-05T14:53:51.331Z"
+        "name": "Changes",
+        "artists": "Charlie Puth",
+        "album": "Whatever's Clever!",
+        "art": "https://i.scdn.co/image/ab67616d00001e02391d8b7f4d327cb0ec4f0aef",
+        "url": "https://open.spotify.com/track/1gNy7vNnelYFoTbOccnXI2",
+        "playedAt": "2026-12-05T22:39:43.424Z"
       },
       {
-        "name": "Something Inbetween",
+        "name": "Dancer",
+        "artists": "Claire Rosinkranz",
+        "album": "My Lover",
+        "art": "https://i.scdn.co/image/ab67616d00001e022b489f8ce6ec3f5a62251b44",
+        "url": "https://open.spotify.com/track/4fa3TnbMnFIhJfAAtCDkf0",
+        "playedAt": "2026-12-05T22:36:38.836Z"
+      },
+      {
+        "name": "On My Soul",
+        "artists": "Bruno Mars",
+        "album": "The Romantic",
+        "art": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
+        "url": "https://open.spotify.com/track/4i4BVY2JiH4mDSLIBdNGKD",
+        "playedAt": "2026-12-05T22:33:38.236Z"
+      },
+      {
+        "name": "Close Up",
         "artists": "Olivia Dean",
         "album": "The Art of Loving",
         "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/28HadeGsalBfbVfMEkCcF7",
-        "playedAt": "2026-12-05T00:32:33.750Z"
+        "url": "https://open.spotify.com/track/15yaPgTazHHemSnHYYl8HO",
+        "playedAt": "2026-12-05T22:30:42.933Z"
       },
       {
-        "name": "Man I Need (Live) – Spotify Live Room",
-        "artists": "Olivia Dean",
-        "album": "Olivia Dean - Spotify Live Room",
-        "art": "https://i.scdn.co/image/ab67616d00001e0283a8582a02ba58639b3fce04",
-        "url": "https://open.spotify.com/track/3yYuSzBhxR4kd4CNtfyHN7",
-        "playedAt": "2026-12-05T00:30:01.220Z"
+        "name": "SPEED DEMON",
+        "artists": "Justin Bieber",
+        "album": "SWAG LIVE FROM COACHELLA (Weekend I)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02cd94f516227c9a79df614af3",
+        "url": "https://open.spotify.com/track/47qjplCUKeyBeAe4nVKhEi",
+        "playedAt": "2026-12-05T22:05:38.357Z"
       },
       {
-        "name": "UFO",
-        "artists": "Olivia Dean",
-        "album": "Messy",
-        "art": "https://i.scdn.co/image/ab67616d00001e02cac9b52107643faf13a7587b",
-        "url": "https://open.spotify.com/track/60Chx5sZxkUrADNOKaRU7h",
-        "playedAt": "2026-12-05T00:26:56.730Z"
-      },
-      {
-        "name": "Touching Toes",
-        "artists": "Olivia Dean",
-        "album": "Touching Toes",
-        "art": "https://i.scdn.co/image/ab67616d00001e0285a760bb9d23158e967b8544",
-        "url": "https://open.spotify.com/track/5qnVigvU1R795fr1HOSXzY",
-        "playedAt": "2026-12-05T00:24:22.054Z"
-      },
-      {
-        "name": "I've Seen It",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/6tHVEMyRfxGgQuXRzl2yOF",
-        "playedAt": "2026-12-05T00:22:09.599Z"
+        "name": "Nobody’s Son",
+        "artists": "Sabrina Carpenter",
+        "album": "Man’s Best Friend",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b1863bf95557ea7f357c4947",
+        "url": "https://open.spotify.com/track/4SRShYMtFIGgnOU7iBicMH",
+        "playedAt": "2026-12-05T22:02:06.347Z"
       }
     ],
     "top": [
