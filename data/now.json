@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-05T23:47:11.815Z",
+  "updatedAt": "2026-12-06T05:39:33.850Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "This Town",
+        "artists": "Niall Horan",
+        "album": "Flicker (Deluxe)",
+        "art": "https://i.scdn.co/image/ab67616d00001e025bac234d5511248b248caf36",
+        "url": "https://open.spotify.com/track/0qvzXomUDJVaUboy2wMfiS",
+        "playedAt": "2026-12-06T02:27:21.488Z"
+      },
+      {
+        "name": "Cross My Mind",
+        "artists": "Olivia Dean",
+        "album": "Growth",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a67c5c1aa5192977c669a736",
+        "url": "https://open.spotify.com/track/6TKMXuPoDlPZYEkpS5CMB7",
+        "playedAt": "2026-12-06T02:15:35.467Z"
+      },
+      {
+        "name": "Sleep On The Floor",
+        "artists": "The Lumineers",
+        "album": "Cleopatra",
+        "art": "https://i.scdn.co/image/ab67616d00001e0221b550b66cf1391c6642088c",
+        "url": "https://open.spotify.com/track/4RvW5ggYKC7bCDX4UUSSDc",
+        "playedAt": "2026-12-06T02:14:39.261Z"
+      },
+      {
+        "name": "Mirrors",
+        "artists": "Justin Timberlake",
+        "album": "The 20/20 Experience (Deluxe Version)",
+        "art": "https://i.scdn.co/image/ab67616d00001e0256d5fb0cc9cec001d8ae0c8c",
+        "url": "https://open.spotify.com/track/4rHZZAmHpZrA3iH5zx8frV",
+        "playedAt": "2026-12-06T02:11:06.864Z"
+      },
+      {
+        "name": "Someone New",
+        "artists": "Hozier",
+        "album": "Hozier (Expanded Edition)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02bd5c6f1a9461fc68c5dc1623",
+        "url": "https://open.spotify.com/track/2DNXgvkyv35vTWvdgjs7qn",
+        "playedAt": "2026-12-06T02:03:00.711Z"
+      },
+      {
+        "name": "Blue Moon",
+        "artists": "Zara Larsson",
+        "album": "Midnight Sun",
+        "art": "https://i.scdn.co/image/ab67616d00001e027657f9028ea8bb2c18dca99f",
+        "url": "https://open.spotify.com/track/2yASo8VKTM1Xpj9Wi5I0Fj",
+        "playedAt": "2026-12-06T01:59:17.459Z"
+      },
+      {
+        "name": "kiss me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw",
+        "playedAt": "2026-12-06T01:56:14.859Z"
+      },
       {
         "name": "NOBODY'S GIRL",
         "artists": "Tate McRae",
@@ -10,62 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02177ea3a7cc03eeb677eebdc4",
         "url": "https://open.spotify.com/track/3B2ZpJeewPvhAkjXtTkdtJ",
         "playedAt": "2026-12-05T22:45:32.893Z"
-      },
-      {
-        "name": "Backwards",
-        "artists": "Jonas Brothers",
-        "album": "Greetings From Your Hometown",
-        "art": "https://i.scdn.co/image/ab67616d00001e027b65cfeb8531165690538f0f",
-        "url": "https://open.spotify.com/track/4sUreUOAY8aJEGxqPwIWI9",
-        "playedAt": "2026-12-05T22:42:44.308Z"
-      },
-      {
-        "name": "Changes",
-        "artists": "Charlie Puth",
-        "album": "Whatever's Clever!",
-        "art": "https://i.scdn.co/image/ab67616d00001e02391d8b7f4d327cb0ec4f0aef",
-        "url": "https://open.spotify.com/track/1gNy7vNnelYFoTbOccnXI2",
-        "playedAt": "2026-12-05T22:39:43.424Z"
-      },
-      {
-        "name": "Dancer",
-        "artists": "Claire Rosinkranz",
-        "album": "My Lover",
-        "art": "https://i.scdn.co/image/ab67616d00001e022b489f8ce6ec3f5a62251b44",
-        "url": "https://open.spotify.com/track/4fa3TnbMnFIhJfAAtCDkf0",
-        "playedAt": "2026-12-05T22:36:38.836Z"
-      },
-      {
-        "name": "On My Soul",
-        "artists": "Bruno Mars",
-        "album": "The Romantic",
-        "art": "https://i.scdn.co/image/ab67616d00001e023eb8dc748f7efb1470f74395",
-        "url": "https://open.spotify.com/track/4i4BVY2JiH4mDSLIBdNGKD",
-        "playedAt": "2026-12-05T22:33:38.236Z"
-      },
-      {
-        "name": "Close Up",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/15yaPgTazHHemSnHYYl8HO",
-        "playedAt": "2026-12-05T22:30:42.933Z"
-      },
-      {
-        "name": "SPEED DEMON",
-        "artists": "Justin Bieber",
-        "album": "SWAG LIVE FROM COACHELLA (Weekend I)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02cd94f516227c9a79df614af3",
-        "url": "https://open.spotify.com/track/47qjplCUKeyBeAe4nVKhEi",
-        "playedAt": "2026-12-05T22:05:38.357Z"
-      },
-      {
-        "name": "Nobody’s Son",
-        "artists": "Sabrina Carpenter",
-        "album": "Man’s Best Friend",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b1863bf95557ea7f357c4947",
-        "url": "https://open.spotify.com/track/4SRShYMtFIGgnOU7iBicMH",
-        "playedAt": "2026-12-05T22:02:06.347Z"
       }
     ],
     "top": [
