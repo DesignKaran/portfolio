@@ -1,71 +1,71 @@
 {
-  "updatedAt": "2026-12-07T03:43:05.861Z",
+  "updatedAt": "2026-12-07T14:38:07.200Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "A Couple Minutes",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
+        "playedAt": "2026-12-07T13:38:53.765Z"
+      },
+      {
+        "name": "Great Expectation",
+        "artists": "SIENNA SPIRO",
+        "album": "Visitor",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b09eea420767969b6729962b",
+        "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+        "playedAt": "2026-12-07T13:35:21.264Z"
+      },
+      {
+        "name": "the cure",
+        "artists": "Olivia Rodrigo",
+        "album": "you seem pretty sad for a girl so in love",
+        "art": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+        "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
+        "playedAt": "2026-12-07T13:32:26.864Z"
+      },
+      {
+        "name": "12 to 12",
+        "artists": "sombr",
+        "album": "I Barely Know Her",
+        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
+        "url": "https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W",
+        "playedAt": "2026-12-07T13:27:29.270Z"
+      },
+      {
+        "name": "Ain't In LA",
+        "artists": "ADÉLA",
+        "album": "PRIMA",
+        "art": "https://i.scdn.co/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
+        "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+        "playedAt": "2026-12-07T13:23:25.907Z"
+      },
+      {
+        "name": "Coming Up Roses",
+        "artists": "Harry Styles",
+        "album": "Kiss All The Time. Disco, Occasionally.",
+        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
+        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+        "playedAt": "2026-12-07T13:20:20.458Z"
+      },
       {
         "name": "stupid song",
         "artists": "Olivia Rodrigo",
         "album": "you seem pretty sad for a girl so in love",
         "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
         "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
-        "playedAt": "2026-12-07T00:32:05.803Z"
+        "playedAt": "2026-12-07T13:13:29.757Z"
       },
       {
-        "name": "Less than a Lover",
-        "artists": "JENNIE",
-        "album": "Less than a Lover",
-        "art": "https://i.scdn.co/image/ab67616d00001e021568796289f10031724bc780",
-        "url": "https://open.spotify.com/track/19UnXjpLshSLobPspdyxlD",
-        "playedAt": "2026-12-06T21:58:42.369Z"
-      },
-      {
-        "name": "I'm The Man",
-        "artists": "ADÉLA",
-        "album": "PRIMA",
-        "art": "https://i.scdn.co/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
-        "url": "https://open.spotify.com/track/3XcBnNDlch48NLxfPTl4ju",
-        "playedAt": "2026-12-06T21:56:16.242Z"
-      },
-      {
-        "name": "oh yeah?",
-        "artists": "Steve Lacy",
-        "album": "Oh yeah?",
-        "art": "https://i.scdn.co/image/ab67616d00001e024ea9ba86cd9506a004bab042",
-        "url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8",
-        "playedAt": "2026-12-06T21:49:41.001Z"
-      },
-      {
-        "name": "Man I Need",
-        "artists": "Olivia Dean",
-        "album": "Man I Need",
-        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
-        "playedAt": "2026-12-06T21:46:49.903Z"
-      },
-      {
-        "name": "Manchild",
-        "artists": "Sabrina Carpenter",
-        "album": "Man’s Best Friend",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b1863bf95557ea7f357c4947",
-        "url": "https://open.spotify.com/track/2BwO5K8Q7EPAJSGze3AAh9",
-        "playedAt": "2026-12-06T21:43:45.299Z"
-      },
-      {
-        "name": "honeybee",
-        "artists": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
-        "url": "https://open.spotify.com/track/4kX7xkopoXZCfE1D6fNwl2",
-        "playedAt": "2026-12-06T21:40:11.196Z"
-      },
-      {
-        "name": "bad thing (bunny hop)",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
-        "playedAt": "2026-12-06T21:35:17.887Z"
+        "name": "November Rain",
+        "artists": "Guns N' Roses",
+        "album": "Use Your Illusion I",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873",
+        "url": "https://open.spotify.com/track/3YRCqOhFifThpSRFJ1VWFM",
+        "playedAt": "2026-12-07T05:58:49.548Z"
       }
     ],
     "top": [
