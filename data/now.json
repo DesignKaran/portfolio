@@ -1,23 +1,39 @@
 {
-  "updatedAt": "2026-12-08T03:58:01.507Z",
+  "updatedAt": "2026-12-08T15:16:41.066Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "Patience",
-        "artists": "The Lumineers",
-        "album": "Cleopatra",
-        "art": "https://i.scdn.co/image/ab67616d00001e0221b550b66cf1391c6642088c",
-        "url": "https://open.spotify.com/track/6FRo3Zj550jo20vJzhH5UC",
-        "playedAt": "2026-12-07T21:32:58.894Z"
+        "name": "positions",
+        "artists": "Ariana Grande",
+        "album": "Positions",
+        "art": "https://i.scdn.co/image/ab67616d00001e0255b8f4c3458e256eca14f18f",
+        "url": "https://open.spotify.com/track/35mvY5S1H3J2QZyna3TFe0",
+        "playedAt": "2026-12-08T13:17:49.910Z"
       },
       {
-        "name": "Love Me Harder",
-        "artists": "Ariana Grande, The Weeknd",
-        "album": "My Everything (Deluxe)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02deec12a28d1e336c5052e9aa",
-        "url": "https://open.spotify.com/track/5J4ZkQpzMUFojo1CtAZYpn",
-        "playedAt": "2026-12-07T21:20:16.571Z"
+        "name": "stay",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY",
+        "playedAt": "2026-12-08T13:14:57.106Z"
+      },
+      {
+        "name": "petal",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e",
+        "playedAt": "2026-12-08T13:12:28.704Z"
+      },
+      {
+        "name": "intro (end of the world)",
+        "artists": "Ariana Grande",
+        "album": "eternal sunshine",
+        "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
+        "url": "https://open.spotify.com/track/2o1pb13quMReXZqE7jWsgq",
+        "playedAt": "2026-12-08T13:09:23.940Z"
       },
       {
         "name": "we can't be friends (wait for your love)",
@@ -25,7 +41,7 @@
         "album": "eternal sunshine",
         "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
         "url": "https://open.spotify.com/track/51ZQ1vr10ffzbwIjDCwqm4",
-        "playedAt": "2026-12-07T21:16:19.910Z"
+        "playedAt": "2026-12-08T13:07:51.045Z"
       },
       {
         "name": "Into You",
@@ -33,7 +49,7 @@
         "album": "Dangerous Woman",
         "art": "https://i.scdn.co/image/ab67616d00001e02628d506d5bddb09099db242c",
         "url": "https://open.spotify.com/track/63y6xWR4gXz7bnUGOk8iI6",
-        "playedAt": "2026-12-07T21:12:30.813Z"
+        "playedAt": "2026-12-08T13:04:01.897Z"
       },
       {
         "name": "hate that i made you love me",
@@ -41,34 +57,75 @@
         "album": "petal",
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
-        "playedAt": "2026-12-07T21:08:25.814Z"
+        "playedAt": "2026-12-08T12:59:56.892Z"
       },
       {
-        "name": "Santa Tell Me",
-        "artists": "Ariana Grande",
-        "album": "Santa Tell Me",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a1db745e63940bc06985dea5",
-        "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
-        "playedAt": "2026-12-07T21:05:07.413Z"
-      },
+        "name": "bittersweet",
+        "artists": "Madison Beer",
+        "album": "locket",
+        "art": "https://i.scdn.co/image/ab67616d00001e02391ad22354ea2e90c54f6b14",
+        "url": "https://open.spotify.com/track/6vDVu9IM9s8L8XMQ1c1Yti",
+        "playedAt": "2026-12-08T00:09:15.927Z"
+      }
+    ],
+    "top": [
       {
         "name": "A Couple Minutes",
         "artists": "Olivia Dean",
         "album": "The Art of Loving",
         "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
-        "playedAt": "2026-12-07T13:38:53.765Z"
+        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
       },
       {
-        "name": "Great Expectation",
-        "artists": "SIENNA SPIRO",
-        "album": "Visitor",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b09eea420767969b6729962b",
-        "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
-        "playedAt": "2026-12-07T13:35:21.264Z"
+        "name": "Nice To Each Other",
+        "artists": "Olivia Dean",
+        "album": "Nice To Each Other",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
+        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
+      },
+      {
+        "name": "Baby Steps",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
+      },
+      {
+        "name": "sweetener",
+        "artists": "Ariana Grande",
+        "album": "Sweetener",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
+        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
+      },
+      {
+        "name": "Ok Love You Bye",
+        "artists": "Olivia Dean",
+        "album": "Ok Love You Bye",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b05c07b076354a0542c92544",
+        "url": "https://open.spotify.com/track/66YywMJbAgzQrGkFKjnSsK"
+      },
+      {
+        "name": "back to friends",
+        "artists": "sombr",
+        "album": "I Barely Know Her",
+        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
+        "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe"
+      },
+      {
+        "name": "Man I Need",
+        "artists": "Olivia Dean",
+        "album": "Man I Need",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
+        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
+      },
+      {
+        "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+        "artists": "Black Sabbath",
+        "album": "Paranoid (Remaster)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
       }
     ],
-    "top": [],
     "genres": [
       "Pop",
       "Rock",
