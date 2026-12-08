@@ -1,8 +1,56 @@
 {
-  "updatedAt": "2026-12-07T14:38:07.200Z",
+  "updatedAt": "2026-12-08T03:58:01.507Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "Patience",
+        "artists": "The Lumineers",
+        "album": "Cleopatra",
+        "art": "https://i.scdn.co/image/ab67616d00001e0221b550b66cf1391c6642088c",
+        "url": "https://open.spotify.com/track/6FRo3Zj550jo20vJzhH5UC",
+        "playedAt": "2026-12-07T21:32:58.894Z"
+      },
+      {
+        "name": "Love Me Harder",
+        "artists": "Ariana Grande, The Weeknd",
+        "album": "My Everything (Deluxe)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02deec12a28d1e336c5052e9aa",
+        "url": "https://open.spotify.com/track/5J4ZkQpzMUFojo1CtAZYpn",
+        "playedAt": "2026-12-07T21:20:16.571Z"
+      },
+      {
+        "name": "we can't be friends (wait for your love)",
+        "artists": "Ariana Grande",
+        "album": "eternal sunshine",
+        "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
+        "url": "https://open.spotify.com/track/51ZQ1vr10ffzbwIjDCwqm4",
+        "playedAt": "2026-12-07T21:16:19.910Z"
+      },
+      {
+        "name": "Into You",
+        "artists": "Ariana Grande",
+        "album": "Dangerous Woman",
+        "art": "https://i.scdn.co/image/ab67616d00001e02628d506d5bddb09099db242c",
+        "url": "https://open.spotify.com/track/63y6xWR4gXz7bnUGOk8iI6",
+        "playedAt": "2026-12-07T21:12:30.813Z"
+      },
+      {
+        "name": "hate that i made you love me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
+        "playedAt": "2026-12-07T21:08:25.814Z"
+      },
+      {
+        "name": "Santa Tell Me",
+        "artists": "Ariana Grande",
+        "album": "Santa Tell Me",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a1db745e63940bc06985dea5",
+        "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+        "playedAt": "2026-12-07T21:05:07.413Z"
+      },
       {
         "name": "A Couple Minutes",
         "artists": "Olivia Dean",
@@ -18,121 +66,16 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02b09eea420767969b6729962b",
         "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
         "playedAt": "2026-12-07T13:35:21.264Z"
-      },
-      {
-        "name": "the cure",
-        "artists": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-        "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
-        "playedAt": "2026-12-07T13:32:26.864Z"
-      },
-      {
-        "name": "12 to 12",
-        "artists": "sombr",
-        "album": "I Barely Know Her",
-        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
-        "url": "https://open.spotify.com/track/05od2qm2MTSKCHxy1GBp5W",
-        "playedAt": "2026-12-07T13:27:29.270Z"
-      },
-      {
-        "name": "Ain't In LA",
-        "artists": "ADÉLA",
-        "album": "PRIMA",
-        "art": "https://i.scdn.co/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
-        "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
-        "playedAt": "2026-12-07T13:23:25.907Z"
-      },
-      {
-        "name": "Coming Up Roses",
-        "artists": "Harry Styles",
-        "album": "Kiss All The Time. Disco, Occasionally.",
-        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
-        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
-        "playedAt": "2026-12-07T13:20:20.458Z"
-      },
-      {
-        "name": "stupid song",
-        "artists": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
-        "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
-        "playedAt": "2026-12-07T13:13:29.757Z"
-      },
-      {
-        "name": "November Rain",
-        "artists": "Guns N' Roses",
-        "album": "Use Your Illusion I",
-        "art": "https://i.scdn.co/image/ab67616d00001e02e44963b8bb127552ac761873",
-        "url": "https://open.spotify.com/track/3YRCqOhFifThpSRFJ1VWFM",
-        "playedAt": "2026-12-07T05:58:49.548Z"
       }
     ],
-    "top": [
-      {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
-      },
-      {
-        "name": "sweetener",
-        "artists": "Ariana Grande",
-        "album": "Sweetener",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
-        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
-      },
-      {
-        "name": "Nice To Each Other",
-        "artists": "Olivia Dean",
-        "album": "Nice To Each Other",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
-        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
-      },
-      {
-        "name": "Baby Steps",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
-      },
-      {
-        "name": "Leader Of The Landslide",
-        "artists": "The Lumineers",
-        "album": "III",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a0597558ceea871c35de00ab",
-        "url": "https://open.spotify.com/track/1GobnJwog1V9M7UsITz8u5"
-      },
-      {
-        "name": "Ok Love You Bye",
-        "artists": "Olivia Dean",
-        "album": "Ok Love You Bye",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b05c07b076354a0542c92544",
-        "url": "https://open.spotify.com/track/66YywMJbAgzQrGkFKjnSsK"
-      },
-      {
-        "name": "back to friends",
-        "artists": "sombr",
-        "album": "I Barely Know Her",
-        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
-        "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe"
-      },
-      {
-        "name": "Man I Need",
-        "artists": "Olivia Dean",
-        "album": "Man I Need",
-        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
-      }
-    ],
+    "top": [],
     "genres": [
       "Pop",
       "Rock",
       "Alternative Rock",
       "Pop Rock",
-      "Folk Pop",
-      "Pop Punk"
+      "Dance-Pop",
+      "Folk Pop"
     ]
   },
   "letterboxd": {
