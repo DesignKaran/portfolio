@@ -1,15 +1,39 @@
 {
-  "updatedAt": "2026-12-08T15:16:41.066Z",
+  "updatedAt": "2026-12-09T13:13:09.369Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "positions",
+        "name": "break up with your girlfriend, i'm bored",
         "artists": "Ariana Grande",
-        "album": "Positions",
-        "art": "https://i.scdn.co/image/ab67616d00001e0255b8f4c3458e256eca14f18f",
-        "url": "https://open.spotify.com/track/35mvY5S1H3J2QZyna3TFe0",
-        "playedAt": "2026-12-08T13:17:49.910Z"
+        "album": "thank u, next",
+        "art": "https://i.scdn.co/image/ab67616d00001e0256ac7b86e090f307e218e9c8",
+        "url": "https://open.spotify.com/track/4kV4N9D1iKVxx1KLvtTpjS",
+        "playedAt": "2026-12-09T04:33:42.310Z"
+      },
+      {
+        "name": "twilight zone",
+        "artists": "Ariana Grande",
+        "album": "eternal sunshine deluxe: brighter days ahead",
+        "art": "https://i.scdn.co/image/ab67616d00001e025ab3c842fde848df7a4ee6d9",
+        "url": "https://open.spotify.com/track/1YRbAonLvmuUILvQso0gUM",
+        "playedAt": "2026-12-08T18:13:52.388Z"
+      },
+      {
+        "name": "no tears left to cry",
+        "artists": "Ariana Grande",
+        "album": "Sweetener",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
+        "url": "https://open.spotify.com/track/2qT1uLXPVPzGgFOx4jtEuo",
+        "playedAt": "2026-12-08T18:10:33.586Z"
+      },
+      {
+        "name": "yes, and?",
+        "artists": "Ariana Grande",
+        "album": "yes, and?",
+        "art": "https://i.scdn.co/image/ab67616d00001e026b0b6e20fdb1ee07de7e92d6",
+        "url": "https://open.spotify.com/track/7gaA3wERFkFkgivjwbSvkG",
+        "playedAt": "2026-12-08T18:07:07.192Z"
       },
       {
         "name": "stay",
@@ -17,55 +41,31 @@
         "album": "petal",
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY",
-        "playedAt": "2026-12-08T13:14:57.106Z"
+        "playedAt": "2026-12-08T18:03:31.691Z"
       },
       {
-        "name": "petal",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e",
-        "playedAt": "2026-12-08T13:12:28.704Z"
-      },
-      {
-        "name": "intro (end of the world)",
+        "name": "supernatural",
         "artists": "Ariana Grande",
         "album": "eternal sunshine",
         "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
-        "url": "https://open.spotify.com/track/2o1pb13quMReXZqE7jWsgq",
-        "playedAt": "2026-12-08T13:09:23.940Z"
+        "url": "https://open.spotify.com/track/142PiXzA84lmEw2RstFHFa",
+        "playedAt": "2026-12-08T18:01:02.791Z"
       },
       {
-        "name": "we can't be friends (wait for your love)",
+        "name": "Break Free",
+        "artists": "Ariana Grande, Zedd",
+        "album": "My Everything (Deluxe)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02deec12a28d1e336c5052e9aa",
+        "url": "https://open.spotify.com/track/12KUFSHFgT0XCoiSlvdQi4",
+        "playedAt": "2026-12-08T17:58:18.857Z"
+      },
+      {
+        "name": "thank u, next",
         "artists": "Ariana Grande",
-        "album": "eternal sunshine",
-        "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
-        "url": "https://open.spotify.com/track/51ZQ1vr10ffzbwIjDCwqm4",
-        "playedAt": "2026-12-08T13:07:51.045Z"
-      },
-      {
-        "name": "Into You",
-        "artists": "Ariana Grande",
-        "album": "Dangerous Woman",
-        "art": "https://i.scdn.co/image/ab67616d00001e02628d506d5bddb09099db242c",
-        "url": "https://open.spotify.com/track/63y6xWR4gXz7bnUGOk8iI6",
-        "playedAt": "2026-12-08T13:04:01.897Z"
-      },
-      {
-        "name": "hate that i made you love me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
-        "playedAt": "2026-12-08T12:59:56.892Z"
-      },
-      {
-        "name": "bittersweet",
-        "artists": "Madison Beer",
-        "album": "locket",
-        "art": "https://i.scdn.co/image/ab67616d00001e02391ad22354ea2e90c54f6b14",
-        "url": "https://open.spotify.com/track/6vDVu9IM9s8L8XMQ1c1Yti",
-        "playedAt": "2026-12-08T00:09:15.927Z"
+        "album": "thank u, next",
+        "art": "https://i.scdn.co/image/ab67616d00001e0256ac7b86e090f307e218e9c8",
+        "url": "https://open.spotify.com/track/3e9HZxeyfWwjeyPAMmWSSQ",
+        "playedAt": "2026-12-08T17:54:43.490Z"
       }
     ],
     "top": [
@@ -126,14 +126,7 @@
         "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
       }
     ],
-    "genres": [
-      "Pop",
-      "Rock",
-      "Alternative Rock",
-      "Pop Rock",
-      "Dance-Pop",
-      "Folk Pop"
-    ]
+    "genres": []
   },
   "letterboxd": {
     "user": "BinkyBoinky",
