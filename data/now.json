@@ -1,131 +1,74 @@
 {
-  "updatedAt": "2026-12-09T13:13:09.369Z",
+  "updatedAt": "2026-12-10T04:24:20.099Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "break up with your girlfriend, i'm bored",
-        "artists": "Ariana Grande",
-        "album": "thank u, next",
-        "art": "https://i.scdn.co/image/ab67616d00001e0256ac7b86e090f307e218e9c8",
-        "url": "https://open.spotify.com/track/4kV4N9D1iKVxx1KLvtTpjS",
-        "playedAt": "2026-12-09T04:33:42.310Z"
+        "name": "Celebrity Skin",
+        "artists": "Hole",
+        "album": "Celebrity Skin",
+        "art": "https://i.scdn.co/image/ab67616d00001e020649124c37ce988317263671",
+        "url": "https://open.spotify.com/track/2V4Bc2I962j7acQj1N0PiQ",
+        "playedAt": "2026-12-09T21:12:44.011Z"
       },
       {
-        "name": "twilight zone",
-        "artists": "Ariana Grande",
-        "album": "eternal sunshine deluxe: brighter days ahead",
-        "art": "https://i.scdn.co/image/ab67616d00001e025ab3c842fde848df7a4ee6d9",
-        "url": "https://open.spotify.com/track/1YRbAonLvmuUILvQso0gUM",
-        "playedAt": "2026-12-08T18:13:52.388Z"
+        "name": "The Stroke - Remastered 2010",
+        "artists": "Billy Squier",
+        "album": "Don't Say No (Remastered 2010)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02f4822f8034e697410a14a297",
+        "url": "https://open.spotify.com/track/52KvuGmgcgRdrLMXOtda0E",
+        "playedAt": "2026-12-09T21:09:59.357Z"
       },
       {
-        "name": "no tears left to cry",
-        "artists": "Ariana Grande",
-        "album": "Sweetener",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
-        "url": "https://open.spotify.com/track/2qT1uLXPVPzGgFOx4jtEuo",
-        "playedAt": "2026-12-08T18:10:33.586Z"
+        "name": "Face Down",
+        "artists": "The Red Jumpsuit Apparatus",
+        "album": "Don't You Fake It",
+        "art": "https://i.scdn.co/image/ab67616d00001e02f98edbc89407338a90437d34",
+        "url": "https://open.spotify.com/track/4wzjNqjKAKDU82e8uMhzmr",
+        "playedAt": "2026-12-09T21:06:20.853Z"
       },
       {
-        "name": "yes, and?",
-        "artists": "Ariana Grande",
-        "album": "yes, and?",
-        "art": "https://i.scdn.co/image/ab67616d00001e026b0b6e20fdb1ee07de7e92d6",
-        "url": "https://open.spotify.com/track/7gaA3wERFkFkgivjwbSvkG",
-        "playedAt": "2026-12-08T18:07:07.192Z"
-      },
-      {
-        "name": "stay",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY",
-        "playedAt": "2026-12-08T18:03:31.691Z"
-      },
-      {
-        "name": "supernatural",
-        "artists": "Ariana Grande",
-        "album": "eternal sunshine",
-        "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
-        "url": "https://open.spotify.com/track/142PiXzA84lmEw2RstFHFa",
-        "playedAt": "2026-12-08T18:01:02.791Z"
-      },
-      {
-        "name": "Break Free",
-        "artists": "Ariana Grande, Zedd",
-        "album": "My Everything (Deluxe)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02deec12a28d1e336c5052e9aa",
-        "url": "https://open.spotify.com/track/12KUFSHFgT0XCoiSlvdQi4",
-        "playedAt": "2026-12-08T17:58:18.857Z"
-      },
-      {
-        "name": "thank u, next",
-        "artists": "Ariana Grande",
-        "album": "thank u, next",
-        "art": "https://i.scdn.co/image/ab67616d00001e0256ac7b86e090f307e218e9c8",
-        "url": "https://open.spotify.com/track/3e9HZxeyfWwjeyPAMmWSSQ",
-        "playedAt": "2026-12-08T17:54:43.490Z"
-      }
-    ],
-    "top": [
-      {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
-      },
-      {
-        "name": "Nice To Each Other",
-        "artists": "Olivia Dean",
-        "album": "Nice To Each Other",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
-        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
-      },
-      {
-        "name": "Baby Steps",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
-      },
-      {
-        "name": "sweetener",
-        "artists": "Ariana Grande",
-        "album": "Sweetener",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
-        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
-      },
-      {
-        "name": "Ok Love You Bye",
-        "artists": "Olivia Dean",
-        "album": "Ok Love You Bye",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b05c07b076354a0542c92544",
-        "url": "https://open.spotify.com/track/66YywMJbAgzQrGkFKjnSsK"
-      },
-      {
-        "name": "back to friends",
-        "artists": "sombr",
-        "album": "I Barely Know Her",
-        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
-        "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe"
-      },
-      {
-        "name": "Man I Need",
-        "artists": "Olivia Dean",
-        "album": "Man I Need",
-        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
+        "name": "American Idiot",
+        "artists": "Green Day",
+        "album": "American Idiot",
+        "art": "https://i.scdn.co/image/ab67616d00001e0208a1b1e0674086d3f1995e1b",
+        "url": "https://open.spotify.com/track/6nTiIhLmQ3FWhvrGafw2zj",
+        "playedAt": "2026-12-09T21:03:06.902Z"
       },
       {
         "name": "War Pigs / Luke's Wall - 2012 - Remaster",
         "artists": "Black Sabbath",
         "album": "Paranoid (Remaster)",
         "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
+        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1",
+        "playedAt": "2026-12-09T21:00:08.510Z"
+      },
+      {
+        "name": "Starlight",
+        "artists": "Muse",
+        "album": "Black Holes and Revelations",
+        "art": "https://i.scdn.co/image/ab67616d00001e0228933b808bfb4cbbd0385400",
+        "url": "https://open.spotify.com/track/3skn2lauGk7Dx6bVIt5DVj",
+        "playedAt": "2026-12-09T20:50:33.773Z"
+      },
+      {
+        "name": "The Reason",
+        "artists": "Hoobastank",
+        "album": "Best Of",
+        "art": "https://i.scdn.co/image/ab67616d00001e0284366df7e9b8adcb2ccf71e5",
+        "url": "https://open.spotify.com/track/58AwxWLaRHn2lTqqH9dLkU",
+        "playedAt": "2026-12-09T20:46:33.058Z"
+      },
+      {
+        "name": "Silver Bells",
+        "artists": "Art Silver Trio",
+        "album": "Home For Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e024ab438de075bdf3a702dfea4",
+        "url": "https://open.spotify.com/track/5cT9UuSKWfCYbDCDQwS2aY",
+        "playedAt": "2026-12-09T20:09:10.038Z"
       }
     ],
+    "top": [],
     "genres": []
   },
   "letterboxd": {
