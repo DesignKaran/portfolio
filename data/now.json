@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-12T03:35:02.364Z",
+  "updatedAt": "2026-12-13T23:58:57.592Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "Great Expectation",
+        "artists": "SIENNA SPIRO",
+        "album": "Visitor",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b09eea420767969b6729962b",
+        "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
+        "playedAt": "2026-12-13T23:20:54.711Z"
+      },
       {
         "name": "stay",
         "artists": "Ariana Grande",
@@ -58,14 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e0279921d9de5b4e523a379876d",
         "url": "https://open.spotify.com/track/5UNJM92MCcDgs4kGgm5fc1",
         "playedAt": "2026-12-11T19:47:33.533Z"
-      },
-      {
-        "name": "bad thing (bunny hop)",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
-        "playedAt": "2026-12-11T13:47:21.480Z"
       }
     ],
     "top": [
@@ -131,8 +131,8 @@
       "Rock",
       "Alternative Rock",
       "Pop Rock",
-      "Folk Pop",
-      "Dance-Pop"
+      "Electronic",
+      "Folk Pop"
     ]
   },
   "letterboxd": {
