@@ -1,8 +1,48 @@
 {
-  "updatedAt": "2026-12-13T23:58:57.592Z",
+  "updatedAt": "2026-12-14T13:34:06.002Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "bad thing (bunny hop)",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
+        "playedAt": "2026-12-14T13:27:28.974Z"
+      },
+      {
+        "name": "freak",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/6QhsCYcFdfyMbPWCiViI8K",
+        "playedAt": "2026-12-14T13:24:00.369Z"
+      },
+      {
+        "name": "warning signs (interlude)",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0cJRr7kw5FkV5e8ejEB2j6",
+        "playedAt": "2026-12-14T13:20:40.148Z"
+      },
+      {
+        "name": "Detroit Rock City - Edit",
+        "artists": "KISS",
+        "album": "KISS: End of The Road (Songs from the Documentary)",
+        "art": "https://i.scdn.co/image/ab67616d00001e023d7eb611f4bb523ad061a5b6",
+        "url": "https://open.spotify.com/track/5uauHE9ZUxptMEf0ZBoNAz",
+        "playedAt": "2026-12-14T13:16:36.070Z"
+      },
+      {
+        "name": "Beaches",
+        "artists": "beabadoobee",
+        "album": "This Is How Tomorrow Moves",
+        "art": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
+        "url": "https://open.spotify.com/track/1a19jsjG2DvbN1fVJonKUU",
+        "playedAt": "2026-12-14T13:12:37.462Z"
+      },
       {
         "name": "Great Expectation",
         "artists": "SIENNA SPIRO",
@@ -26,62 +66,22 @@
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e",
         "playedAt": "2026-12-11T21:05:39.137Z"
-      },
-      {
-        "name": "never get over me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/55srcWA7TioKV0LZVNXltY",
-        "playedAt": "2026-12-11T21:02:34.491Z"
-      },
-      {
-        "name": "Something Comforting",
-        "artists": "Porter Robinson",
-        "album": "Nurture",
-        "art": "https://i.scdn.co/image/ab67616d00001e0234dce7e864a4dd44ba72005d",
-        "url": "https://open.spotify.com/track/4yiZRvxlnnof4pKzxXGUpc",
-        "playedAt": "2026-12-11T20:03:27.231Z"
-      },
-      {
-        "name": "Everything Goes On",
-        "artists": "Porter Robinson, League of Legends",
-        "album": "Everything Goes On",
-        "art": "https://i.scdn.co/image/ab67616d00001e02ab22529e07d4c2edb315a8eb",
-        "url": "https://open.spotify.com/track/4C4zy9kfjYjr6IcNAdV7ZD",
-        "playedAt": "2026-12-11T19:58:11.535Z"
-      },
-      {
-        "name": "Language",
-        "artists": "Porter Robinson",
-        "album": "Language",
-        "art": "https://i.scdn.co/image/ab67616d00001e026046328819f2994a34214b7f",
-        "url": "https://open.spotify.com/track/3NRDLYyqIXja0UElvdzjkB",
-        "playedAt": "2026-12-11T19:54:48.210Z"
-      },
-      {
-        "name": "Shelter",
-        "artists": "Porter Robinson, Madeon",
-        "album": "Shelter",
-        "art": "https://i.scdn.co/image/ab67616d00001e0279921d9de5b4e523a379876d",
-        "url": "https://open.spotify.com/track/5UNJM92MCcDgs4kGgm5fc1",
-        "playedAt": "2026-12-11T19:47:33.533Z"
       }
     ],
     "top": [
-      {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
-      },
       {
         "name": "War Pigs / Luke's Wall - 2012 - Remaster",
         "artists": "Black Sabbath",
         "album": "Paranoid (Remaster)",
         "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
         "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
+      },
+      {
+        "name": "A Couple Minutes",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
       },
       {
         "name": "sweetener",
