@@ -1,75 +1,139 @@
 {
-  "updatedAt": "2026-12-15T11:08:11.488Z",
+  "updatedAt": "2026-12-16T05:08:03.609Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "kiss me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw",
-        "playedAt": "2026-12-15T01:27:07.414Z"
+        "name": "ordinary things (feat. Nonna)",
+        "artists": "Ariana Grande, Nonna",
+        "album": "eternal sunshine",
+        "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
+        "url": "https://open.spotify.com/track/4mHM5d2fK3n8xgymjf92w2",
+        "playedAt": "2026-12-15T14:59:23.535Z"
       },
       {
-        "name": "Bodies",
-        "artists": "keshi",
-        "album": "Requiem",
-        "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
-        "url": "https://open.spotify.com/track/7AaCqnFCdfEKesBwSzS8NQ",
-        "playedAt": "2026-12-14T15:28:39.954Z"
-      },
-      {
-        "name": "bad thing (bunny hop)",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
-        "playedAt": "2026-12-14T13:27:28.974Z"
-      },
-      {
-        "name": "freak",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/6QhsCYcFdfyMbPWCiViI8K",
-        "playedAt": "2026-12-14T13:24:00.369Z"
-      },
-      {
-        "name": "warning signs (interlude)",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0cJRr7kw5FkV5e8ejEB2j6",
-        "playedAt": "2026-12-14T13:20:40.148Z"
-      },
-      {
-        "name": "Detroit Rock City - Edit",
-        "artists": "KISS",
-        "album": "KISS: End of The Road (Songs from the Documentary)",
-        "art": "https://i.scdn.co/image/ab67616d00001e023d7eb611f4bb523ad061a5b6",
-        "url": "https://open.spotify.com/track/5uauHE9ZUxptMEf0ZBoNAz",
-        "playedAt": "2026-12-14T13:16:36.070Z"
-      },
-      {
-        "name": "Beaches",
-        "artists": "beabadoobee",
-        "album": "This Is How Tomorrow Moves",
-        "art": "https://i.scdn.co/image/ab67616d00001e027d9a2e7835a178df7b0153aa",
-        "url": "https://open.spotify.com/track/1a19jsjG2DvbN1fVJonKUU",
-        "playedAt": "2026-12-14T13:12:37.462Z"
-      },
-      {
-        "name": "Great Expectation",
+        "name": "The End Of The World - From “Avengers: Doomsday”",
         "artists": "SIENNA SPIRO",
-        "album": "Visitor",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b09eea420767969b6729962b",
-        "url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
-        "playedAt": "2026-12-13T23:20:54.711Z"
+        "album": "The End Of The World (From “Avengers: Doomsday”)",
+        "art": "https://i.scdn.co/image/ab67616d00001e0230f4e9f1df826d5d2da6af34",
+        "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+        "playedAt": "2026-12-15T14:56:34.526Z"
+      },
+      {
+        "name": "petal",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e",
+        "playedAt": "2026-12-15T14:53:43.298Z"
+      },
+      {
+        "name": "never get over me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/55srcWA7TioKV0LZVNXltY",
+        "playedAt": "2026-12-15T14:48:11.892Z"
+      },
+      {
+        "name": "hate that i made you love me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
+        "playedAt": "2026-12-15T14:44:22.528Z"
+      },
+      {
+        "name": "like i do",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/3d1oTMjtfVySbAYQp3v4MU",
+        "playedAt": "2026-12-15T14:41:04.087Z"
+      },
+      {
+        "name": "stay",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY",
+        "playedAt": "2026-12-15T14:38:16.226Z"
+      },
+      {
+        "name": "big feelings",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/6MFSqc8pzXlwfzXqWZEKd4",
+        "playedAt": "2026-12-15T14:33:15.264Z"
       }
     ],
-    "top": [],
-    "genres": []
+    "top": [
+      {
+        "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+        "artists": "Black Sabbath",
+        "album": "Paranoid (Remaster)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
+      },
+      {
+        "name": "A Couple Minutes",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
+      },
+      {
+        "name": "Nice To Each Other",
+        "artists": "Olivia Dean",
+        "album": "Nice To Each Other",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
+        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
+      },
+      {
+        "name": "Baby Steps",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
+      },
+      {
+        "name": "sweetener",
+        "artists": "Ariana Grande",
+        "album": "Sweetener",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
+        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
+      },
+      {
+        "name": "Ok Love You Bye",
+        "artists": "Olivia Dean",
+        "album": "Ok Love You Bye",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b05c07b076354a0542c92544",
+        "url": "https://open.spotify.com/track/66YywMJbAgzQrGkFKjnSsK"
+      },
+      {
+        "name": "back to friends",
+        "artists": "sombr",
+        "album": "I Barely Know Her",
+        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
+        "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe"
+      },
+      {
+        "name": "hate that i made you love me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
+      }
+    ],
+    "genres": [
+      "Pop",
+      "Rock",
+      "Alternative Rock",
+      "Pop Rock",
+      "Dance-Pop",
+      "Pop Punk"
+    ]
   },
   "letterboxd": {
     "user": "BinkyBoinky",
