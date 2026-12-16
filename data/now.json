@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2026-12-16T05:08:03.609Z",
+  "updatedAt": "2026-12-16T23:09:39.781Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "Amen",
+        "artists": "keshi",
+        "album": "Requiem",
+        "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
+        "url": "https://open.spotify.com/track/64ng4dJO1i63WslhGVLJVA",
+        "playedAt": "2026-12-16T16:52:24.709Z"
+      },
+      {
+        "name": "MISS ME",
+        "artists": "keshi",
+        "album": "MISS ME",
+        "art": "https://i.scdn.co/image/ab67616d00001e029f2c9d2c307e24f93a1831b5",
+        "url": "https://open.spotify.com/track/6btmjh1p327BMAJAczq9Lf",
+        "playedAt": "2026-12-15T14:59:53.690Z"
+      },
       {
         "name": "ordinary things (feat. Nonna)",
         "artists": "Ariana Grande, Nonna",
@@ -50,22 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/3d1oTMjtfVySbAYQp3v4MU",
         "playedAt": "2026-12-15T14:41:04.087Z"
-      },
-      {
-        "name": "stay",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY",
-        "playedAt": "2026-12-15T14:38:16.226Z"
-      },
-      {
-        "name": "big feelings",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/6MFSqc8pzXlwfzXqWZEKd4",
-        "playedAt": "2026-12-15T14:33:15.264Z"
       }
     ],
     "top": [
