@@ -1,8 +1,32 @@
 {
-  "updatedAt": "2026-12-16T23:09:39.781Z",
+  "updatedAt": "2026-12-17T10:16:22.938Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "You Are the Music in Me",
+        "artists": "Troy, Gabriella, Disney",
+        "album": "High School Musical 2 (Original Soundtrack)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02342a94d40e41ecd14874be4c",
+        "url": "https://open.spotify.com/track/6TRp2628QKH3kY6KrCnjqp",
+        "playedAt": "2026-12-17T04:00:46.084Z"
+      },
+      {
+        "name": "Stop! In The Name Of Love / Free Your Mind",
+        "artists": "Glee Cast",
+        "album": "Glee Season 2",
+        "art": "https://i.scdn.co/image/ab67616d00001e02839afb3fd05ec12f4130128b",
+        "url": "https://open.spotify.com/track/1esQXJSsMk4a2emB9DzGxG",
+        "playedAt": "2026-12-17T03:50:45.734Z"
+      },
+      {
+        "name": "Singing In The Rain / Umbrella (feat. Gwyneth Paltrow)",
+        "artists": "Glee Cast, Gwyneth Paltrow",
+        "album": "Glee LGBTQIA+ Pride",
+        "art": "https://i.scdn.co/image/ab67616d00001e027c0fc630c9b0e2e31df14029",
+        "url": "https://open.spotify.com/track/3p5dZJGWtJvbhXweUt4G6C",
+        "playedAt": "2026-12-17T02:57:36.586Z"
+      },
       {
         "name": "Amen",
         "artists": "keshi",
@@ -42,30 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e",
         "playedAt": "2026-12-15T14:53:43.298Z"
-      },
-      {
-        "name": "never get over me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/55srcWA7TioKV0LZVNXltY",
-        "playedAt": "2026-12-15T14:48:11.892Z"
-      },
-      {
-        "name": "hate that i made you love me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB",
-        "playedAt": "2026-12-15T14:44:22.528Z"
-      },
-      {
-        "name": "like i do",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/3d1oTMjtfVySbAYQp3v4MU",
-        "playedAt": "2026-12-15T14:41:04.087Z"
       }
     ],
     "top": [
