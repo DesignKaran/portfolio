@@ -1,71 +1,77 @@
 {
-  "updatedAt": "2026-12-19T05:54:00.383Z",
+  "updatedAt": "2026-12-20T22:05:54.332Z",
   "spotify": {
-    "nowPlaying": null,
+    "nowPlaying": {
+      "name": "Night",
+      "artists": "keshi",
+      "album": "Requiem",
+      "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
+      "url": "https://open.spotify.com/track/4xlkIVboOY2plOALp9bqD8"
+    },
     "recent": [
       {
-        "name": "The End Of The World - From “Avengers: Doomsday”",
-        "artists": "SIENNA SPIRO",
-        "album": "The End Of The World (From “Avengers: Doomsday”)",
-        "art": "https://i.scdn.co/image/ab67616d00001e0230f4e9f1df826d5d2da6af34",
-        "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-        "playedAt": "2026-12-19T02:51:17.644Z"
+        "name": "Homewrecker",
+        "artists": "sombr",
+        "album": "Homewrecker",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a8d41dca4c7d0ef23d76dd7",
+        "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z",
+        "playedAt": "2026-12-20T22:04:25.332Z"
       },
       {
-        "name": "eternal sunshine",
+        "name": "Normal Girl",
+        "artists": "SZA",
+        "album": "Ctrl",
+        "art": "https://i.scdn.co/image/ab67616d00001e0206d56b057cce5797538a16d5",
+        "url": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
+        "playedAt": "2026-12-20T22:00:55.743Z"
+      },
+      {
+        "name": "Coming Up Roses",
+        "artists": "Harry Styles",
+        "album": "Kiss All The Time. Disco, Occasionally.",
+        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
+        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+        "playedAt": "2026-12-20T21:56:41.662Z"
+      },
+      {
+        "name": "stupid song",
+        "artists": "Olivia Rodrigo",
+        "album": "you seem pretty sad for a girl so in love",
+        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
+        "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
+        "playedAt": "2026-12-20T21:52:32.322Z"
+      },
+      {
+        "name": "DAISIES",
+        "artists": "Justin Bieber",
+        "album": "SWAG",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
+        "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
+        "playedAt": "2026-12-20T21:49:02.157Z"
+      },
+      {
+        "name": "imperfect for you",
         "artists": "Ariana Grande",
         "album": "eternal sunshine",
         "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
-        "url": "https://open.spotify.com/track/3RwWW7KeVhHGayYJgUL5eZ",
-        "playedAt": "2026-12-19T02:42:52.873Z"
+        "url": "https://open.spotify.com/track/6XXKB32Om6WuXg3uEWwTob",
+        "playedAt": "2026-12-20T21:46:05.243Z"
       },
       {
-        "name": "MISS ME",
-        "artists": "keshi",
-        "album": "MISS ME",
-        "art": "https://i.scdn.co/image/ab67616d00001e029f2c9d2c307e24f93a1831b5",
-        "url": "https://open.spotify.com/track/6btmjh1p327BMAJAczq9Lf",
-        "playedAt": "2026-12-19T02:39:22.183Z"
+        "name": "White Noise",
+        "artists": "Holly Humberstone",
+        "album": "Cruel World",
+        "art": "https://i.scdn.co/image/ab67616d00001e021f5858d030d755897f007d1c",
+        "url": "https://open.spotify.com/track/0rjGD5jVtVbj131wDsfbJG",
+        "playedAt": "2026-12-20T21:43:02.139Z"
       },
       {
-        "name": "You Are the Music in Me",
-        "artists": "Troy, Gabriella, Disney",
-        "album": "High School Musical 2 (Original Soundtrack)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02342a94d40e41ecd14874be4c",
-        "url": "https://open.spotify.com/track/6TRp2628QKH3kY6KrCnjqp",
-        "playedAt": "2026-12-17T04:00:46.084Z"
-      },
-      {
-        "name": "Stop! In The Name Of Love / Free Your Mind",
-        "artists": "Glee Cast",
-        "album": "Glee Season 2",
-        "art": "https://i.scdn.co/image/ab67616d00001e02839afb3fd05ec12f4130128b",
-        "url": "https://open.spotify.com/track/1esQXJSsMk4a2emB9DzGxG",
-        "playedAt": "2026-12-17T03:50:45.734Z"
-      },
-      {
-        "name": "Singing In The Rain / Umbrella (feat. Gwyneth Paltrow)",
-        "artists": "Glee Cast, Gwyneth Paltrow",
-        "album": "Glee LGBTQIA+ Pride",
-        "art": "https://i.scdn.co/image/ab67616d00001e027c0fc630c9b0e2e31df14029",
-        "url": "https://open.spotify.com/track/3p5dZJGWtJvbhXweUt4G6C",
-        "playedAt": "2026-12-17T02:57:36.586Z"
-      },
-      {
-        "name": "Amen",
-        "artists": "keshi",
-        "album": "Requiem",
-        "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
-        "url": "https://open.spotify.com/track/64ng4dJO1i63WslhGVLJVA",
-        "playedAt": "2026-12-16T16:52:24.709Z"
-      },
-      {
-        "name": "ordinary things (feat. Nonna)",
-        "artists": "Ariana Grande, Nonna",
-        "album": "eternal sunshine",
-        "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
-        "url": "https://open.spotify.com/track/4mHM5d2fK3n8xgymjf92w2",
-        "playedAt": "2026-12-15T14:59:23.535Z"
+        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+        "artists": "JADE, Lara Raj",
+        "album": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+        "art": "https://i.scdn.co/image/ab67616d00001e022162210834a9e1f7375ee09e",
+        "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg",
+        "playedAt": "2026-12-20T21:39:15.646Z"
       }
     ],
     "top": [
