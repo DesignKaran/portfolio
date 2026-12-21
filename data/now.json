@@ -1,14 +1,48 @@
 {
-  "updatedAt": "2026-12-20T22:05:54.332Z",
+  "updatedAt": "2026-12-21T01:26:54.370Z",
   "spotify": {
-    "nowPlaying": {
-      "name": "Night",
-      "artists": "keshi",
-      "album": "Requiem",
-      "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
-      "url": "https://open.spotify.com/track/4xlkIVboOY2plOALp9bqD8"
-    },
+    "nowPlaying": null,
     "recent": [
+      {
+        "name": "Killing The Mood",
+        "artists": "Holly Humberstone",
+        "album": "Cruel World…So It Ends",
+        "art": "https://i.scdn.co/image/ab67616d00001e020cb5eba21b94ed5ef987d1f7",
+        "url": "https://open.spotify.com/track/23aN2ayUPGtpoox5n3eeyG",
+        "playedAt": "2026-12-20T22:20:58.741Z"
+      },
+      {
+        "name": "Close Up",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/15yaPgTazHHemSnHYYl8HO",
+        "playedAt": "2026-12-20T22:17:35.234Z"
+      },
+      {
+        "name": "This Is My House",
+        "artists": "SIENNA SPIRO",
+        "album": "Visitor",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b09eea420767969b6729962b",
+        "url": "https://open.spotify.com/track/2JhXnuA0t4gnGa41bE30p8",
+        "playedAt": "2026-12-20T22:14:19.737Z"
+      },
+      {
+        "name": "Never Getting Laid",
+        "artists": "Sabrina Carpenter",
+        "album": "Man’s Best Friend",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b1863bf95557ea7f357c4947",
+        "url": "https://open.spotify.com/track/1PdUyYYw9sGU0yhLrpeHKt",
+        "playedAt": "2026-12-20T22:10:54.434Z"
+      },
+      {
+        "name": "Night",
+        "artists": "keshi",
+        "album": "Requiem",
+        "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
+        "url": "https://open.spotify.com/track/4xlkIVboOY2plOALp9bqD8",
+        "playedAt": "2026-12-20T22:07:25.728Z"
+      },
       {
         "name": "Homewrecker",
         "artists": "sombr",
@@ -32,46 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
         "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
         "playedAt": "2026-12-20T21:56:41.662Z"
-      },
-      {
-        "name": "stupid song",
-        "artists": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
-        "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
-        "playedAt": "2026-12-20T21:52:32.322Z"
-      },
-      {
-        "name": "DAISIES",
-        "artists": "Justin Bieber",
-        "album": "SWAG",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-        "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-        "playedAt": "2026-12-20T21:49:02.157Z"
-      },
-      {
-        "name": "imperfect for you",
-        "artists": "Ariana Grande",
-        "album": "eternal sunshine",
-        "art": "https://i.scdn.co/image/ab67616d00001e028b58d20f1b77295730db15b4",
-        "url": "https://open.spotify.com/track/6XXKB32Om6WuXg3uEWwTob",
-        "playedAt": "2026-12-20T21:46:05.243Z"
-      },
-      {
-        "name": "White Noise",
-        "artists": "Holly Humberstone",
-        "album": "Cruel World",
-        "art": "https://i.scdn.co/image/ab67616d00001e021f5858d030d755897f007d1c",
-        "url": "https://open.spotify.com/track/0rjGD5jVtVbj131wDsfbJG",
-        "playedAt": "2026-12-20T21:43:02.139Z"
-      },
-      {
-        "name": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-        "artists": "JADE, Lara Raj",
-        "album": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
-        "art": "https://i.scdn.co/image/ab67616d00001e022162210834a9e1f7375ee09e",
-        "url": "https://open.spotify.com/track/0IacJrnpCrr0eFYwjdHpmg",
-        "playedAt": "2026-12-20T21:39:15.646Z"
       }
     ],
     "top": [
@@ -104,13 +98,6 @@
         "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
       },
       {
-        "name": "sweetener",
-        "artists": "Ariana Grande",
-        "album": "Sweetener",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
-        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
-      },
-      {
         "name": "hate that i made you love me",
         "artists": "Ariana Grande",
         "album": "petal",
@@ -130,6 +117,13 @@
         "album": "The Art of Loving",
         "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
         "url": "https://open.spotify.com/track/3Vd4fHzwS6pBS3muymjiDi"
+      },
+      {
+        "name": "petal",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
       }
     ],
     "genres": [
