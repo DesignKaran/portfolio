@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-21T01:26:54.370Z",
+  "updatedAt": "2026-12-21T07:40:40.506Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "safety net (feat. Ty Dolla $ign)",
+        "artists": "Ariana Grande, Ty Dolla $ign",
+        "album": "Positions",
+        "art": "https://i.scdn.co/image/ab67616d00001e0255b8f4c3458e256eca14f18f",
+        "url": "https://open.spotify.com/track/14gkWVFMwdxBMyqBw1wmIg",
+        "playedAt": "2026-12-20T22:24:04.860Z"
+      },
       {
         "name": "Killing The Mood",
         "artists": "Holly Humberstone",
@@ -58,14 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e0206d56b057cce5797538a16d5",
         "url": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
         "playedAt": "2026-12-20T22:00:55.743Z"
-      },
-      {
-        "name": "Coming Up Roses",
-        "artists": "Harry Styles",
-        "album": "Kiss All The Time. Disco, Occasionally.",
-        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
-        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
-        "playedAt": "2026-12-20T21:56:41.662Z"
       }
     ],
     "top": [
