@@ -38,13 +38,14 @@
     var sidenav = document.querySelector('[data-sidenav]');
     if (!sidenav) return null;
     var active = sidenav.getAttribute('data-active-color') || '#0f5b43';
-    var idle = sidenav.getAttribute('data-idle-color') || '#8a938c';
+    var idle = sidenav.getAttribute('data-idle-color') || '#5d675f';
     var dotIdle = sidenav.getAttribute('data-dot-idle') || '#c3ccc5';
-    // Dark-mode variants for the JS-painted spy colors: the deep accent actives lack
-    // contrast on the dark background, and the light idle dots would glow. Anything
+    // Dark-mode variants for the JS-painted spy colors: the deep accent actives and
+    // idle labels lack contrast on the dark background, and the light idle dots would glow. Anything
     // not in the map is legible on both themes and passes through unchanged.
     var DARK_SPY = {
-      '#3a5fd9': '#a9b8f8', '#4a90d9': '#85bbeb', '#0f5b43': '#5ecfa4',
+      '#2c46b8': '#a9b8f8', '#1d4d7d': '#85bbeb', '#0f5b43': '#5ecfa4',
+      '#6d675c': '#9a9080', '#5d675f': '#8a938c',
       '#d6cdb9': '#4a4436', '#c3ccc5': '#414b46'
     };
     function themed(c) {
@@ -195,6 +196,9 @@
     var inerted = [];
     var lastTrigger = null;
     var isOpen = false;
+    // Images on a transparent background carry their own shadow; the frame's would
+    // outline an empty rectangle.
+    var frameShadow = lbImg.style.boxShadow;
 
     function setInert(on) {
       if (!('inert' in HTMLElement.prototype)) return;
@@ -228,6 +232,7 @@
       lastTrigger = im;
       lbImg.src = im.currentSrc || im.getAttribute('src');
       lbImg.alt = im.getAttribute('alt') || '';
+      lbImg.style.boxShadow = im.hasAttribute('data-cutout') ? 'none' : frameShadow;
       lb.setAttribute('aria-label', im.getAttribute('alt') || 'Enlarged image');
       lb.removeAttribute('aria-hidden');
       lb.style.pointerEvents = 'auto';
@@ -286,6 +291,7 @@
     var lines = {};
     keys.forEach(function (k) {
       var l = document.createElementNS(NS, 'line');
+      l.setAttribute('class', 'callout-line');
       l.setAttribute('stroke', '#1c1a17');
       l.setAttribute('stroke-width', '1');
       svg.appendChild(l);
