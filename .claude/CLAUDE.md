@@ -8,6 +8,7 @@ It is plain HTML, CSS and JavaScript on GitHub Pages, with no build step and not
 
 - The voice is warm, a little playful, and in the first person.
 - No em-dashes anywhere. Recast the sentence instead. En-dashes are only for number ranges.
+- Write the way Karan talks. Avoid the patterns that make copy sound machine-made: "X, not Y" contrasts, slogans, stacked fragments, announced honesty ("stated plainly"), "lesson" boxes, and large pull quotes nobody said.
 - Every number, quote and finding has to come from the project itself. If one is missing, ask Karan or leave it out.
 - ElderMotion and AI Study Buddy are concept projects: designed and evaluated, never released. Write "final prototype" or "the version we designed", not "shipped" or "launched".
 - Keep the limitation statements and the "My contribution" notes when you edit or trim a case study. They tell a reader what Karan did personally and how far each claim goes.
