@@ -644,6 +644,7 @@ html[data-theme="dark"] [style*="solid #efe9da"], html[data-theme="dark"] [style
    attribute selectors outrank the single-attribute rules above. */
 html[data-theme="dark"] [style*="background:#ffd23f"][style*="color:#1c1a17"], html[data-theme="dark"] [style*="background: rgb(255, 210, 63)"][style*="color: rgb(28, 26, 23)"]{ color:#1c1a17 !important; }
 html[data-theme="dark"] [style*="background:#6686F7"][style*="color:#1c1a17"], html[data-theme="dark"] [style*="background: rgb(102, 134, 247)"][style*="color: rgb(28, 26, 23)"]{ color:#1c1a17 !important; }
+html[data-theme="dark"] [style*="background:#4a90d9"][style*="color:#1c1a17"], html[data-theme="dark"] [style*="background: rgb(74, 144, 217)"][style*="color: rgb(28, 26, 23)"]{ color:#1c1a17 !important; }
 
 /* Both themes: white text on the light teal/blue chips fails contrast (2.3-3.0);
    dark ink on those fills reads at 4.5+. */
@@ -660,6 +661,8 @@ html[data-theme="dark"] [fill="#1c1a17"]{ fill:var(--ink); }
 html[data-theme="dark"] [stroke="#1c1a17"]{ stroke:var(--ink); }
 /* hobby icons sit on accent-colored circles; keep their dark strokes */
 html[data-theme="dark"] .hobby-icon [stroke="#1c1a17"]{ stroke:#1c1a17; }
+/* leader lines cross a white phone screen and a dark panel; the accent reads on both */
+html[data-theme="dark"] .callout-line[stroke="#1c1a17"]{ stroke:var(--accent); }
 html[data-theme="dark"] [stroke="#6f6a61"]{ stroke:var(--ink-3); }
 
 /* Case-study footers are inline-styled with the same #1c1a17 as content panels,
@@ -678,6 +681,8 @@ html[data-theme="light"] [style*="color:#0f7a58"], html[data-theme="light"] [sty
 html[data-theme="light"] [style*="color:#6b756e"], html[data-theme="light"] [style^="color: rgb(107, 117, 110)"], html[data-theme="light"] [style*="; color: rgb(107, 117, 110)"]{ color:#5d675f !important; }
 /* about eyebrow: brand orange at 13px on tinted paper was 3.09:1 */
 html[data-theme="light"] .about-eyebrow{ color:#a34729; }
+/* same accent at 11px on the Watching card was 3.76:1 */
+html[data-theme="light"] .film-stars, html[data-theme="light"] .hobby--watching .fav-label{ color:#a34729; }
 
 /* ---------- theme ripple (View Transitions) ----------
    During a theme switch the new-state snapshot is revealed by a clip-path circle
@@ -742,13 +747,32 @@ html.theme-ripple::view-transition-new(root){
   100%{ transform:translateY(0)                 rotateY(360deg); }
 }
 
-/* On small screens the footer is much shorter, so the mid/low shape anchors land on
-   the email/credit rows; lift them into the open band around and above the headline.
-   (!important because the anchors are inline styles.) */
-@media (max-width:700px){
-  #playground > div:nth-child(1){ top:28% !important; }
-  #playground > div:nth-child(2){ top:10% !important; }
+/* Rows of four cards go 1, 2 or 4 across, so none is left alone on a line. */
+.row-of-4{ display:grid; grid-template-columns:minmax(0,1fr); }
+.row-of-4--min2{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media (min-width:600px){ .row-of-4{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (min-width:1060px){ .row-of-4{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
+
+/* Footer shapes: keep them clear of the headline, email and credit line, even at the
+   far end of their drift. (!important because the anchors are inline styles.) */
+@media (min-width:701px) and (max-width:940px){
+  #playground > div:nth-child(1){ left:48% !important; top:20% !important; }
   #playground > div:nth-child(4){ top:42% !important; }
-  #playground > div:nth-child(5){ top:24% !important; }
-  #playground > div:nth-child(7){ top:8% !important; }
+  #playground > div:nth-child(7){ left:52% !important; top:52% !important; }
+  #playground > div:nth-child(8){ top:12% !important; }
+}
+/* Phones: the text hugs the left edge, so the shapes shrink and cluster on the right. */
+@media (max-width:700px){
+  #playground > div:nth-child(1){ left:calc(100% - 58px) !important; top:206px !important; width:60px !important; height:60px !important; }
+  #playground > div:nth-child(2){ left:calc(100% - 112px) !important; top:218px !important; width:38px !important; height:38px !important; }
+  #playground > div:nth-child(3){ left:calc(100% - 54px) !important; top:64px !important; width:54px !important; height:54px !important; }
+  #playground > div:nth-child(4){ left:calc(100% - 46px) !important; top:126px !important; width:68px !important; height:68px !important; }
+  #playground > div:nth-child(5){ left:calc(100% - 112px) !important; top:112px !important; width:36px !important; height:36px !important; }
+  #playground > div:nth-child(6){ left:55% !important; top:214px !important; width:32px !important; height:32px !important; }
+  #playground > div:nth-child(7){ left:calc(100% - 140px) !important; top:36px !important; width:44px !important; height:44px !important; }
+  #playground > div:nth-child(8){ left:calc(100% - 94px) !important; top:28px !important; width:40px !important; height:40px !important; }
+}
+/* Smallest phones: no free column beside the headline. */
+@media (max-width:359px){
+  #playground > div:nth-child(5), #playground > div:nth-child(7){ display:none; }
 }
