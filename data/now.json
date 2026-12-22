@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-22T06:30:44.148Z",
+  "updatedAt": "2026-12-22T20:39:41.357Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "Fool for Love",
+        "artists": "Lord Huron",
+        "album": "Strange Trails",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b4916183f769aca218acb85f",
+        "url": "https://open.spotify.com/track/3fEKWGotMMEi1t1WaXTWz4",
+        "playedAt": "2026-12-22T17:47:44.265Z"
+      },
+      {
+        "name": "love.",
+        "artists": "wave to earth",
+        "album": "0.1 flaws and all.",
+        "art": "https://i.scdn.co/image/ab67616d00001e0224f8c3ad20b7c6cfecb5832e",
+        "url": "https://open.spotify.com/track/5mtTAScDytxMMqZj14NmlN",
+        "playedAt": "2026-12-22T17:43:09.078Z"
+      },
+      {
+        "name": "serena joy",
+        "artists": "Olivia Rodrigo",
+        "album": "serena joy",
+        "art": "https://i.scdn.co/image/ab67616d00001e02aeb1724f09a75effb3879bf8",
+        "url": "https://open.spotify.com/track/6LJYBq1h5GElQO4sKFdRA9",
+        "playedAt": "2026-12-22T13:27:02.108Z"
+      },
+      {
+        "name": "Style",
+        "artists": "Taylor Swift",
+        "album": "1989",
+        "art": "https://i.scdn.co/image/ab67616d00001e029abdf14e6058bd3903686148",
+        "url": "https://open.spotify.com/track/4lIxdJw6W3Fg4vUIYCB0S5",
+        "playedAt": "2026-12-22T13:23:55.773Z"
+      },
+      {
+        "name": "Training Wheels",
+        "artists": "Melanie Martinez",
+        "album": "Cry Baby (Deluxe Edition)",
+        "art": "https://i.scdn.co/image/ab67616d00001e023899712512f50a8d9e01e951",
+        "url": "https://open.spotify.com/track/3EGW6TGGbdk6Ys1Y3HU3lj",
+        "playedAt": "2026-12-22T13:20:04.230Z"
+      },
+      {
+        "name": "Boys",
+        "artists": "ADÉLA",
+        "album": "PRIMA",
+        "art": "https://i.scdn.co/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
+        "url": "https://open.spotify.com/track/5QHdBMFvD4ow4ePzZRNZQB",
+        "playedAt": "2026-12-22T13:16:38.101Z"
+      },
+      {
+        "name": "less",
+        "artists": "Olivia Rodrigo",
+        "album": "you seem pretty sad for a girl so in love",
+        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
+        "url": "https://open.spotify.com/track/16xRAbH0vI3iKvDEhWQ4ZO",
+        "playedAt": "2026-12-22T13:14:12.900Z"
+      },
       {
         "name": "All I Want for Christmas Is You",
         "artists": "Mariah Carey",
@@ -10,62 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02c0862332847213b151ffab31",
         "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
         "playedAt": "2026-12-21T22:47:42.473Z"
-      },
-      {
-        "name": "Please Come Home for Christmas - 2013 Remaster",
-        "artists": "Eagles",
-        "album": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
-        "art": "https://i.scdn.co/image/ab67616d00001e026d4362a2b2e39422000f8ed3",
-        "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
-        "playedAt": "2026-12-21T22:45:06.728Z"
-      },
-      {
-        "name": "Happy Xmas (War Is Over) - Remastered 2010",
-        "artists": "John Lennon, Yoko Ono",
-        "album": "Signature Box",
-        "art": "https://i.scdn.co/image/ab67616d00001e0261a389971d7842d02b0623ab",
-        "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
-        "playedAt": "2026-12-21T22:42:08.822Z"
-      },
-      {
-        "name": "Christmas (Baby Please Come Home)",
-        "artists": "Darlene Love",
-        "album": "Darlene Love Feat. Winter Wonderland",
-        "art": "https://i.scdn.co/image/ab67616d00001e02fd7a4fa3bc9f9ce069a647f4",
-        "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO",
-        "playedAt": "2026-12-21T22:38:33.973Z"
-      },
-      {
-        "name": "Underneath the Tree",
-        "artists": "Kelly Clarkson",
-        "album": "Wrapped In Red",
-        "art": "https://i.scdn.co/image/ab67616d00001e02bd7d6900edd4d3f7d0f160a1",
-        "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR",
-        "playedAt": "2026-12-21T22:35:47.025Z"
-      },
-      {
-        "name": "Last Christmas",
-        "artists": "Wham!",
-        "album": "LAST CHRISTMAS",
-        "art": "https://i.scdn.co/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-        "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-        "playedAt": "2026-12-21T22:31:56.824Z"
-      },
-      {
-        "name": "All Alone on Christmas",
-        "artists": "Darlene Love",
-        "album": "Christmas Voices",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c6bfc89223b119a7ed332a28",
-        "url": "https://open.spotify.com/track/5LcXgvFrPx26X8ZexNMT0s",
-        "playedAt": "2026-12-21T22:27:33.324Z"
-      },
-      {
-        "name": "back to friends",
-        "artists": "sombr",
-        "album": "back to friends",
-        "art": "https://i.scdn.co/image/ab67616d00001e027fd4049ad3b037358cf809ef",
-        "url": "https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6",
-        "playedAt": "2026-12-21T21:53:06.629Z"
       }
     ],
     "top": [
@@ -77,32 +77,11 @@
         "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
       },
       {
-        "name": "Nice To Each Other",
-        "artists": "Olivia Dean",
-        "album": "Nice To Each Other",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
-        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
-      },
-      {
         "name": "A Couple Minutes",
         "artists": "Olivia Dean",
         "album": "The Art of Loving",
         "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
         "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
-      },
-      {
-        "name": "Baby Steps",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
-      },
-      {
-        "name": "Man I Need",
-        "artists": "Olivia Dean",
-        "album": "Man I Need",
-        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
       },
       {
         "name": "hate that i made you love me",
@@ -112,6 +91,13 @@
         "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
       },
       {
+        "name": "Baby Steps",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
+      },
+      {
         "name": "petal",
         "artists": "Ariana Grande",
         "album": "petal",
@@ -119,11 +105,25 @@
         "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
       },
       {
-        "name": "Lady Lady",
+        "name": "So Easy (To Fall In Love)",
         "artists": "Olivia Dean",
-        "album": "Lady Lady",
-        "art": "https://i.scdn.co/image/ab67616d00001e02567808375ab783974642afd0",
-        "url": "https://open.spotify.com/track/1XwbJNPOcLuSRTQNR9zz4r"
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397"
+      },
+      {
+        "name": "Nice To Each Other",
+        "artists": "Olivia Dean",
+        "album": "Nice To Each Other",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
+        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
+      },
+      {
+        "name": "Man I Need",
+        "artists": "Olivia Dean",
+        "album": "Man I Need",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
+        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
       }
     ],
     "genres": [
