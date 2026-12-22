@@ -1,108 +1,87 @@
 {
-  "updatedAt": "2026-09-15T23:56:13.815Z",
+  "updatedAt": "2026-12-22T06:30:44.148Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "New Light",
-        "artists": "John Mayer",
-        "album": "Sob Rock",
-        "art": "https://i.scdn.co/image/ab67616d00001e02779063301154e835a91a35e0",
-        "url": "https://open.spotify.com/track/4T6FWA703h6H7zk1FoSARw",
-        "playedAt": "2026-09-15T23:46:39.717Z"
+        "name": "All I Want for Christmas Is You",
+        "artists": "Mariah Carey",
+        "album": "Merry Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c0862332847213b151ffab31",
+        "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+        "playedAt": "2026-12-21T22:47:42.473Z"
       },
       {
-        "name": "Rein Me In (with Olivia Dean)",
-        "artists": "Sam Fender, Olivia Dean",
-        "album": "People Watching (Deluxe Edition)",
-        "art": "https://i.scdn.co/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
-        "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
-        "playedAt": "2026-09-15T23:43:01.724Z"
+        "name": "Please Come Home for Christmas - 2013 Remaster",
+        "artists": "Eagles",
+        "album": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
+        "art": "https://i.scdn.co/image/ab67616d00001e026d4362a2b2e39422000f8ed3",
+        "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+        "playedAt": "2026-12-21T22:45:06.728Z"
       },
       {
-        "name": "Sugar Talking",
-        "artists": "Sabrina Carpenter",
-        "album": "Man’s Best Friend",
-        "art": "https://i.scdn.co/image/ab67616d00001e02b1863bf95557ea7f357c4947",
-        "url": "https://open.spotify.com/track/5B3GZOZYXNzWpUXQC42hxZ",
-        "playedAt": "2026-09-15T23:37:21.340Z"
+        "name": "Happy Xmas (War Is Over) - Remastered 2010",
+        "artists": "John Lennon, Yoko Ono",
+        "album": "Signature Box",
+        "art": "https://i.scdn.co/image/ab67616d00001e0261a389971d7842d02b0623ab",
+        "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
+        "playedAt": "2026-12-21T22:42:08.822Z"
       },
       {
-        "name": "Beyond",
-        "artists": "Leon Bridges",
-        "album": "Good Thing",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d8ba7edac14684336ba0f507",
-        "url": "https://open.spotify.com/track/1Omt5bfz1tZUCqd26HxbS0",
-        "playedAt": "2026-09-15T23:34:17.074Z"
+        "name": "Christmas (Baby Please Come Home)",
+        "artists": "Darlene Love",
+        "album": "Darlene Love Feat. Winter Wonderland",
+        "art": "https://i.scdn.co/image/ab67616d00001e02fd7a4fa3bc9f9ce069a647f4",
+        "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO",
+        "playedAt": "2026-12-21T22:38:33.973Z"
       },
       {
-        "name": "The Hardest Part (feat. Leon Bridges)",
-        "artists": "Olivia Dean, Leon Bridges",
-        "album": "The Hardest Part (feat. Leon Bridges)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a99c466f806031aaebbfa9b6",
-        "url": "https://open.spotify.com/track/1fXALB3kb14ngMRGNdV5wD",
-        "playedAt": "2026-09-15T23:30:15.974Z"
+        "name": "Underneath the Tree",
+        "artists": "Kelly Clarkson",
+        "album": "Wrapped In Red",
+        "art": "https://i.scdn.co/image/ab67616d00001e02bd7d6900edd4d3f7d0f160a1",
+        "url": "https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR",
+        "playedAt": "2026-12-21T22:35:47.025Z"
       },
       {
-        "name": "Dive",
-        "artists": "Olivia Dean",
-        "album": "Messy",
-        "art": "https://i.scdn.co/image/ab67616d00001e02cac9b52107643faf13a7587b",
-        "url": "https://open.spotify.com/track/36vmaZyO0iAE6FZ7287fg2",
-        "playedAt": "2026-09-15T23:27:19.440Z"
+        "name": "Last Christmas",
+        "artists": "Wham!",
+        "album": "LAST CHRISTMAS",
+        "art": "https://i.scdn.co/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+        "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+        "playedAt": "2026-12-21T22:31:56.824Z"
       },
       {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
-        "playedAt": "2026-09-15T23:23:16.379Z"
+        "name": "All Alone on Christmas",
+        "artists": "Darlene Love",
+        "album": "Christmas Voices",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c6bfc89223b119a7ed332a28",
+        "url": "https://open.spotify.com/track/5LcXgvFrPx26X8ZexNMT0s",
+        "playedAt": "2026-12-21T22:27:33.324Z"
       },
       {
-        "name": "Let Alone The One You Love",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/3Vd4fHzwS6pBS3muymjiDi",
-        "playedAt": "2026-09-15T23:19:43.887Z"
+        "name": "back to friends",
+        "artists": "sombr",
+        "album": "back to friends",
+        "art": "https://i.scdn.co/image/ab67616d00001e027fd4049ad3b037358cf809ef",
+        "url": "https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6",
+        "playedAt": "2026-12-21T21:53:06.629Z"
       }
     ],
     "top": [
-      {
-        "name": "You'll Be Back",
-        "artists": "Jonathan Groff, Original Broadway Cast of Hamilton",
-        "album": "Hamilton (Original Broadway Cast Recording)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d72fb5571087bca0a2fed008",
-        "url": "https://open.spotify.com/track/6OG1S805gIrH5nAQbEOPY3"
-      },
-      {
-        "name": "Let Alone The One You Love",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/3Vd4fHzwS6pBS3muymjiDi"
-      },
-      {
-        "name": "Coming Up Roses",
-        "artists": "Harry Styles",
-        "album": "Kiss All The Time. Disco, Occasionally.",
-        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
-        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"
-      },
-      {
-        "name": "Man I Need",
-        "artists": "Olivia Dean",
-        "album": "Man I Need",
-        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
-      },
       {
         "name": "War Pigs / Luke's Wall - 2012 - Remaster",
         "artists": "Black Sabbath",
         "album": "Paranoid (Remaster)",
         "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
         "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
+      },
+      {
+        "name": "Nice To Each Other",
+        "artists": "Olivia Dean",
+        "album": "Nice To Each Other",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
+        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
       },
       {
         "name": "A Couple Minutes",
@@ -112,11 +91,32 @@
         "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
       },
       {
-        "name": "The Art of Loving (Intro)",
+        "name": "Baby Steps",
         "artists": "Olivia Dean",
         "album": "The Art of Loving",
         "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/1TZgdopOZCUxpS5bp1i0Zz"
+        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
+      },
+      {
+        "name": "Man I Need",
+        "artists": "Olivia Dean",
+        "album": "Man I Need",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
+        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
+      },
+      {
+        "name": "hate that i made you love me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
+      },
+      {
+        "name": "petal",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
       },
       {
         "name": "Lady Lady",
@@ -128,11 +128,11 @@
     ],
     "genres": [
       "Pop",
-      "Alternative Rock",
       "Rock",
-      "Indie Pop",
+      "Alternative Rock",
       "Pop Rock",
-      "Classical"
+      "Dance-Pop",
+      "Pop Punk"
     ]
   },
   "letterboxd": {
