@@ -34,7 +34,8 @@ The visual system is settled. Build with the colors, fonts, shadows and componen
 - **Cached files.** Pages load CSS and JS with a version, like `style.css?v=28`. When you change one of those files, raise its number on every page that loads it, or returning visitors keep the old copy.
 - **Image sizes.** Keep `width` and `height` on every content `<img>`, and keep the global `img{ height:auto; }` rule. Without that rule, images stretch to full height on phones.
 - **Large images.** Web versions live in `assets/slots/` as `.webp`. Give big ones a smaller copy, named by width like `ae-cover-700.webp`, and load it with `srcset` and `sizes`.
-- **Shared page code.** There are no templates, so the nav, footer, theme script and analytics tag are repeated in all five pages. Change them in all five.
+- **Shared page code.** There are no templates, so the nav, footer, theme script and analytics tag are repeated in all five pages and in `404.html`. Change them in all six. `404.html` can load at any address, so its links and files start with `/`.
+- **Link previews.** Each page has its own `og:` tags and an image in `assets/social/` (1200x630 `.jpg`, because some apps can't show `.webp`). Update them when a title or cover changes.
 
 ## Automatic updates
 
@@ -44,6 +45,8 @@ A scheduled GitHub Action commits fresh Spotify, Letterboxd and photo data to `m
 - Merge `origin/main` into your branch before you push. If those generated files conflict, take the version from `main`. If git refuses because of "unrelated histories", the clone is shallow: run `git fetch --unshallow origin` and merge again.
 
 ## Before and after a change
+
+Start by giving Karan one full list of the changes you want to make. Then put everything Karan approves into a single pull request and merge, not one for each change.
 
 1. Run `node scripts/lint-content.mjs`. It checks the pages for em-dashes, "shipped" claims and missing alt text, and it also runs on every pull request.
 2. Serve the folder locally (`python3 -m http.server`) and look at the changed pages at phone and desktop width, in light and dark mode. The About page cards load data, so they don't fill in when you open the file directly.
