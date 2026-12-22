@@ -133,6 +133,13 @@ html[data-theme="dark"] .skip-link{ background:#f0e9dc; color:#1c1a17; }
 @media (pointer:coarse){
   .nav-links a::before, .hov-navlink::before{ content:""; position:absolute; inset:-15px -8px; }
 }
+/* smallest phones: tighten the menu so the whole dark mode switch fits.
+   !important because the case-study menus are styled inline. */
+@media (max-width:359px){
+  nav:not([data-sidenav]){ padding-left:16px !important; padding-right:16px !important; gap:10px !important; }
+  nav:not([data-sidenav]) > div{ gap:10px !important; }
+  .nav-links a, .hov-navlink{ font-size:14px !important; }
+}
 
 /* ---------- hero ---------- */
 .hero{
