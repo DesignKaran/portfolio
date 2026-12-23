@@ -847,13 +847,14 @@ img.cs-cover{ height:auto; border-radius:28px; }
 .pin-btn::before{ content:""; position:absolute; inset:-7px; }
 .pin.is-linked, .pin-btn.is-linked{ box-shadow:0 0 0 4px rgba(206,99,70,0.55); }
 @media (prefers-reduced-motion: no-preference){
-  .pin, .pin-btn{ transition:scale .45s cubic-bezier(0.34,1.56,0.64,1), box-shadow .25s ease; }
-  .pin.is-linked{ scale:1.4; animation:pin-hop .6s cubic-bezier(0.34,1.3,0.5,1); }
-  .pin-btn.is-linked{ scale:1.18; }
+  .pin, .pin-btn{ transition:scale .26s cubic-bezier(0.34,1.56,0.64,1), box-shadow .2s ease; }
+  .pin.is-linked{ scale:1.3; animation:pin-pop .38s ease-in-out; }
+  .pin-btn.is-linked{ scale:1.14; }
 }
-@keyframes pin-hop{
-  0%{ scale:1; transform:none; } 35%{ scale:1.55; transform:translateY(-10px); }
-  65%{ scale:1.3; transform:none; } 82%{ transform:translateY(-3px); } 100%{ scale:1.4; transform:none; }
+/* One quick pop that settles: a single overshoot, then a slight dip into place. */
+@keyframes pin-pop{
+  0%{ scale:1; transform:none; } 42%{ scale:1.42; transform:translateY(-4px); }
+  74%{ scale:1.27; transform:none; } 100%{ scale:1.3; transform:none; }
 }
 /* Desktop: the notes stay in view while the tall screen scrolls past. */
 @media (min-width:900px) and (min-height:680px){ .pin-notes{ position:sticky; top:32px; } }
