@@ -1,8 +1,48 @@
 {
-  "updatedAt": "2026-12-23T00:59:18.003Z",
+  "updatedAt": "2026-12-23T06:59:42.669Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "No Vacancy",
+        "artists": "Nightly",
+        "album": "Honest",
+        "art": "https://i.scdn.co/image/ab67616d00001e0236fad8b35542ccd84072bf54",
+        "url": "https://open.spotify.com/track/7vO0kj8IiweKoPDorOz1ii",
+        "playedAt": "2026-12-23T06:17:46.119Z"
+      },
+      {
+        "name": "time flies when you're having fun",
+        "artists": "Nightly",
+        "album": "songs to drive to",
+        "art": "https://i.scdn.co/image/ab67616d00001e02137999ac7d3e06a30148a7b6",
+        "url": "https://open.spotify.com/track/40NJ03qIfgkogL4vQ9MCmc",
+        "playedAt": "2026-12-23T05:17:07.303Z"
+      },
+      {
+        "name": "like i do",
+        "artists": "Nightly",
+        "album": "wear your heart out",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e96f38bf03cdfb2f6dabf792",
+        "url": "https://open.spotify.com/track/1Kv8m6PoButMY2kWtrx10u",
+        "playedAt": "2026-12-23T05:13:37.017Z"
+      },
+      {
+        "name": "blue jeans",
+        "artists": "Nightly",
+        "album": "BASEBALL IN AMERICA",
+        "art": "https://i.scdn.co/image/ab67616d00001e0295a09e7e22023677158c74f0",
+        "url": "https://open.spotify.com/track/7q1gpficL24cFryPdqDYKH",
+        "playedAt": "2026-12-23T05:10:43.011Z"
+      },
+      {
+        "name": "about you",
+        "artists": "NOTD, Nightly",
+        "album": "NOTED...EP",
+        "art": "https://i.scdn.co/image/ab67616d00001e02abe65a8138057640579ccc06",
+        "url": "https://open.spotify.com/track/5Q9TqsxESs6B2GqOambNLm",
+        "playedAt": "2026-12-23T05:07:56.578Z"
+      },
       {
         "name": "one more time",
         "artists": "Nightly",
@@ -26,49 +66,66 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02d77f9406ec48fca1d5b2b636",
         "url": "https://open.spotify.com/track/3hvYKHpBudF35iuarxzEhM",
         "playedAt": "2026-12-23T00:46:57.315Z"
-      },
-      {
-        "name": "ballerina",
-        "artists": "Nightly",
-        "album": "BASEBALL IN AMERICA",
-        "art": "https://i.scdn.co/image/ab67616d00001e0295a09e7e22023677158c74f0",
-        "url": "https://open.spotify.com/track/0KKP8PdMtdgsUzEVcUuUpy",
-        "playedAt": "2026-12-23T00:43:38.451Z"
-      },
-      {
-        "name": "Miss When You Missed Me (feat. Nightly)",
-        "artists": "Knox, Nightly",
-        "album": "I'm So Good At Being Alone?",
-        "art": "https://i.scdn.co/image/ab67616d00001e02df261cceaff03b65cfea106b",
-        "url": "https://open.spotify.com/track/7Gm6cBK34R3Nyh8RPnyzVa",
-        "playedAt": "2026-12-23T00:40:59.787Z"
-      },
-      {
-        "name": "where do we go from here",
-        "artists": "Nightly",
-        "album": "songs to drive to",
-        "art": "https://i.scdn.co/image/ab67616d00001e02137999ac7d3e06a30148a7b6",
-        "url": "https://open.spotify.com/track/2Nc3V2M3CPwcA3AugLukV1",
-        "playedAt": "2026-12-23T00:38:05.469Z"
-      },
-      {
-        "name": "overdrive",
-        "artists": "Nightly",
-        "album": "THE VOID PART 2",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d77f9406ec48fca1d5b2b636",
-        "url": "https://open.spotify.com/track/2NKwbW7nqSX3jITgdh0sgz",
-        "playedAt": "2026-12-23T00:35:32.597Z"
-      },
-      {
-        "name": "RODEO QUEEN",
-        "artists": "Nightly",
-        "album": "BASEBALL IN AMERICA",
-        "art": "https://i.scdn.co/image/ab67616d00001e0295a09e7e22023677158c74f0",
-        "url": "https://open.spotify.com/track/4Opqgw7BxwZOuMDk3aK0eL",
-        "playedAt": "2026-12-23T00:32:12.383Z"
       }
     ],
-    "top": [],
+    "top": [
+      {
+        "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+        "artists": "Black Sabbath",
+        "album": "Paranoid (Remaster)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
+      },
+      {
+        "name": "A Couple Minutes",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
+      },
+      {
+        "name": "hate that i made you love me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
+      },
+      {
+        "name": "Baby Steps",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
+      },
+      {
+        "name": "petal",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
+      },
+      {
+        "name": "So Easy (To Fall In Love)",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397"
+      },
+      {
+        "name": "Nice To Each Other",
+        "artists": "Olivia Dean",
+        "album": "Nice To Each Other",
+        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
+        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
+      },
+      {
+        "name": "Man I Need",
+        "artists": "Olivia Dean",
+        "album": "Man I Need",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
+        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
+      }
+    ],
     "genres": [
       "Pop",
       "Rock",
