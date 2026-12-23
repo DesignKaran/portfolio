@@ -256,7 +256,8 @@
     });
 
     Array.prototype.forEach.call(document.querySelectorAll('img'), function (im) {
-      if (lb.contains(im)) return;
+      // An image inside a link (the next-project cover) opens that page instead.
+      if (lb.contains(im) || im.closest('a')) return;
       im.style.cursor = 'zoom-in';
       im.setAttribute('role', 'button');
       im.setAttribute('tabindex', '0');
@@ -323,6 +324,45 @@
     return update;
   }
 
+  // ---------- numbered pins on a screenshot, linked to the notes beside it ----------
+  // Pointing at a note, or focusing or tapping its number, makes the matching pin
+  // hop, and pointing at a pin does the same to its note. Where the screenshot
+  // scrolls inside its own frame (phones), the number also scrolls it to the pin.
+  function initPins() {
+    var fig = document.querySelector('[data-pin-fig]');
+    if (!fig) return;
+    var reducedQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var scroller = fig.querySelector('.em-phone-scroll');
+
+    function link(n, on) {
+      Array.prototype.forEach.call(fig.querySelectorAll('[data-pin="' + n + '"]'), function (el) {
+        el.classList.toggle('is-linked', on);
+      });
+    }
+
+    Array.prototype.forEach.call(fig.querySelectorAll('[data-pin]'), function (el) {
+      var n = el.getAttribute('data-pin');
+      var isButton = el.classList.contains('pin-btn');
+      var target = isButton ? el.closest('.pin-note') : el;
+      target.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') link(n, true); });
+      target.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') link(n, false); });
+      if (!isButton) return;
+      el.addEventListener('focus', function () { link(n, true); });
+      el.addEventListener('blur', function () { link(n, false); });
+      el.addEventListener('click', function () {
+        // Safari doesn't focus a button on click, so set the highlight here too.
+        el.focus({ preventScroll: true });
+        link(n, true);
+        var pin = fig.querySelector('.pin[data-pin="' + n + '"]');
+        if (!scroller || !pin || scroller.scrollHeight <= scroller.clientHeight + 8) return;
+        var smooth = reducedQuery.matches ? 'auto' : 'smooth';
+        scroller.scrollTo({ top: pin.offsetTop - scroller.clientHeight / 2, behavior: smooth });
+        var box = scroller.getBoundingClientRect();
+        if (box.top < 0 || box.bottom > window.innerHeight) scroller.scrollIntoView({ block: 'center', behavior: smooth });
+      });
+    });
+  }
+
   // ---------- wide figures: mobile swipe affordance ----------
   // Some diagram tables overflow horizontally on small screens with no visual
   // cue. Tag them for a right-edge fade (CSS .hscroll) and add a small hint
@@ -351,6 +391,7 @@
   function init() {
     initAccordions();
     initLightbox();
+    initPins();
     var updateSidenav = initSidenav();
     var updateToTop = initToTop();
     var updateCallouts = initCallouts();

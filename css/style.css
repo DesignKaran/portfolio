@@ -240,50 +240,50 @@ html[data-theme="dark"] .skip-link{ background:#f0e9dc; color:#1c1a17; }
 .card-grid{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(min(390px,100%),1fr));
-  gap:26px; margin-top:38px;
+  gap:clamp(44px,5.4vw,68px) 26px; margin-top:38px;
 }
 
+/* A project is its image, with the words straight on the page (no box around both). */
 .card{
-  background:var(--surface); border:1px solid var(--line); border-radius:28px;
-  overflow:hidden; display:flex; flex-direction:column;
-  box-shadow:0 1px 0 rgba(28,26,23,0.03), 0 12px 28px -22px rgba(28,26,23,0.30);
+  display:flex; flex-direction:column;
   cursor:pointer; outline:none; text-decoration:none; color:inherit;
-  transition:transform .5s cubic-bezier(0.34,1.56,0.64,1), border-radius .5s cubic-bezier(0.34,1.56,0.64,1), box-shadow .4s ease, opacity .6s cubic-bezier(.22,1,.36,1);
 }
-.card:hover, .card:focus-visible{
-  transform:translateY(-8px); border-radius:14px;
-  box-shadow:0 24px 46px -24px rgba(28,26,23,0.42);
-}
-.card:focus-visible{ outline:2px solid #ce6346; outline-offset:3px; }
+.card:focus-visible{ outline:2px solid #ce6346; outline-offset:8px; border-radius:28px; }
 
-/* Third project spans the full row (no orphaned half-width card) and lays out
-   horizontally where there is room, using only existing card pieces. */
-.card--wide{ grid-column:1 / -1; }
-@media (min-width:840px){
-  .card--wide{ flex-direction:row; align-items:stretch; }
-  .card--wide .card-media{ flex:0 0 56%; aspect-ratio:auto; }
-  .card--wide .card-body{ flex:1 1 auto; justify-content:center; padding:28px; }
-  .card--wide .card-tags{ margin-top:4px; }
-  .card--wide .card-media{ max-height:460px; }
-}
-
-.card-media{ overflow:hidden; }
+.card-media{ overflow:hidden; border-radius:28px; }
 .card-media-square{ aspect-ratio:1/1; }
 .card-media-4-3{ aspect-ratio:4/3; }
 .card-media img{ display:block; width:100%; height:100%; object-fit:cover; }
 
-.card-body{ display:flex; flex-direction:column; flex:1 1 auto; padding:20px 20px 22px; }
+.card-body{ display:flex; flex-direction:column; padding:22px 0 0; }
 .card-body h3{
-  margin:0; font-family:'Bricolage Grotesque',sans-serif; font-size:1.5rem;
-  font-variation-settings:'opsz' 18,'wght' 620,'wdth' 90;
-  letter-spacing:-0.01em; line-height:1.05;
+  margin:0; font-family:'Bricolage Grotesque',sans-serif; font-size:clamp(1.75rem,2.9vw,2.2rem);
+  font-variation-settings:'opsz' 28,'wght' 600,'wdth' 90;
+  letter-spacing:-0.016em; line-height:1.04;
 }
-.card-body p{ margin:8px 0 16px; font:400 15px/1.5 'Inter',sans-serif; color:var(--ink-2); }
-.card-tags{ display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
-.card-tags span{
-  font:500 12.5px/1 'Inter',sans-serif; color:var(--ink-3);
-  background:var(--chip-bg); border:1px solid var(--chip-line);
-  padding:6px 11px; border-radius:999px;
+.card-body p{ margin:10px 0 12px; max-width:52ch; font:400 16px/1.5 'Inter',sans-serif; color:var(--ink-2); }
+.card-tags{ display:flex; flex-wrap:wrap; font:500 14px/1.5 'Inter',sans-serif; color:var(--ink-3); }
+.card-tags span + span::before{ content:"·"; margin:0 0.5em; }
+
+/* Third project spans the full row (no orphaned half-width card), with its image
+   beside its words where there is room. */
+.card--wide{ grid-column:1 / -1; }
+@media (min-width:840px){
+  .card--wide{ flex-direction:row; align-items:center; gap:clamp(28px,4vw,48px); }
+  .card--wide .card-media{ flex:0 0 62%; }
+  .card--wide .card-body{ flex:1 1 0; min-width:0; padding:0; }
+}
+
+/* Point at a project and one corner of its image springs into a big curve. */
+@media (prefers-reduced-motion: no-preference){
+  .card-media, .next-media{ transition:border-radius .55s cubic-bezier(0.34,1.56,0.64,1); }
+  .card:hover .card-media, .card:focus-visible .card-media,
+  .next-card:hover .next-media, .next-card:focus-visible .next-media{ border-bottom-right-radius:clamp(90px,14vw,150px); }
+}
+/* Without the spring, the title is underlined instead. */
+@media (prefers-reduced-motion: reduce){
+  .card:hover h3, .card:focus-visible h3,
+  .next-card:hover .next-title, .next-card:focus-visible .next-title{ text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:0.16em; }
 }
 
 /* ---------- footer ---------- */
@@ -404,7 +404,6 @@ html[data-theme="dark"] .tt-moon{ opacity:1; transform:rotate(0deg) scale(1); }
 /* ---------- dark-mode polish for class-based components ---------- */
 html[data-theme="dark"] .toy-face{ background:#26221b; }
 html[data-theme="dark"] .toy-hint{ color:#9a9184; }
-html[data-theme="dark"] .card{ box-shadow:0 1px 0 rgba(0,0,0,0.2), 0 12px 28px -22px rgba(0,0,0,0.6); }
 
 /* ---------- about: "When I'm not designing" cards ---------- */
 .hobbies{ margin-top:clamp(32px,5vw,48px); }
@@ -424,8 +423,21 @@ html[data-theme="dark"] .card{ box-shadow:0 1px 0 rgba(0,0,0,0.2), 0 12px 28px -
 .hobby-icon{ width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
 .hobby--wander .hobby-icon{ background:#ffd23f; }
 .hobby--puzzle .hobby-icon{ background:#ce6346; }
-/* Strategy card shares a row with the (taller) photo mosaic: keep its copy centered */
-.hobby--puzzle{ display:flex; flex-direction:column; justify-content:center; }
+
+/* Photos and puzzles sit straight on the page, across the full width. Listening and
+   Watching keep their box because they work like small widgets. */
+.hobby--open{ grid-column:1 / -1; min-height:0; padding:0; border:0; border-radius:0; background:none; }
+.hobby--open:hover{ transform:none; box-shadow:none; }
+.hobby--open.hobby--wander{ margin-top:clamp(30px,4.4vw,48px); }
+.hobby--open.hobby--puzzle{
+  display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:18px; align-items:center;
+  margin-top:clamp(28px,4vw,44px);
+}
+.hobby--open.hobby--puzzle .hobby-icon{ width:64px; height:64px; grid-row:1 / span 2; }
+.hobby--open.hobby--puzzle .hobby-title{ margin:0; align-self:end; }
+.hobby--open.hobby--puzzle p{ align-self:start; }
+.hobby--open .hobby-title{ font-size:clamp(20px,2.4vw,24px); margin-bottom:4px; }
+.hobby--open p{ font-size:15px; line-height:1.55; }
 
 /* Wandering: photos as small tilted prints, in the poster/cover row rhythm */
 .wander-refresh{
@@ -437,7 +449,7 @@ html[data-theme="dark"] .card{ box-shadow:0 1px 0 rgba(0,0,0,0.2), 0 12px 28px -
 .wander-refresh svg{ display:block; }
 .wander-refresh.spin svg{ animation:wander-spin .55s cubic-bezier(0.34,1.56,0.64,1); }
 @keyframes wander-spin{ from{ transform:rotate(0deg); } to{ transform:rotate(360deg); } }
-.print-row{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; padding:6px 4px 2px; }
+.print-row{ display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(14px,2vw,24px); padding:8px 6px 4px; }
 .print-row--3{ grid-template-columns:repeat(3,1fr); }
 .print-row--2{ grid-template-columns:repeat(2,1fr); }
 .print-row--1{ grid-template-columns:1fr; }
@@ -450,13 +462,13 @@ html[data-theme="dark"] .card{ box-shadow:0 1px 0 rgba(0,0,0,0.2), 0 12px 28px -
 .print:nth-child(3){ transform:rotate(-1deg); }
 .print:nth-child(4){ transform:rotate(2deg); }
 .print-frame{
-  padding:6px 6px 14px; border-radius:12px;
+  padding:clamp(7px,0.9vw,10px) clamp(7px,0.9vw,10px) clamp(18px,2.4vw,28px); border-radius:16px;
   background:var(--surface-2); border:1px solid var(--line-2);
   box-shadow:0 1px 0 rgba(28,26,23,0.04), 0 8px 16px -14px rgba(28,26,23,0.5);
   transition:box-shadow .3s ease;
 }
 .print-photo{
-  display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:7px;
+  display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:9px;
   background:var(--chip-bg); transition:transform .6s cubic-bezier(0.22,1,0.36,1);
 }
 .print-frame{ overflow:hidden; }
@@ -465,7 +477,7 @@ html[data-theme="dark"] .card{ box-shadow:0 1px 0 rgba(0,0,0,0.2), 0 12px 28px -
 .print:hover .print-photo, .print:focus-visible .print-photo{ transform:scale(1.04); }
 .print:focus-visible .print-frame{ border-color:#ce6346; }
 html[data-theme="dark"] .print-frame{ background:#2a251f; }
-@media (max-width:560px){
+@media (max-width:699px){
   .print-row, .print-row--3{ grid-template-columns:repeat(2,1fr); }
 }
 .hobby-title{
@@ -560,6 +572,7 @@ a.now-chip:hover, a.now-chip:focus-visible{ background:#ffd23f; color:#1c1a17; }
 .hobby--watching .now-chip-label{ display:block; margin:0 0 8px; color:var(--ink-3); }
 .hobby--watching .fav-label{ color:#ce6346; }
 .now-updated{ margin:12px 0 0 !important; font:400 11.5px/1 'Inter',sans-serif !important; color:var(--ink-3) !important; }
+.hobby--open .now-updated{ margin-top:20px !important; font:400 15px/1.55 'Inter',sans-serif !important; color:var(--ink-2) !important; }
 
 /* ---------- lightbox close button (overlay is inline-styled per page) ---------- */
 .lb-close{
@@ -716,6 +729,150 @@ html.theme-ripple::view-transition-new(root){
   from{ clip-path:circle(0px at var(--ripple-x,100%) var(--ripple-y,0%)); }
   to{ clip-path:circle(var(--ripple-r,150vmax) at var(--ripple-x,100%) var(--ripple-y,0%)); }
 }
+
+/* ---------- page to page: covers grow into pages (cross-document View Transitions) ----------
+   A project's image has the same name on the home page, on its own page, and in the
+   "Next project" link, so the browser grows one into the other. The @view-transition rule
+   that turns this on sits in each page's <head>: from this file it can arrive after the
+   first paint, and the browser then skips the movement. The script beside it sets data-vt
+   to the projects involved, so other covers stay still. Browsers without support, and
+   visitors with reduced motion, get a normal page load. */
+html[data-vt~="em"] .cover-em{ view-transition-name:cover-em; }
+html[data-vt~="sb"] .cover-sb{ view-transition-name:cover-sb; }
+html[data-vt~="ae"] .cover-ae{ view-transition-name:cover-ae; }
+::view-transition-group(cover-em), ::view-transition-group(cover-sb), ::view-transition-group(cover-ae){
+  animation-duration:.55s; animation-timing-function:cubic-bezier(0.34,1.3,0.5,1);
+}
+/* Arriving this way, the page fades in as a whole, so its pieces don't fade in again.
+   (.vt-in is set by the script in <head>.) */
+html.vt-in [data-load], html.vt-in [data-reveal]{ opacity:1; transform:none; }
+
+/* ---------- case studies: shared pieces ---------- */
+/* The footer's shapes as polygons with 60 points each, so any one can morph into another. */
+:root{
+  --shape-cookie:polygon(100% 50%,99% 55%,96% 60%,92% 64%,88% 67%,85% 70%,83% 74%,83% 79%,81% 85%,79% 90%,75% 93%,70% 95%,64% 94%,59% 93%,54% 91%,50% 90%,46% 91%,41% 93%,36% 94%,30% 95%,25% 93%,21% 90%,19% 85%,17% 79%,17% 74%,15% 70%,12% 67%,8% 64%,4% 60%,1% 55%,0% 50%,1% 45%,4% 40%,8% 36%,12% 33%,15% 30%,17% 26%,17% 21%,19% 15%,21% 10%,25% 7%,30% 5%,36% 6%,41% 7%,46% 9%,50% 10%,54% 9%,59% 7%,64% 6%,70% 5%,75% 7%,79% 10%,81% 15%,83% 21%,83% 26%,85% 30%,88% 33%,92% 36%,96% 40%,99% 45%);
+  --shape-clover:polygon(100% 50%,99% 55%,97% 60%,93% 64%,89% 67%,84% 70%,80% 72%,77% 74%,74% 77%,72% 80%,70% 84%,67% 89%,64% 93%,60% 97%,55% 99%,50% 100%,45% 99%,40% 97%,36% 93%,33% 89%,30% 84%,28% 80%,26% 77%,23% 74%,20% 72%,16% 70%,11% 67%,7% 64%,3% 60%,1% 55%,0% 50%,1% 45%,3% 40%,7% 36%,11% 33%,16% 30%,20% 28%,23% 26%,26% 23%,28% 20%,30% 16%,33% 11%,36% 7%,40% 3%,45% 1%,50% 0%,55% 1%,60% 3%,64% 7%,67% 11%,70% 16%,72% 20%,74% 23%,77% 26%,80% 28%,84% 30%,89% 33%,93% 36%,97% 40%,99% 45%);
+  --shape-flower:polygon(100% 50%,99% 55%,96% 60%,92% 64%,87% 67%,83% 69%,81% 72%,79% 76%,77% 80%,76% 85%,73% 91%,70% 95%,65% 98%,60% 98%,55% 97%,50% 94%,46% 91%,42% 88%,38% 86%,34% 85%,30% 85%,24% 85%,19% 85%,13% 83%,10% 79%,7% 75%,7% 69%,8% 64%,10% 58%,12% 54%,12% 50%,12% 46%,10% 42%,8% 36%,7% 31%,7% 25%,10% 21%,13% 17%,19% 15%,24% 15%,30% 15%,34% 15%,38% 14%,42% 12%,46% 9%,50% 6%,55% 3%,60% 2%,65% 2%,70% 5%,73% 9%,76% 15%,77% 20%,79% 24%,81% 28%,83% 31%,87% 33%,92% 36%,96% 40%,99% 45%);
+  --shape-sunny:polygon(100% 50%,98% 55%,95% 59%,91% 63%,89% 67%,88% 72%,88% 78%,87% 83%,83% 87%,78% 88%,72% 88%,67% 89%,63% 91%,59% 95%,55% 98%,50% 100%,45% 98%,41% 95%,37% 91%,33% 89%,28% 88%,22% 88%,17% 87%,13% 83%,12% 78%,12% 72%,11% 67%,9% 63%,5% 59%,2% 55%,0% 50%,2% 45%,5% 41%,9% 37%,11% 33%,12% 28%,12% 22%,13% 17%,17% 13%,22% 12%,28% 12%,33% 11%,37% 9%,41% 5%,45% 2%,50% 0%,55% 2%,59% 5%,63% 9%,67% 11%,72% 12%,78% 12%,83% 13%,87% 17%,88% 22%,88% 28%,89% 33%,91% 37%,95% 41%,98% 45%);
+  --shape-pentagon:polygon(97% 50%,95% 55%,94% 59%,93% 64%,91% 68%,90% 73%,88% 78%,86% 82%,83% 87%,79% 90%,75% 93%,70% 94%,65% 95%,60% 95%,55% 95%,50% 95%,45% 95%,40% 95%,35% 95%,30% 94%,25% 93%,21% 90%,17% 87%,14% 82%,12% 78%,10% 73%,9% 68%,7% 64%,6% 59%,5% 55%,3% 50%,2% 45%,1% 40%,2% 35%,5% 30%,8% 26%,12% 22%,16% 19%,20% 17%,24% 14%,28% 11%,31% 8%,35% 5%,40% 3%,45% 1%,50% 0%,55% 1%,60% 3%,65% 5%,69% 8%,72% 11%,76% 14%,80% 17%,84% 19%,88% 22%,92% 26%,95% 30%,98% 35%,99% 40%,98% 45%);
+  --shape-gem:polygon(100% 50%,100% 55%,100% 61%,100% 66%,100% 72%,100% 79%,99% 86%,97% 92%,92% 97%,86% 99%,79% 100%,72% 100%,66% 100%,61% 100%,55% 100%,50% 100%,45% 100%,39% 100%,34% 100%,28% 100%,21% 100%,14% 99%,8% 97%,3% 92%,1% 86%,0% 79%,0% 72%,0% 66%,0% 61%,0% 55%,0% 50%,0% 45%,0% 39%,0% 34%,0% 28%,0% 21%,1% 14%,3% 8%,8% 3%,14% 1%,21% 0%,28% 0%,34% 0%,39% 0%,45% 0%,50% 0%,55% 0%,61% 0%,66% 0%,72% 0%,79% 0%,86% 1%,92% 3%,97% 8%,99% 14%,100% 21%,100% 28%,100% 34%,100% 39%,100% 45%);
+}
+/* Each project's own color, set on the page wrapper. */
+.cs--em{ --proj:#0f5b43; --proj-on:#eaf3ee; }
+.cs--sb{ --proj:#4a90d9; --proj-on:#1c1a17; }
+.cs--ae{ --proj:#6686f7; --proj-on:#1c1a17; }
+
+/* Top of the page: words beside a large cover, stacked where there isn't room. */
+.cs-hero{
+  display:grid; gap:clamp(32px,4.4vw,52px); align-items:center;
+  padding:clamp(20px,4vw,48px) 0 clamp(36px,5vw,60px);
+}
+.cs-hero > *{ min-width:0; }
+.cs-cover{ display:block; width:100%; max-width:640px; }
+img.cs-cover{ height:auto; border-radius:28px; }
+@media (min-width:900px){
+  .cs-hero{ grid-template-columns:minmax(0,1fr) minmax(0,55%); }
+}
+
+/* Role, Team, Timeline, Tools: an open strip under a hairline. */
+.cs-facts{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:24px 36px; align-items:start;
+  padding-top:clamp(22px,3vw,28px); border-top:1px solid var(--line-2);
+}
+@media (min-width:760px){ .cs-facts{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
+
+/* Short text in open columns. */
+.cs-cols{ display:grid; grid-template-columns:minmax(0,1fr); gap:clamp(24px,3.4vw,38px) clamp(26px,3.6vw,44px); margin-bottom:clamp(30px,3.6vw,40px); }
+.cs-cols:last-child{ margin-bottom:0; }
+.cs-col{ padding-top:16px; border-top:1px solid var(--line-2); }
+@media (min-width:600px){ .cs-cols--2, .cs-cols--4, .cs-cols--6{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (min-width:760px){ .cs-cols--3, .cs-cols--6{ grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (min-width:1060px){ .cs-cols--4{ grid-template-columns:repeat(4,minmax(0,1fr)); } }
+
+/* Step numbers sit in the footer's shapes and change shape when you point at the step. */
+.shape-num{
+  flex:0 0 auto; width:52px; height:52px;
+  display:flex; align-items:center; justify-content:center;
+  background:var(--proj); color:var(--proj-on); font:700 18px/1 'Inter',sans-serif;
+  clip-path:var(--shape-a);
+}
+.shape-num--s{ width:34px; height:34px; font-size:14px; margin-top:-4px; }
+.shape-num[data-shape-n="1"]{ --shape-a:var(--shape-cookie); --shape-b:var(--shape-clover); }
+.shape-num[data-shape-n="2"]{ --shape-a:var(--shape-clover); --shape-b:var(--shape-sunny); }
+.shape-num[data-shape-n="3"]{ --shape-a:var(--shape-flower); --shape-b:var(--shape-gem); }
+.shape-num[data-shape-n="4"]{ --shape-a:var(--shape-sunny); --shape-b:var(--shape-flower); }
+.shape-num[data-shape-n="5"]{ --shape-a:var(--shape-pentagon); --shape-b:var(--shape-cookie); }
+.shape-num[data-shape-n="6"]{ --shape-a:var(--shape-gem); --shape-b:var(--shape-pentagon); }
+.cs-step{ display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:16px; align-content:start; }
+.cs-step > .shape-num{ grid-row:1 / span 2; }
+@media (min-width:760px){
+  .cs-step{ display:block; }
+  .cs-step > .shape-num{ margin-bottom:16px; }
+}
+@media (prefers-reduced-motion: no-preference){
+  .shape-num{ transition:clip-path .55s cubic-bezier(0.34,1.56,0.64,1), scale .55s cubic-bezier(0.34,1.56,0.64,1); }
+  .cs-step:hover .shape-num, .cs-step-row:hover .shape-num, .next-card:hover .shape-num, .next-card:focus-visible .shape-num{ clip-path:var(--shape-b); scale:1.12; }
+}
+
+/* Next project: its cover, with the title beside it (the layout of the page it opens). */
+.next-card{ display:grid; gap:clamp(24px,4.4vw,52px); align-items:center; color:var(--ink); text-decoration:none; }
+.next-card:focus-visible{ outline:2px solid #ce6346; outline-offset:8px; border-radius:28px; }
+.next-label{ font:600 11px/1 ui-monospace,Menlo,monospace; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-3); }
+.next-title{
+  margin-top:14px; font-family:'Bricolage Grotesque',sans-serif;
+  font-size:clamp(2.2rem,4.6vw,3.5rem); line-height:0.98; letter-spacing:-0.024em;
+  font-variation-settings:'opsz' 48,'wght' 560,'wdth' 88;
+}
+.next-desc{ margin-top:14px; max-width:40ch; text-wrap:pretty; font:400 16px/1.55 'Inter',sans-serif; color:var(--ink-2); }
+.next-go{ margin-top:24px; font-size:24px; }
+.next-media{ display:block; overflow:hidden; border-radius:28px; }
+.next-media img{ display:block; width:100%; height:auto; }
+@media (min-width:700px){ .next-card{ grid-template-columns:minmax(0,1fr) minmax(0,48%); } }
+@media (max-width:699px){ .next-go{ display:none; } }
+
+/* ElderMotion's Community screen: numbered pins on the screen, matching notes beside it. */
+.pin-fig{ display:flex; flex-wrap:wrap; gap:clamp(28px,5vw,64px); }
+.pin-phone{ flex:0 0 auto; width:clamp(286px,32vw,360px); max-width:100%; }
+.pin-notes{ flex:1 1 360px; min-width:0; align-self:flex-start; display:flex; flex-direction:column; gap:22px; }
+.pin-note{ display:flex; gap:14px; align-items:flex-start; }
+.pin, .pin-btn{
+  display:flex; align-items:center; justify-content:center; border-radius:50%;
+  background:#0f5b43; color:#ffffff; font:700 13px/1 'Inter',sans-serif;
+}
+.pin{
+  position:absolute; width:26px; height:26px; translate:-50% -50%;
+  border:2px solid #ffffff; box-shadow:0 3px 8px rgba(0,0,0,0.35);
+}
+.pin-btn{ position:relative; flex:0 0 auto; width:32px; height:32px; margin-top:-3px; padding:0; border:0; cursor:pointer; font-size:14px; }
+.pin-btn::before{ content:""; position:absolute; inset:-7px; }
+.pin.is-linked, .pin-btn.is-linked{ box-shadow:0 0 0 4px rgba(206,99,70,0.55); }
+@media (prefers-reduced-motion: no-preference){
+  .pin, .pin-btn{ transition:scale .26s cubic-bezier(0.34,1.56,0.64,1), box-shadow .2s ease; }
+  .pin.is-linked{ scale:1.3; animation:pin-pop .38s ease-in-out; }
+  .pin-btn.is-linked{ scale:1.14; }
+}
+/* One quick pop that settles: a single overshoot, then a slight dip into place. */
+@keyframes pin-pop{
+  0%{ scale:1; transform:none; } 42%{ scale:1.42; transform:translateY(-4px); }
+  74%{ scale:1.27; transform:none; } 100%{ scale:1.3; transform:none; }
+}
+/* Desktop: the notes stay in view while the tall screen scrolls past. */
+@media (min-width:900px) and (min-height:680px){ .pin-notes{ position:sticky; top:32px; } }
+@media (max-width:699px){ .pin-phone{ margin:0 auto; } }
+
+/* AI Study Buddy phone screens. The files have clear space around the phone, so a
+   negative margin (a share of the width) lines the phone itself up with the layout. */
+.sb-phone{ display:block; width:var(--w); max-width:none; margin:0 calc(var(--w) * -0.0446); }
+.sb-phone--s{ --w:clamp(120px,40vw,165px); }
+.sb-phone--m{ --w:241px; }
+.sb-phone--a{ --w:307px; }
+@media (min-width:1060px){
+  .sb-phone--s{ --w:214px; }
+  .sb-phone--m{ --w:310px; }
+  .sb-phone--a{ --w:373px; }
+}
+/* Lets the phone's shadow show past the edge of a figure that scrolls sideways. */
+.fig-bleed{ margin:0 -20px; padding:0 20px; }
 
 /* ---------- footer credit icons (custom drawn, M3-expressive hover) ----------
    .footer-inner is pointer-events:none (the drag shapes pass through the text block),

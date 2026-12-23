@@ -27,6 +27,8 @@ The visual system is settled. Build with the colors, fonts, shadows and componen
   - the "type toy" on the home page (the shape that cycles through words)
   - the Aeries and Quickbase names and branding
 - A first visit opens in light mode. After that, the site remembers the visitor's choice.
+- Boxes are for things a reader should stop at: My contribution, How might we, the scope and limitation notes, and parts inside a diagram. On the About page, the Spotify and Letterboxd cards keep theirs too. Everything else sits open on the page.
+- The movements are settled: project covers grow into their pages, pins and notes link up on the ElderMotion Community screen, step numbers change shape, and project images spring one corner on hover. Ask before you add another one. Scroll-in animations were removed on purpose.
 - Animations need a `prefers-reduced-motion` version.
 
 ## Things that break easily

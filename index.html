@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(){try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script>(function(){var d=document.documentElement;function k(u){return /eldermotion/.test(u)?"em":/ai-study/.test(u)?"sb":/aeries/.test(u)?"ae":"";}function mark(e,u){if(e.viewTransition)d.setAttribute("data-vt",u?k(location.pathname)+" "+k(u):"em sb ae");else d.removeAttribute("data-vt");}addEventListener("pageswap",function(e){var a=e.activation;mark(e,a&&a.entry&&a.entry.url);});addEventListener("pagereveal",function(e){var a=window.navigation&&navigation.activation;mark(e,a&&a.from&&a.from.url);if(e.viewTransition){d.classList.add("vt-in");var f=function(){d.removeAttribute("data-vt");};e.viewTransition.finished.then(f,f);}});})();</script>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MG99PZXCXY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MG99PZXCXY');</script>
@@ -23,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=32">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-orange.svg">
 <link rel="alternate icon" href="assets/favicon-orange.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -78,7 +80,7 @@
     <div class="card-grid">
 
       <a class="card" data-reveal data-reveal-group="cards" href="eldermotion-case-study.html" aria-label="ElderMotion case study">
-        <div class="card-media card-media-square">
+        <div class="card-media card-media-square cover-em">
           <img src="assets/slots/em-cover.webp" srcset="assets/slots/em-cover-700.webp 700w, assets/slots/em-cover.webp 1400w" sizes="(max-width: 840px) calc(100vw - 40px), 536px" alt="ElderMotion app: the Community and Activity Overview screens, with large labeled buttons" width="1400" height="1400" loading="lazy">
         </div>
         <div class="card-body">
@@ -93,7 +95,7 @@
       </a>
 
       <a class="card" data-reveal data-reveal-group="cards" href="ai-study-buddy-case-study.html" aria-label="AI Study Buddy case study">
-        <div class="card-media card-media-square">
+        <div class="card-media card-media-square cover-sb">
           <img src="assets/slots/sb-cover.webp" srcset="assets/slots/sb-cover-700.webp 700w, assets/slots/sb-cover.webp 1400w" sizes="(max-width: 840px) calc(100vw - 40px), 536px" alt="AI Study Buddy home dashboard showing today's focus and a ranked task list" width="1400" height="1400" loading="lazy">
         </div>
         <div class="card-body">
@@ -108,8 +110,8 @@
       </a>
 
       <a class="card card--wide" data-reveal data-reveal-group="cards" href="aeries-case-study.html" aria-label="Aeries Infrastructure Dashboard case study">
-        <div class="card-media card-media-4-3">
-          <img src="assets/slots/ae-card.webp" srcset="assets/slots/ae-card-700.webp 700w, assets/slots/ae-card.webp 1400w" sizes="(max-width: 840px) calc(100vw - 40px), 616px" alt="Aeries infrastructure milestone dashboard on a laptop" width="1400" height="1050" loading="lazy">
+        <div class="card-media card-media-4-3 cover-ae">
+          <img src="assets/slots/ae-card.webp" srcset="assets/slots/ae-card-700.webp 700w, assets/slots/ae-card.webp 1400w" sizes="(max-width: 840px) calc(100vw - 40px), 682px" alt="Aeries infrastructure milestone dashboard on a laptop" width="1400" height="1050" loading="lazy">
         </div>
         <div class="card-body">
           <h3>Aeries Infrastructure Dashboard</h3>
