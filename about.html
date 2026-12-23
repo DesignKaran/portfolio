@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(){try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script>(function(){var d=document.documentElement;function k(u){return /eldermotion/.test(u)?"em":/ai-study/.test(u)?"sb":/aeries/.test(u)?"ae":"";}function mark(e,u){if(e.viewTransition)d.setAttribute("data-vt",u?k(location.pathname)+" "+k(u):"em sb ae");else d.removeAttribute("data-vt");}addEventListener("pageswap",function(e){var a=e.activation;mark(e,a&&a.entry&&a.entry.url);});addEventListener("pagereveal",function(e){var a=window.navigation&&navigation.activation;mark(e,a&&a.from&&a.from.url);if(e.viewTransition){d.classList.add("vt-in");var f=function(){d.removeAttribute("data-vt");};e.viewTransition.finished.then(f,f);}});})();</script>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MG99PZXCXY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MG99PZXCXY');</script>
@@ -23,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=32">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-orange.svg">
 <link rel="alternate icon" href="assets/favicon-orange.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -100,16 +102,13 @@
     pointer-events:none; overflow:visible;
   }
 
-  .about-quote{
-    margin:clamp(30px,4.5vw,44px) 0 0; position:relative; overflow:hidden;
-    background:#ce6346; color:#ffffff; border-radius:28px;
-    padding:clamp(26px,4.5vw,44px) clamp(24px,5vw,52px);
-  }
+  /* Large open text, like the statements in the case studies */
+  .about-quote{ margin:clamp(44px,6.5vw,76px) 0 clamp(48px,7vw,84px); }
   .about-quote p{
     margin:0; font-family:'Bricolage Grotesque',sans-serif;
-    font-size:clamp(20px,3.2vw,30px); line-height:1.22; letter-spacing:-0.012em;
-    font-variation-settings:'opsz' 28,'wght' 600,'wdth' 92;
-    max-width:34ch; position:relative;
+    font-size:clamp(1.8rem,4.4vw,3rem); line-height:1.12; letter-spacing:-0.02em;
+    font-variation-settings:'opsz' 40,'wght' 520,'wdth' 90;
+    max-width:26ch;
   }
 
 
@@ -199,7 +198,7 @@
             <p>The last few films I logged, with my ratings, via Letterboxd.</p>
           </div>
         </div>
-        <div class="hobby hobby--wander" data-reveal data-now="wander">
+        <div class="hobby hobby--wander hobby--open" data-reveal data-now="wander">
           <div class="hobby-head">
             <span class="hobby-kicker"><span class="now-dot" aria-hidden="true"></span>Wandering</span>
             <button class="hobby-src wander-refresh" type="button" aria-label="Show different photos" hidden>
@@ -214,7 +213,7 @@
             <p>New cities, parks, and museums, where I quietly collect inspiration the world hands me.</p>
           </div>
         </div>
-        <div class="hobby hobby--puzzle" data-reveal>
+        <div class="hobby hobby--puzzle hobby--open" data-reveal>
           <div class="hobby-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 4.2 A1.9 1.9 0 0 1 13.8 4.2 V5.2 H17 A1.3 1.3 0 0 1 18.3 6.5 V9.7 H17.3 A1.9 1.9 0 0 0 17.3 13.5 H18.3 V16.7 A1.3 1.3 0 0 1 17 18 H13.8 V17 A1.9 1.9 0 0 0 10 17 V18 H6.8 A1.3 1.3 0 0 1 5.5 16.7 V13.5 H6.5 A1.9 1.9 0 0 0 6.5 9.7 H5.5 V6.5 A1.3 1.3 0 0 1 6.8 5.2 H10 Z" stroke="#fdf2ec" stroke-width="1.8" stroke-linejoin="round"></path></svg>
           </div>

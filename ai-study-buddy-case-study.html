@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(){try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script>(function(){var d=document.documentElement;function k(u){return /eldermotion/.test(u)?"em":/ai-study/.test(u)?"sb":/aeries/.test(u)?"ae":"";}function mark(e,u){if(e.viewTransition)d.setAttribute("data-vt",u?k(location.pathname)+" "+k(u):"em sb ae");else d.removeAttribute("data-vt");}addEventListener("pageswap",function(e){var a=e.activation;mark(e,a&&a.entry&&a.entry.url);});addEventListener("pagereveal",function(e){var a=window.navigation&&navigation.activation;mark(e,a&&a.from&&a.from.url);if(e.viewTransition){d.classList.add("vt-in");var f=function(){d.removeAttribute("data-vt");};e.viewTransition.finished.then(f,f);}});})();</script>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MG99PZXCXY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MG99PZXCXY');</script>
@@ -23,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=32">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-studybuddy.svg">
 <link rel="alternate icon" href="assets/favicon-studybuddy.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -40,12 +42,11 @@
   .hov-accent:hover, .hov-accent:focus-visible{ color:#ce6346 !important; }
   .hov-figma:hover, .hov-figma:focus-visible{ transform:scale(1.04); background:#275f9b !important; }
   .hov-totop:hover, .hov-totop:focus-visible{ transform:scale(1.08); border-radius:44% 56% 56% 44% / 56% 44% 58% 42%; background:#275f9b !important; }
-  .hov-lift:hover, .hov-lift:focus-visible{ transform:translateY(-4px); }
 </style>
 </head>
 <body>
 
-<div style="min-height:100vh;background:#f2ecdd;color:#1c1a17;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;">
+<div class="cs--sb" style="min-height:100vh;background:#f2ecdd;color:#1c1a17;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;">
 
   <a class="skip-link" href="#main-content">Skip to content</a>
 
@@ -72,8 +73,8 @@
   <div id="main-content" tabindex="-1" style="max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,40px);outline:none;">
 
     <!-- HERO -->
-    <section id="top" data-screen-label="Hero" style="padding:clamp(20px,4vw,48px) 0 clamp(36px,5vw,60px);display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,64px);align-items:center;">
-      <div style="flex:1 1 420px;min-width:280px;">
+    <section id="top" data-screen-label="Hero" class="cs-hero">
+      <div>
         <div data-reveal="" style="display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-bottom:22px;">
           <span style="font:600 11.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;color:#1d4d7d;background:#dce9f8;border:1px solid rgba(74,144,217,0.4);padding:7px 12px;border-radius:999px;">Human-AI interaction</span>
         </div>
@@ -84,14 +85,14 @@
           <a href="https://www.figma.com/proto/13BVq0YwdKz0tKTdRq4GXA/AI-Study-Buddy--Copy-?node-id=17-90&amp;viewport=195%2C-596%2C0.19&amp;t=V90JSk9aIy0FPOGJ-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=46%3A1316&amp;page-id=1%3A489" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;background:#2e6fb4;color:#ffffff;font:600 15px/1 'Inter',sans-serif;text-decoration:none;box-shadow:0 12px 26px -14px rgba(46,111,180,0.7);transition:transform .3s cubic-bezier(0.34,1.56,0.64,1),background .25s ease;" class="hov-figma">▶ View the working Figma prototype</a>
         </div>
       </div>
-      <div data-reveal="" data-accent-lock="" style="flex:1 1 360px;min-width:280px;">
-        <img src="assets/slots/sb-cover.webp" srcset="assets/slots/sb-cover-700.webp 700w, assets/slots/sb-cover.webp 1400w" sizes="(max-width: 760px) calc(100vw - 40px), 490px" alt="AI Study Buddy home dashboard: today's focus, a ranked task list with time ranges, and colored priority dots" width="1400" height="1400" style="width:100%;display:block;box-shadow:0 30px 60px -34px rgba(28,26,23,0.5);border-radius:24px;aspect-ratio:1/1;object-fit:cover;">
+      <div data-accent-lock="">
+        <img class="cs-cover cover-sb" src="assets/slots/sb-cover.webp" srcset="assets/slots/sb-cover-700.webp 700w, assets/slots/sb-cover.webp 1400w" sizes="(max-width: 680px) calc(100vw - 40px), 640px" alt="AI Study Buddy home dashboard: today's focus, a ranked task list with time ranges, and colored priority dots" width="1400" height="1400">
       </div>
     </section>
 
     <!-- FACTS -->
     <section style="padding:0 0 clamp(20px,3vw,32px);">
-      <div data-reveal="" style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:20px;padding:clamp(20px,3vw,28px);box-shadow:0 1px 0 rgba(28,26,23,0.03),0 16px 36px -30px rgba(28,26,23,0.4);display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px 36px;align-items:start;">
+      <div data-reveal="" class="cs-facts">
         <div><div class="meta-label" style="font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;margin-bottom:7px;">Role</div><div style="font:500 14.5px/1.4 'Inter',sans-serif;color:#1c1a17;">UX designer · Algorithm &amp; user flow</div></div>
         <div><div class="meta-label" style="font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;margin-bottom:7px;">Team</div><div style="font:500 14.5px/1.45 'Inter',sans-serif;color:#1c1a17;">3 designers</div></div>
         <div><div class="meta-label" style="font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;margin-bottom:7px;">Timeline</div><div style="font:500 14.5px/1.4 'Inter',sans-serif;color:#1c1a17;">5 weeks</div></div>
@@ -166,22 +167,22 @@
         <p data-reveal="" style="margin:24px 0 0;font:400 clamp(15.5px,1.8vw,17px)/1.68 'Inter',sans-serif;color:#45403a;">We read published research and had informal conversations with working grad students. The conversations gave us a direction, but they don't prove anything. Most of the design rests on these four sources:</p>
       </div>
 
-      <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-top:20px;max-width:920px;">
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#1d4d7d;margin-bottom:7px;">Amershi et al. (2019)</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">We used the Guidelines for Human-AI Interaction as our design checklist.</p>
+      <div data-reveal="" class="cs-cols cs-cols--2" style="margin-top:28px;max-width:920px;">
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#1d4d7d;margin-bottom:7px;">Amershi et al. (2019)</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">We used the Guidelines for Human-AI Interaction as our design checklist.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#1d4d7d;margin-bottom:7px;">Kizilcec (2016)</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">This one covers transparency and trust in algorithmic interfaces. It's why every recommendation in the app comes with an explanation.</p>
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#1d4d7d;margin-bottom:7px;">Kizilcec (2016)</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">This one covers transparency and trust in algorithmic interfaces. It's why every recommendation in the app comes with an explanation.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#1d4d7d;margin-bottom:7px;">Sweller, cognitive load</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">Planning <em style="font-style:italic;">when</em> to study can take as much mental effort as the studying itself. We wanted to take that work off the student.</p>
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#1d4d7d;margin-bottom:7px;">Sweller, cognitive load</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">Planning <em style="font-style:italic;">when</em> to study can take as much mental effort as the studying itself. We wanted to take that work off the student.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#1d4d7d;margin-bottom:7px;">Horvitz (1999)</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">Mixed-initiative interfaces gave us a simple rule to design by: the app can suggest, but the student has the final say.</p>
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#1d4d7d;margin-bottom:7px;">Horvitz (1999)</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">Mixed-initiative interfaces gave us a simple rule to design by: the app can suggest, but the student has the final say.</p>
         </div>
       </div>
 
@@ -202,7 +203,7 @@
       <div data-reveal="" data-accent-lock="" style="margin-top:clamp(28px,4vw,40px);">
         <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:14px;"><span style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;">Figure · Conceptual model</span><span style="font:400 12.5px/1.4 'Inter',sans-serif;color:#8a8274;">how the research became a system</span></div>
         <div style="overflow-x:auto;">
-          <div style="width:100%;min-width:640px;background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);padding:clamp(24px,3vw,40px);">
+          <div style="width:100%;min-width:640px;padding:4px 0;">
             <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 20,'wght' 500,'wdth' 96;font-size:20px;color:#1c1a17;">How the system fits together</div>
             <div style="margin-top:8px;font:400 12.5px/1.4 'Inter',sans-serif;color:#6f6a61;">The conceptual model we built from the research</div>
 
@@ -241,7 +242,7 @@
             </div>
             <div style="position:absolute;left:50%;right:calc(16.667% - 16px);top:100%;height:46px;border-left:1.5px dashed #6f6a61;border-bottom:1.5px dashed #6f6a61;border-right:1.5px dashed #6f6a61;border-radius:0 0 10px 10px;">
               <svg width="13" height="8" viewBox="0 0 13 8" fill="none" aria-hidden="true" style="position:absolute;left:-7px;top:-4px;"><path d="M1 7 L6.5 1 L12 7" stroke="#6f6a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-              <div style="position:absolute;left:50%;bottom:-15px;transform:translateX(-50%);background:#faf3e6;padding:2px 10px;text-align:center;white-space:nowrap;">
+              <div style="position:absolute;left:50%;bottom:-15px;transform:translateX(-50%);background:#f2ecdd;padding:2px 10px;text-align:center;white-space:nowrap;">
                 <div style="font:500 12.5px/1.3 'Inter',sans-serif;color:#1c1a17;">Feedback loops</div>
                 <div style="font:400 11.5px/1.3 'Inter',sans-serif;color:#6f6a61;">done / not yet · more, less, exact</div>
               </div>
@@ -284,19 +285,19 @@
       <h2 data-reveal="" style="margin:16px 0 0;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(1.8rem,3.6vw,2.6rem);font-variation-settings:'opsz' 30,'wght' 580,'wdth' 90;letter-spacing:-0.018em;line-height:1.04;max-width:22ch;">What the app had to do</h2>
       <p data-reveal="" style="margin:22px 0 0;font:400 clamp(15.5px,1.8vw,17px)/1.68 'Inter',sans-serif;color:#45403a;max-width:760px;">We turned the research into a short list of requirements we could test.</p>
 
-      <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:24px;max-width:920px;">
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:15px;color:#1d4d7d;margin-bottom:12px;">Functional</div>
-          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font:400 13.5px/1.45 'Inter',sans-serif;color:#45403a;">
+      <div data-reveal="" class="cs-cols cs-cols--2" style="margin-top:28px;max-width:920px;">
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1d4d7d;margin-bottom:12px;">Functional</div>
+          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font:400 15px/1.5 'Inter',sans-serif;color:#45403a;">
             <li style="display:flex;gap:9px;"><span style="color:#4a90d9;font-weight:700;" aria-hidden="true">·</span>Parse course materials for due dates and weights</li>
             <li style="display:flex;gap:9px;"><span style="color:#4a90d9;font-weight:700;" aria-hidden="true">·</span>Estimate reading time against available calendar time</li>
             <li style="display:flex;gap:9px;"><span style="color:#4a90d9;font-weight:700;" aria-hidden="true">·</span>Explain every recommendation</li>
             <li style="display:flex;gap:9px;"><span style="color:#4a90d9;font-weight:700;" aria-hidden="true">·</span>Make the AI's mistakes quick to correct, including a hallucinated deadline</li>
           </ul>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:15px;color:#1d4d7d;margin-bottom:12px;">Non-functional</div>
-          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font:400 13.5px/1.45 'Inter',sans-serif;color:#45403a;">
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1d4d7d;margin-bottom:12px;">Non-functional</div>
+          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font:400 15px/1.5 'Inter',sans-serif;color:#45403a;">
             <li style="display:flex;gap:9px;"><span style="color:#4a90d9;font-weight:700;" aria-hidden="true">·</span>Show how decisions are made</li>
             <li style="display:flex;gap:9px;"><span style="color:#4a90d9;font-weight:700;" aria-hidden="true">·</span>Work with tools students already use, to keep adoption easy</li>
             <li style="display:flex;gap:9px;"><span style="color:#4a90d9;font-weight:700;" aria-hidden="true">·</span>Check only whether a calendar slot is busy or free, and never read event details</li>
@@ -310,7 +311,7 @@
       <!-- VISUAL 2 · PRINCIPLES MAPPING -->
       <div data-reveal="" data-accent-lock="" style="margin-top:24px;">
         <div style="overflow-x:auto;">
-          <div style="position:relative;width:100%;min-width:640px;background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);padding:clamp(24px,3vw,40px) clamp(24px,3vw,40px) clamp(22px,2.6vw,32px);">
+          <div style="position:relative;width:100%;min-width:640px;padding:4px 0;">
             <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 20,'wght' 500,'wdth' 96;font-size:20px;color:#1c1a17;">What each guideline turned into</div>
             <div style="margin-top:8px;font:400 12px/1.4 'Inter',sans-serif;color:#6f6a61;">From Amershi et al. (2019), Guidelines for Human-AI Interaction</div>
             <div style="margin-top:22px;display:flex;flex-direction:column;gap:12px;">
@@ -342,36 +343,36 @@
       <h3 data-reveal="" style="margin:clamp(34px,4vw,46px) 0 0;font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(1.3rem,2.4vw,1.7rem);font-variation-settings:'opsz' 22,'wght' 600,'wdth' 92;letter-spacing:-0.014em;">The core flow: a single loop</h3>
       <p data-reveal="" style="margin:12px 0 0;font:400 15px/1.6 'Inter',sans-serif;color:#45403a;max-width:760px;">The user flow I designed has two ways in: <strong style="font-weight:600;color:#1c1a17;">chat for a conversation and the dashboard for a glance</strong>. Both run on the same logic. Students can start with whichever suits the moment.</p>
 
-      <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px;margin-top:22px;">
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:18px;">
-          <div style="width:28px;height:28px;border-radius:9px;background:#4a90d9;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Inter',sans-serif;margin-bottom:11px;">1</div>
-          <div style="font:500 14px/1.35 'Inter',sans-serif;color:#1c1a17;margin-bottom:4px;">Connect</div>
-          <p style="margin:0;font:400 13px/1.5 'Inter',sans-serif;color:#524c43;">Calendar (Google or Outlook) and LMS (Canvas or Blackboard); optionally add personal context.</p>
+      <div data-reveal="" class="cs-cols cs-cols--6" style="margin-top:32px;">
+        <div class="cs-step">
+          <div class="shape-num" data-shape-n="1">1</div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1c1a17;margin-bottom:6px;">Connect</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#524c43;">Calendar (Google or Outlook) and LMS (Canvas or Blackboard); optionally add personal context.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:18px;">
-          <div style="width:28px;height:28px;border-radius:9px;background:#4a90d9;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Inter',sans-serif;margin-bottom:11px;">2</div>
-          <div style="font:500 14px/1.35 'Inter',sans-serif;color:#1c1a17;margin-bottom:4px;">Analyze</div>
-          <p style="margin:0;font:400 13px/1.5 'Inter',sans-serif;color:#524c43;">The AI reads schedule and readings and estimates effort.</p>
+        <div class="cs-step">
+          <div class="shape-num" data-shape-n="2">2</div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1c1a17;margin-bottom:6px;">Analyze</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#524c43;">The AI reads schedule and readings and estimates effort.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:18px;">
-          <div style="width:28px;height:28px;border-radius:9px;background:#4a90d9;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Inter',sans-serif;margin-bottom:11px;">3</div>
-          <div style="font:500 14px/1.35 'Inter',sans-serif;color:#1c1a17;margin-bottom:4px;">Prompt</div>
-          <p style="margin:0;font:400 13px/1.5 'Inter',sans-serif;color:#524c43;">A weekly nudge asks if the student is ready to plan the week.</p>
+        <div class="cs-step">
+          <div class="shape-num" data-shape-n="3">3</div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1c1a17;margin-bottom:6px;">Prompt</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#524c43;">A weekly nudge asks if the student is ready to plan the week.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:18px;">
-          <div style="width:28px;height:28px;border-radius:9px;background:#4a90d9;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Inter',sans-serif;margin-bottom:11px;">4</div>
-          <div style="font:500 14px/1.35 'Inter',sans-serif;color:#1c1a17;margin-bottom:4px;">Choose an entry point</div>
-          <p style="margin:0;font:400 13px/1.5 'Inter',sans-serif;color:#524c43;">Chat ("What should I focus on this week?") or the dashboard, a prioritized reading and assignment list.</p>
+        <div class="cs-step">
+          <div class="shape-num" data-shape-n="4">4</div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1c1a17;margin-bottom:6px;">Choose an entry point</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#524c43;">Chat ("What should I focus on this week?") or the dashboard, a prioritized reading and assignment list.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:18px;">
-          <div style="width:28px;height:28px;border-radius:9px;background:#4a90d9;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Inter',sans-serif;margin-bottom:11px;">5</div>
-          <div style="font:500 14px/1.35 'Inter',sans-serif;color:#1c1a17;margin-bottom:4px;">Complete</div>
-          <p style="margin:0;font:400 13px/1.5 'Inter',sans-serif;color:#524c43;">Tasks get done, with lightweight feedback on each.</p>
+        <div class="cs-step">
+          <div class="shape-num" data-shape-n="5">5</div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1c1a17;margin-bottom:6px;">Complete</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#524c43;">Tasks get done, with lightweight feedback on each.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:18px;">
-          <div style="width:28px;height:28px;border-radius:9px;background:#4a90d9;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 13px/1 'Inter',sans-serif;margin-bottom:11px;">6</div>
-          <div style="font:500 14px/1.35 'Inter',sans-serif;color:#1c1a17;margin-bottom:4px;">Learn ↺</div>
-          <p style="margin:0;font:400 13px/1.5 'Inter',sans-serif;color:#524c43;">The AI refines its next set of estimates, and the loop repeats.</p>
+        <div class="cs-step">
+          <div class="shape-num" data-shape-n="6">6</div>
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 620,'wdth' 92;font-size:18px;line-height:1.2;color:#1c1a17;margin-bottom:6px;">Learn ↺</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#524c43;">The AI refines its next set of estimates, and the loop repeats.</p>
         </div>
       </div>
 
@@ -398,30 +399,30 @@
 
       <div data-reveal="" data-accent-lock="" style="margin-top:22px;">
         <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:14px;"><span style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;">Figure · Onboarding flow</span></div>
-        <div style="background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;padding:clamp(18px,2.6vw,28px);box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);display:flex;flex-wrap:wrap;gap:clamp(26px,3.5vw,44px);width:fit-content;max-width:100%;overflow-x:auto;">
+        <div style="display:flex;flex-wrap:wrap;gap:clamp(26px,3.5vw,44px);">
           <div style="display:flex;gap:14px;align-items:flex-start;">
             <div style="display:flex;flex-direction:column;gap:9px;align-items:center;">
-              <img data-cutout src="assets/slots/sb-onb-1.webp" alt="Onboarding step asking to connect a calendar and LMS, each with its own Skip option" width="450" height="888" loading="lazy" style="width:164.7px;max-width:none;margin:0 -7.35px;display:block;aspect-ratio:450/888;">
+              <img data-cutout src="assets/slots/sb-onb-1.webp" alt="Onboarding step asking to connect a calendar and LMS, each with its own Skip option" width="450" height="888" loading="lazy" class="sb-phone sb-phone--s">
               <span style="font:500 12px/1 'Inter',sans-serif;color:#6f6a61;">Connect calendar and LMS</span>
             </div>
             <div style="align-self:center;margin-bottom:21px;display:flex;color:#a89f8d;">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
             </div>
             <div style="display:flex;flex-direction:column;gap:9px;align-items:center;">
-              <img data-cutout src="assets/slots/sb-onb-2.webp" alt="Confirmation screen showing Blackboard successfully connected" width="450" height="888" loading="lazy" style="width:164.7px;max-width:none;margin:0 -7.35px;display:block;aspect-ratio:450/888;">
+              <img data-cutout src="assets/slots/sb-onb-2.webp" alt="Confirmation screen showing Blackboard successfully connected" width="450" height="888" loading="lazy" class="sb-phone sb-phone--s">
               <span style="font:500 12px/1 'Inter',sans-serif;color:#6f6a61;">Blackboard connected</span>
             </div>
           </div>
           <div style="display:flex;gap:14px;align-items:flex-start;">
             <div style="display:flex;flex-direction:column;gap:9px;align-items:center;">
-              <img data-cutout src="assets/slots/sb-onb-3.webp" alt="Goals screen asking what the student is working toward, with skippable options" width="450" height="888" loading="lazy" style="width:164.7px;max-width:none;margin:0 -7.35px;display:block;aspect-ratio:450/888;">
+              <img data-cutout src="assets/slots/sb-onb-3.webp" alt="Goals screen asking what the student is working toward, with skippable options" width="450" height="888" loading="lazy" class="sb-phone sb-phone--s">
               <span style="font:500 12px/1 'Inter',sans-serif;color:#6f6a61;">"What are you working toward?"</span>
             </div>
             <div style="align-self:center;margin-bottom:21px;display:flex;color:#a89f8d;">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
             </div>
             <div style="display:flex;flex-direction:column;gap:9px;align-items:center;">
-              <img data-cutout src="assets/slots/sb-onb-4.webp" alt="Focus-area picker with a subject selected" width="450" height="888" loading="lazy" style="width:164.7px;max-width:none;margin:0 -7.35px;display:block;aspect-ratio:450/888;">
+              <img data-cutout src="assets/slots/sb-onb-4.webp" alt="Focus-area picker with a subject selected" width="450" height="888" loading="lazy" class="sb-phone sb-phone--s">
               <span style="font:500 12px/1 'Inter',sans-serif;color:#6f6a61;">Focus area selected</span>
             </div>
           </div>
@@ -443,7 +444,7 @@
       <!-- VISUAL 3 · DECISION TREE -->
       <div data-reveal="" data-accent-lock="" style="margin-top:24px;">
         <div style="overflow-x:auto;">
-          <div style="position:relative;width:100%;min-width:640px;background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);padding:clamp(24px,3vw,40px) clamp(24px,3vw,40px) clamp(22px,2.6vw,32px);">
+          <div style="position:relative;width:100%;min-width:640px;padding:4px 0;">
             <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 20,'wght' 500,'wdth' 96;font-size:20px;color:#1c1a17;">How the algorithm decides</div>
             <div style="margin-top:8px;font:400 12px/1.4 'Inter',sans-serif;color:#6f6a61;">The full decision tree</div>
 
@@ -510,10 +511,10 @@
       <!-- VISUAL 4 · ANNOTATED DASHBOARD -->
       <div data-reveal="" data-accent-lock="" style="margin-top:22px;">
         <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:14px;"><span style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;">Figure · The dashboard, annotated</span></div>
-        <div style="overflow-x:auto;">
-          <div data-anno-fig="" style="position:relative;width:100%;min-width:640px;background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);padding:clamp(24px,3vw,40px);display:flex;gap:clamp(32px,4.5vw,60px);align-items:center;">
-            <div style="position:relative;flex:0 0 auto;width:280px;">
-              <img data-cutout src="assets/slots/sb-dash-annotated.webp" alt="Home dashboard with annotation points on the time range, the Why this control, the reschedule action, and the priority dots" width="840" height="1658" loading="lazy" style="width:307px;max-width:none;margin:0 -13.5px;display:block;aspect-ratio:840/1658;">
+        <div class="fig-bleed" style="overflow-x:auto;">
+          <div data-anno-fig="" style="position:relative;width:100%;min-width:640px;padding:4px 0;display:flex;gap:clamp(32px,4.5vw,60px);align-items:center;">
+            <div style="position:relative;flex:0 0 auto;">
+              <img data-cutout src="assets/slots/sb-dash-annotated.webp" alt="Home dashboard with annotation points on the time range, the Why this control, the reschedule action, and the priority dots" width="840" height="1658" loading="lazy" class="sb-phone sb-phone--a">
               <span data-anno-dot="a" style="position:absolute;left:47.9%;top:36.4%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#ce6346;border:2px solid #ffffff;box-shadow:0 1px 4px rgba(28,26,23,0.4);"></span>
               <span data-anno-dot="b" style="position:absolute;left:22.6%;top:40%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#ce6346;border:2px solid #ffffff;box-shadow:0 1px 4px rgba(28,26,23,0.4);"></span>
               <span data-anno-dot="c" style="position:absolute;left:68.5%;top:46%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#ce6346;border:2px solid #ffffff;box-shadow:0 1px 4px rgba(28,26,23,0.4);"></span>
@@ -553,13 +554,13 @@
 
       <div data-reveal="" data-accent-lock="" style="margin-top:22px;">
         <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:14px;"><span style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;">Figure · Chat and reschedule</span></div>
-        <div style="background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;padding:clamp(18px,2.6vw,28px);box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);display:flex;flex-wrap:wrap;gap:22px;width:fit-content;max-width:100%;">
+        <div style="display:flex;flex-wrap:wrap;gap:clamp(26px,4.4vw,56px);">
           <div style="display:flex;flex-direction:column;gap:9px;align-items:center;">
-            <img data-cutout src="assets/slots/sb-chat.webp" alt="Chat screen answering what to focus on this week, with reasoning and a next action attached" width="660" height="1303" loading="lazy" style="width:241.1px;max-width:none;margin:0 -10.55px;display:block;aspect-ratio:660/1303;">
+            <img data-cutout src="assets/slots/sb-chat.webp" alt="Chat screen answering what to focus on this week, with reasoning and a next action attached" width="660" height="1303" loading="lazy" class="sb-phone sb-phone--m">
             <span style="font:500 12px/1 'Inter',sans-serif;color:#6f6a61;">"What should I focus on this week?"</span>
           </div>
           <div style="display:flex;flex-direction:column;gap:9px;align-items:center;">
-            <img data-cutout src="assets/slots/sb-resched.webp" alt="Reschedule screen offering calendar-aware alternative times for the student to confirm" width="660" height="1303" loading="lazy" style="width:241.1px;max-width:none;margin:0 -10.55px;display:block;aspect-ratio:660/1303;">
+            <img data-cutout src="assets/slots/sb-resched.webp" alt="Reschedule screen offering calendar-aware alternative times for the student to confirm" width="660" height="1303" loading="lazy" class="sb-phone sb-phone--m">
             <span style="font:500 12px/1 'Inter',sans-serif;color:#6f6a61;">"No problem. Let's find a new time."</span>
           </div>
         </div>
@@ -593,7 +594,7 @@
       <!-- VISUAL 7 · FLAW → FIX -->
       <div data-reveal="" data-accent-lock="" style="margin-top:clamp(26px,4vw,36px);">
         <div style="overflow-x:auto;">
-          <div style="position:relative;width:100%;min-width:640px;background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);padding:clamp(24px,3vw,40px) clamp(24px,3vw,40px) clamp(22px,2.6vw,32px);">
+          <div style="position:relative;width:100%;min-width:640px;padding:4px 0;">
             <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 20,'wght' 500,'wdth' 96;font-size:20px;color:#1c1a17;">What we caught in our own design</div>
             <div style="margin-top:8px;font:400 12px/1.4 'Inter',sans-serif;color:#6f6a61;">Heuristic evaluation against Nielsen's 10, run on our own prototype</div>
             <div style="margin-top:20px;display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;">
@@ -694,15 +695,14 @@
     <!-- 8 · NEXT -->
     <section id="next" data-screen-label="Next project" style="padding:clamp(40px,6vw,64px) 0 clamp(40px,6vw,64px);">
       <div data-reveal="" aria-hidden="true" style="height:1px;background:rgba(28,26,23,0.1);margin:0 0 clamp(30px,4.5vw,46px);"></div>
-      <a data-reveal="" href="aeries-case-study.html" style="display:block;text-decoration:none;background:#1c1a17;border-radius:22px;padding:clamp(26px,4vw,40px);box-shadow:0 20px 44px -30px rgba(28,26,23,0.7);transition:transform .35s cubic-bezier(0.34,1.56,0.64,1);" class="hov-lift">
-        <div style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.12em;text-transform:uppercase;color:#a9c9ef;margin-bottom:12px;">Next project</div>
-        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
-          <div>
-            <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 30,'wght' 580,'wdth' 90;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-0.018em;color:#faf3e6;">Aeries Infrastructure Dashboard</div>
-            <div style="margin-top:6px;font:400 14.5px/1.5 'Inter',sans-serif;color:rgba(250,243,230,0.7);max-width:46ch;">A solo redesign of an internal milestone dashboard, shaped by real developer constraints.</div>
-          </div>
-          <span style="flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#4a90d9;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;">→</span>
+      <a data-reveal="" class="next-card cs--ae" href="aeries-case-study.html">
+        <div>
+          <div class="next-label">Next project</div>
+          <div class="next-title">Aeries Infrastructure Dashboard</div>
+          <div class="next-desc">A solo redesign of an internal milestone dashboard, shaped by real developer constraints.</div>
+          <span class="shape-num next-go" data-shape-n="3">→</span>
         </div>
+        <span class="next-media cover-ae"><img src="assets/slots/ae-card.webp" srcset="assets/slots/ae-card-700.webp 700w, assets/slots/ae-card.webp 1400w" sizes="(max-width: 700px) calc(100vw - 40px), 528px" alt="" width="1400" height="1050" loading="lazy"></span>
       </a>
     </section>
 
@@ -753,6 +753,6 @@
 </div>
 
 <script src="js/main.js?v=8"></script>
-<script src="js/case-study.js?v=5"></script>
+<script src="js/case-study.js?v=6"></script>
 </body>
 </html>

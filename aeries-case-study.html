@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(){try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+<style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+<script>(function(){var d=document.documentElement;function k(u){return /eldermotion/.test(u)?"em":/ai-study/.test(u)?"sb":/aeries/.test(u)?"ae":"";}function mark(e,u){if(e.viewTransition)d.setAttribute("data-vt",u?k(location.pathname)+" "+k(u):"em sb ae");else d.removeAttribute("data-vt");}addEventListener("pageswap",function(e){var a=e.activation;mark(e,a&&a.entry&&a.entry.url);});addEventListener("pagereveal",function(e){var a=window.navigation&&navigation.activation;mark(e,a&&a.from&&a.from.url);if(e.viewTransition){d.classList.add("vt-in");var f=function(){d.removeAttribute("data-vt");};e.viewTransition.finished.then(f,f);}});})();</script>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MG99PZXCXY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-MG99PZXCXY');</script>
@@ -23,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=32">
 <link rel="icon" type="image/svg+xml" href="assets/favicon-aeries.svg">
 <link rel="alternate icon" href="assets/favicon-aeries.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -40,12 +42,11 @@
   .hov-accent:hover, .hov-accent:focus-visible{ color:#ce6346 !important; }
   .hov-figma:hover, .hov-figma:focus-visible{ transform:scale(1.04); background:#3452cf !important; }
   .hov-totop:hover, .hov-totop:focus-visible{ transform:scale(1.08); border-radius:44% 56% 56% 44% / 56% 44% 58% 42%; background:#3452cf !important; }
-  .hov-lift:hover, .hov-lift:focus-visible{ transform:translateY(-4px); }
 </style>
 </head>
 <body>
 
-<div style="min-height:100vh;background:#f2ecdd;color:#1c1a17;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;">
+<div class="cs--ae" style="min-height:100vh;background:#f2ecdd;color:#1c1a17;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;">
 
   <a class="skip-link" href="#main-content">Skip to content</a>
 
@@ -69,8 +70,8 @@
   <div id="main-content" tabindex="-1" style="max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,40px);outline:none;">
 
     <!-- HERO -->
-    <section id="top" data-screen-label="Hero" style="padding:clamp(20px,4vw,48px) 0 clamp(36px,5vw,60px);display:flex;flex-wrap:wrap;gap:clamp(32px,6vw,64px);align-items:center;">
-      <div style="flex:1 1 420px;min-width:280px;">
+    <section id="top" data-screen-label="Hero" class="cs-hero">
+      <div>
         <div data-reveal="" style="display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-bottom:22px;">
           <span style="font:600 11.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;color:#2c46b8;background:#e7ecfd;border:1px solid rgba(102,134,247,0.4);padding:7px 12px;border-radius:999px;">Industry work</span>
         </div>
@@ -81,22 +82,22 @@
           <a href="https://www.figma.com/proto/ti9e8nYBV9K3ah84zO17pD/GCC-Dashboard?node-id=296-883&amp;viewport=872%2C471%2C0.26&amp;t=wejv0F46HYY2iMfA-1&amp;scaling=scale-down&amp;content-scaling=responsive&amp;starting-point-node-id=296%3A883&amp;show-proto-sidebar=1&amp;page-id=296%3A882" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;background:#2c46b8;color:#eef2fd;font:600 15px/1 'Inter',sans-serif;text-decoration:none;box-shadow:0 12px 26px -14px rgba(44,70,184,0.7);transition:transform .3s cubic-bezier(0.34,1.56,0.64,1),background .25s ease;" class="hov-figma">▶ View the working Figma prototype</a>
         </div>
       </div>
-      <div data-reveal="" style="flex:1 1 400px;min-width:300px;">
-        <div style="background:#ffffff;border:1px solid #e3dccb;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(28,26,23,0.5);">
+      <div>
+        <div class="cs-cover cover-ae" style="background:#ffffff;border:1px solid #e3dccb;border-radius:18px;overflow:hidden;">
           <div style="display:flex;align-items:center;gap:8px;padding:11px 14px;border-bottom:1px solid #efe9da;background:#fbf8f0;">
             <span style="width:10px;height:10px;border-radius:50%;background:#e3dccb;"></span>
             <span style="width:10px;height:10px;border-radius:50%;background:#e3dccb;"></span>
             <span style="width:10px;height:10px;border-radius:50%;background:#e3dccb;"></span>
             <span style="flex:1 1 auto;max-width:340px;margin-left:8px;background:#f2ecdd;border-radius:999px;padding:5px 12px;font:500 11px/1 ui-monospace,Menlo,monospace;color:#6f6a61;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">aeries · infrastructure milestone dashboard</span>
           </div>
-          <img src="assets/slots/ae-cover.webp" srcset="assets/slots/ae-cover-700.webp 700w, assets/slots/ae-cover.webp 1442w" sizes="(max-width: 760px) calc(100vw - 40px), 508px" alt="The redesigned milestone dashboard: workstream sections with progress bars and a left-to-right milestone card grid" width="1442" height="1967" style="width:100%;display:block;aspect-ratio:1440/1000;object-fit:cover;">
+          <img src="assets/slots/ae-cover.webp" srcset="assets/slots/ae-cover-700.webp 700w, assets/slots/ae-cover.webp 1442w" sizes="(max-width: 680px) calc(100vw - 40px), 640px" alt="The redesigned milestone dashboard: workstream sections with progress bars and a left-to-right milestone card grid" width="1442" height="1967" style="width:100%;display:block;aspect-ratio:1440/1000;object-fit:cover;">
         </div>
       </div>
     </section>
 
     <!-- FACTS -->
     <section style="padding:0 0 clamp(20px,3vw,32px);">
-      <div data-reveal="" style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:20px;padding:clamp(20px,3vw,28px);box-shadow:0 1px 0 rgba(28,26,23,0.03),0 16px 36px -30px rgba(28,26,23,0.4);display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px 36px;align-items:start;">
+      <div data-reveal="" class="cs-facts">
         <div><div class="meta-label" style="font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;margin-bottom:7px;">Role</div><div style="font:500 14.5px/1.4 'Inter',sans-serif;color:#1c1a17;">Product designer · Sole designer</div></div>
         <div><div class="meta-label" style="font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;margin-bottom:7px;">Team</div><div style="font:500 14.5px/1.45 'Inter',sans-serif;color:#1c1a17;">Solo, embedded with developers and PMs</div></div>
         <div><div class="meta-label" style="font:600 10.5px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;margin-bottom:7px;">Timeline</div><div style="font:500 14.5px/1.4 'Inter',sans-serif;color:#1c1a17;">5 weeks</div></div>
@@ -151,7 +152,7 @@
       <div data-reveal="" data-accent-lock="" style="margin-top:clamp(26px,4vw,36px);">
         <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:14px;"><span style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;">Figure · The original dashboard, annotated</span></div>
         <div style="overflow-x:auto;">
-          <div style="width:100%;min-width:640px;max-width:860px;background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);padding:clamp(18px,2.6vw,28px);">
+          <div style="width:100%;min-width:640px;max-width:860px;">
             <div style="position:relative;width:100%;">
               <img src="assets/slots/ae-before.webp" alt="The original dashboard: two vertical milestone rails with summary cards floating between them and status scattered in small pills" width="1440" height="1747" loading="lazy" style="width:100%;display:block;border:1px solid #e3dccb;border-radius:10px;aspect-ratio:1440/1747;object-fit:cover;">
               <svg viewBox="0 0 1440 1747" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;">
@@ -183,16 +184,16 @@
         <p data-reveal="" style="margin:24px 0 0;font:400 clamp(15.5px,1.8vw,17px)/1.68 'Inter',sans-serif;color:#45403a;"><strong style="font-weight:600;color:#1c1a17;">The constraints.</strong> Three limits shaped the work:</p>
 
         <ol data-reveal="" style="margin:18px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:13px;counter-reset:none;">
-          <li style="display:flex;gap:13px;align-items:flex-start;font:400 15px/1.6 'Inter',sans-serif;color:#45403a;"><span style="flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:#6686F7;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 12.5px/1 'Inter',sans-serif;margin-top:1px;">1</span><span><strong style="font-weight:600;color:#1c1a17;">The existing Quickbase system.</strong> The redesign had to live inside the platform the tool was already built on.</span></li>
-          <li style="display:flex;gap:13px;align-items:flex-start;font:400 15px/1.6 'Inter',sans-serif;color:#45403a;"><span style="flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:#6686F7;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 12.5px/1 'Inter',sans-serif;margin-top:1px;">2</span><span><strong style="font-weight:600;color:#1c1a17;">Developer feasibility.</strong> The dev team reviewed my early concepts and told me what would take too much effort to build.</span></li>
-          <li style="display:flex;gap:13px;align-items:flex-start;font:400 15px/1.6 'Inter',sans-serif;color:#45403a;"><span style="flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:#6686F7;color:#1c1a17;display:flex;align-items:center;justify-content:center;font:700 12.5px/1 'Inter',sans-serif;margin-top:1px;">3</span><span><strong style="font-weight:600;color:#1c1a17;">One screen, no navigation.</strong> Stakeholders wanted the full picture without clicking through to other pages.</span></li>
+          <li class="cs-step-row" style="display:flex;gap:13px;align-items:flex-start;font:400 15px/1.6 'Inter',sans-serif;color:#45403a;"><span class="shape-num shape-num--s" data-shape-n="1">1</span><span><strong style="font-weight:600;color:#1c1a17;">The existing Quickbase system.</strong> The redesign had to live inside the platform the tool was already built on.</span></li>
+          <li class="cs-step-row" style="display:flex;gap:13px;align-items:flex-start;font:400 15px/1.6 'Inter',sans-serif;color:#45403a;"><span class="shape-num shape-num--s" data-shape-n="2">2</span><span><strong style="font-weight:600;color:#1c1a17;">Developer feasibility.</strong> The dev team reviewed my early concepts and told me what would take too much effort to build.</span></li>
+          <li class="cs-step-row" style="display:flex;gap:13px;align-items:flex-start;font:400 15px/1.6 'Inter',sans-serif;color:#45403a;"><span class="shape-num shape-num--s" data-shape-n="3">3</span><span><strong style="font-weight:600;color:#1c1a17;">One screen, no navigation.</strong> Stakeholders wanted the full picture without clicking through to other pages.</span></li>
         </ol>
       </div>
 
       <!-- VISUAL · CONSTRAINT-TO-RESPONSE DIAGRAM -->
       <div data-reveal="" data-accent-lock="" style="margin-top:clamp(24px,3.5vw,34px);">
         <div style="overflow-x:auto;">
-          <div style="width:100%;min-width:640px;max-width:820px;background:#ffffff;border:1px solid #e3dccb;border-radius:12px;padding:clamp(20px,2.8vw,28px) clamp(20px,3vw,30px);">
+          <div style="width:100%;min-width:640px;max-width:860px;padding:4px 0;">
             <div style="font:500 14px/1 'Inter',sans-serif;color:#1c1a17;">Three constraints, three responses</div>
             <div style="margin-top:20px;display:flex;flex-direction:column;gap:18px;">
               <div style="display:flex;align-items:center;gap:14px;">
@@ -245,7 +246,7 @@
       <!-- VISUAL · PROCESS STRIP -->
       <div data-reveal="" data-accent-lock="" style="margin-top:clamp(26px,4vw,36px);">
         <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:14px;"><span style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.1em;text-transform:uppercase;color:#7a7263;">Figure · The iteration story, three beats</span></div>
-        <div style="max-width:860px;background:#faf3e6;border:1px solid #e3dccb;border-radius:16px;box-shadow:0 18px 40px -30px rgba(28,26,23,0.4);padding:clamp(20px,3vw,28px);display:flex;flex-direction:column;gap:22px;">
+        <div style="max-width:860px;display:flex;flex-direction:column;gap:24px;">
           <div>
             <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:12px;"><span style="display:inline-flex;align-items:center;gap:8px;"><span style="flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:#6686F7;"></span><span style="font:500 14px/1.2 'Inter',sans-serif;color:#1c1a17;">01 Lo-fi probe</span></span><span style="font:400 12.5px/1.4 'Inter',sans-serif;color:#6f6a61;">A grayscale wireframe for early feedback</span></div>
             <img src="assets/LowFiRAW.png" alt="Grayscale low-fidelity wireframe: horizontal milestone rows with per-section progress bars, built to collect structural feedback cheaply" width="1440" height="1024" loading="lazy" style="width:100%;display:block;border:1px solid #e3dccb;border-radius:10px;aspect-ratio:1440/1024;object-fit:cover;">
@@ -253,7 +254,7 @@
           <div style="display:flex;justify-content:center;"><svg width="10" height="16" viewBox="0 0 10 16" fill="none" aria-hidden="true"><path d="M5 0 V11 M1 8 L5 12 L9 8" stroke="#6f6a61" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
           <div>
             <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:12px;"><span style="display:inline-flex;align-items:center;gap:8px;"><span style="flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:#6686F7;"></span><span style="font:500 14px/1.2 'Inter',sans-serif;color:#1c1a17;">02 Sleeper draft board</span></span><span style="font:400 12.5px/1.4 'Inter',sans-serif;color:#6f6a61;">The one-screen pattern I adapted</span></div>
-            <img src="assets/slots/ae-draft.webp" srcset="assets/slots/ae-draft-700.webp 700w, assets/slots/ae-draft.webp 1400w" sizes="(max-width: 760px) calc(100vw - 80px), 802px" alt="Sleeper fantasy football draft board: 150 sequential picks on one screen, color-coded and built from one repeating card" width="1400" height="803" loading="lazy" style="width:100%;display:block;border:1px solid #e3dccb;border-radius:10px;aspect-ratio:1800/1032;object-fit:cover;">
+            <img src="assets/slots/ae-draft.webp" srcset="assets/slots/ae-draft-700.webp 700w, assets/slots/ae-draft.webp 1400w" sizes="(max-width: 900px) calc(100vw - 40px), 860px" alt="Sleeper fantasy football draft board: 150 sequential picks on one screen, color-coded and built from one repeating card" width="1400" height="803" loading="lazy" style="width:100%;display:block;border:1px solid #e3dccb;border-radius:10px;aspect-ratio:1800/1032;object-fit:cover;">
           </div>
           <div style="display:flex;justify-content:center;"><svg width="10" height="16" viewBox="0 0 10 16" fill="none" aria-hidden="true"><path d="M5 0 V11 M1 8 L5 12 L9 8" stroke="#6f6a61" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
           <div>
@@ -328,22 +329,22 @@
 
       <p data-reveal="" style="margin:14px 0 0;max-width:760px;font:400 clamp(15.5px,1.8vw,17px)/1.68 'Inter',sans-serif;color:#45403a;">Working alone with developers taught me something that group projects at school hadn't. Every design decision costs something, and there's usually someone in the room who knows exactly what.</p>
 
-      <div data-reveal="" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-top:22px;max-width:920px;">
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#2c46b8;margin-bottom:7px;">Constraints made it simpler</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">Developer feasibility and one-screen visibility were the hardest requirements. They pushed me to a simpler, stronger pattern than I'd have designed without them.</p>
+      <div data-reveal="" class="cs-cols cs-cols--2" style="margin-top:28px;max-width:920px;">
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#2c46b8;margin-bottom:7px;">Constraints made it simpler</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">Developer feasibility and one-screen visibility were the hardest requirements. They pushed me to a simpler, stronger pattern than I'd have designed without them.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#2c46b8;margin-bottom:7px;">Rough wireframes get useful feedback</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">The grayscale wireframe did more for this project than anything else I made. It brought out the constraints while changing course was still cheap.</p>
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#2c46b8;margin-bottom:7px;">Rough wireframes get useful feedback</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">The grayscale wireframe did more for this project than anything else I made. It brought out the constraints while changing course was still cheap.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#2c46b8;margin-bottom:7px;">Look outside the industry</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">My best reference for a status board came from fantasy sports. I've looked for ideas in unrelated products ever since.</p>
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#2c46b8;margin-bottom:7px;">Look outside the industry</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">My best reference for a status board came from fantasy sports. I've looked for ideas in unrelated products ever since.</p>
         </div>
-        <div style="background:#ffffff;border:1px solid rgba(28,26,23,0.1);border-radius:16px;padding:20px;">
-          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:15px;color:#2c46b8;margin-bottom:7px;">Show both options</div>
-          <p style="margin:0;font:400 13.5px/1.55 'Inter',sans-serif;color:#45403a;">Putting the two reading orders in front of stakeholders and developers settled the question. I've done the same on every project since.</p>
+        <div class="cs-col">
+          <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 15,'wght' 640,'wdth' 92;font-size:18px;line-height:1.2;color:#2c46b8;margin-bottom:7px;">Show both options</div>
+          <p style="margin:0;font:400 15px/1.55 'Inter',sans-serif;color:#45403a;">Putting the two reading orders in front of stakeholders and developers settled the question. I've done the same on every project since.</p>
         </div>
       </div>
 
@@ -352,15 +353,14 @@
     <!-- 5 · NEXT -->
     <section id="next" data-screen-label="Next project" style="padding:clamp(40px,6vw,64px) 0 clamp(40px,6vw,64px);">
       <div data-reveal="" aria-hidden="true" style="height:1px;background:rgba(28,26,23,0.1);margin:0 0 clamp(30px,4.5vw,46px);"></div>
-      <a data-reveal="" href="eldermotion-case-study.html" style="display:block;text-decoration:none;background:#1c1a17;border-radius:22px;padding:clamp(26px,4vw,40px);box-shadow:0 20px 44px -30px rgba(28,26,23,0.7);transition:transform .35s cubic-bezier(0.34,1.56,0.64,1);" class="hov-lift">
-        <div style="font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:0.12em;text-transform:uppercase;color:#b3c4fb;margin-bottom:12px;">Next project</div>
-        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
-          <div>
-            <div style="font-family:'Bricolage Grotesque',sans-serif;font-variation-settings:'opsz' 30,'wght' 580,'wdth' 90;font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:-0.018em;color:#faf3e6;">ElderMotion</div>
-            <div style="margin-top:6px;font:400 14.5px/1.5 'Inter',sans-serif;color:rgba(250,243,230,0.7);max-width:46ch;">Community-driven, accessibility-first fitness for older adults.</div>
-          </div>
-          <span style="flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:#6686F7;color:#1c1a17;display:flex;align-items:center;justify-content:center;font-size:22px;">→</span>
+      <a data-reveal="" class="next-card cs--em" href="eldermotion-case-study.html">
+        <div>
+          <div class="next-label">Next project</div>
+          <div class="next-title">ElderMotion</div>
+          <div class="next-desc">Community-driven, accessibility-first fitness for older adults.</div>
+          <span class="shape-num next-go" data-shape-n="1">→</span>
         </div>
+        <span class="next-media cover-em"><img src="assets/slots/em-cover.webp" srcset="assets/slots/em-cover-700.webp 700w, assets/slots/em-cover.webp 1400w" sizes="(max-width: 700px) calc(100vw - 40px), 528px" alt="" width="1400" height="1400" loading="lazy"></span>
       </a>
     </section>
 
@@ -411,6 +411,6 @@
 </div>
 
 <script src="js/main.js?v=8"></script>
-<script src="js/case-study.js?v=5"></script>
+<script src="js/case-study.js?v=6"></script>
 </body>
 </html>
