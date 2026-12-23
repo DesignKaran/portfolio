@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2026-12-23T06:59:42.669Z",
+  "updatedAt": "2026-12-23T20:26:05.861Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "the feeling",
+        "artists": "Nightly",
+        "album": "wear your heart out",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e96f38bf03cdfb2f6dabf792",
+        "url": "https://open.spotify.com/track/0FZoGTWJNMUYCzcJRXe5ny",
+        "playedAt": "2026-12-23T16:53:55.499Z"
+      },
+      {
+        "name": "on your sleeve",
+        "artists": "Nightly",
+        "album": "on your sleeve",
+        "art": "https://i.scdn.co/image/ab67616d00001e02e0f33c8ecd7fca5eb75fe26a",
+        "url": "https://open.spotify.com/track/0QBh5jt7fgDkx5xEzjXUVL",
+        "playedAt": "2026-12-23T16:50:43.698Z"
+      },
       {
         "name": "No Vacancy",
         "artists": "Nightly",
@@ -50,22 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02ccce09c267ed0de652e27874",
         "url": "https://open.spotify.com/track/621lqy43LearnxAlcHjx9X",
         "playedAt": "2026-12-23T00:52:48.566Z"
-      },
-      {
-        "name": "gas station cowboy hats",
-        "artists": "Nightly",
-        "album": "songs to drive to",
-        "art": "https://i.scdn.co/image/ab67616d00001e02137999ac7d3e06a30148a7b6",
-        "url": "https://open.spotify.com/track/5DkQFNEFFLy2dxzGxlmkjM",
-        "playedAt": "2026-12-23T00:50:17.619Z"
-      },
-      {
-        "name": "BAD DREAMS",
-        "artists": "Nightly",
-        "album": "THE VOID PART 2",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d77f9406ec48fca1d5b2b636",
-        "url": "https://open.spotify.com/track/3hvYKHpBudF35iuarxzEhM",
-        "playedAt": "2026-12-23T00:46:57.315Z"
       }
     ],
     "top": [
