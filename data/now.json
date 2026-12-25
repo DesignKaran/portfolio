@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-25T00:33:39.979Z",
+  "updatedAt": "2026-12-25T07:21:16.683Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "hate my favorite band",
+        "artists": "Nightly",
+        "album": "hate my favorite band",
+        "art": "https://i.scdn.co/image/ab67616d00001e028f8cf8b4d01294f78eac6e98",
+        "url": "https://open.spotify.com/track/29xcR7huDJhjaNCeYuSoKC",
+        "playedAt": "2026-12-24T20:16:45.226Z"
+      },
       {
         "name": "Blood",
         "artists": "The Middle East",
@@ -58,14 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02c4149c0dcfd5b44342b6b298",
         "url": "https://open.spotify.com/track/1JsVSz41mZAl02GXUApmGp",
         "playedAt": "2026-12-24T13:32:02.266Z"
-      },
-      {
-        "name": "Coming Home",
-        "artists": "Leon Bridges",
-        "album": "Coming Home (Deluxe)",
-        "art": "https://i.scdn.co/image/ab67616d00001e023921e3e980d81e65f259cc78",
-        "url": "https://open.spotify.com/track/65GbQI9VDTs7vo6MJL2iJA",
-        "playedAt": "2026-12-24T13:28:06.561Z"
       }
     ],
     "top": [
