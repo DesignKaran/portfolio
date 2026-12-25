@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-25T07:21:16.683Z",
+  "updatedAt": "2026-12-25T20:28:53.506Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "God Rest Ye Merry Gentlemen (Instrumental Version)",
+        "artists": "The O'Neill Brothers Group",
+        "album": "Instrumental Christmas Carols: Harp Music for Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b57bb202673e114d1761e873",
+        "url": "https://open.spotify.com/track/6WbiV99jyuLAZtROiRzCkk",
+        "playedAt": "2026-12-25T16:05:53.937Z"
+      },
+      {
+        "name": "Angels We Have Heard on High (Instrumental Version)",
+        "artists": "The O'Neill Brothers Group",
+        "album": "Instrumental Christmas Carols: Harp Music for Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b57bb202673e114d1761e873",
+        "url": "https://open.spotify.com/track/4l4A2ud48WF5W25eZWgTlR",
+        "playedAt": "2026-12-25T15:55:18.508Z"
+      },
+      {
+        "name": "O Come All Ye Faithful (Instrumental Version)",
+        "artists": "The O'Neill Brothers Group",
+        "album": "Instrumental Christmas Carols: Harp Music for Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b57bb202673e114d1761e873",
+        "url": "https://open.spotify.com/track/6wvbKzX1X9VJ6r4pKuytec",
+        "playedAt": "2026-12-25T15:50:46.343Z"
+      },
+      {
+        "name": "Good King Wenceslas (Instrumental Version)",
+        "artists": "The O'Neill Brothers Group",
+        "album": "Instrumental Christmas Carols: Harp Music for Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b57bb202673e114d1761e873",
+        "url": "https://open.spotify.com/track/3zkVHX9dGwEpf7PtZMHE38",
+        "playedAt": "2026-12-25T15:47:35.919Z"
+      },
+      {
+        "name": "O Holy Night (Instrumental Version)",
+        "artists": "The O'Neill Brothers Group",
+        "album": "Instrumental Christmas Carols: Harp Music for Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b57bb202673e114d1761e873",
+        "url": "https://open.spotify.com/track/0ZSbtGi82OcD65DgRfw8GI",
+        "playedAt": "2026-12-25T15:43:35.165Z"
+      },
+      {
+        "name": "Away in a Manger (Instrumental Version)",
+        "artists": "The O'Neill Brothers Group",
+        "album": "Instrumental Christmas Carols: Harp Music for Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b57bb202673e114d1761e873",
+        "url": "https://open.spotify.com/track/2wof9PyijX4ZxrEMPJT3cg",
+        "playedAt": "2026-12-25T15:39:25.042Z"
+      },
+      {
+        "name": "Silent Night (Instrumental Version)",
+        "artists": "The O'Neill Brothers Group",
+        "album": "Instrumental Christmas Carols: Harp Music for Christmas",
+        "art": "https://i.scdn.co/image/ab67616d00001e02b57bb202673e114d1761e873",
+        "url": "https://open.spotify.com/track/7ID0t6KTGlkCfgXcEUycMx",
+        "playedAt": "2026-12-25T15:35:27.279Z"
+      },
       {
         "name": "hate my favorite band",
         "artists": "Nightly",
@@ -10,122 +66,9 @@
         "art": "https://i.scdn.co/image/ab67616d00001e028f8cf8b4d01294f78eac6e98",
         "url": "https://open.spotify.com/track/29xcR7huDJhjaNCeYuSoKC",
         "playedAt": "2026-12-24T20:16:45.226Z"
-      },
-      {
-        "name": "Blood",
-        "artists": "The Middle East",
-        "album": "The Recordings of the Middle East",
-        "art": "https://i.scdn.co/image/ab67616d00001e02ae0da5d21ea7fbd95e4a9b82",
-        "url": "https://open.spotify.com/track/5G9Y4QGIaIxmnWwV5JYWV1",
-        "playedAt": "2026-12-24T18:29:48.511Z"
-      },
-      {
-        "name": "It Isn’t Perfect But It Might Be - from “Bridget Jones: Mad About the Boy” Original Motion Picture Soundtrack",
-        "artists": "Olivia Dean",
-        "album": "It Isn’t Perfect But It Might Be (from “Bridget Jones: Mad About the Boy” Original Motion Picture Soundtrack)",
-        "art": "https://i.scdn.co/image/ab67616d00001e023af34b93a5eb9b68b62c6aab",
-        "url": "https://open.spotify.com/track/1wsLt0uxVHxUMXfwfI6Gsn",
-        "playedAt": "2026-12-24T18:24:21.008Z"
-      },
-      {
-        "name": "Softly",
-        "artists": "Clairo",
-        "album": "Immunity",
-        "art": "https://i.scdn.co/image/ab67616d00001e023e4fc846c2b52b9cb6ff2e1f",
-        "url": "https://open.spotify.com/track/3T5UHXDib3oiEArakaVQtM",
-        "playedAt": "2026-12-24T14:30:33.483Z"
-      },
-      {
-        "name": "Always",
-        "artists": "Daniel Caesar",
-        "album": "NEVER ENOUGH",
-        "art": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
-        "url": "https://open.spotify.com/track/2LlOeW5rVcvl3QcPNPcDus",
-        "playedAt": "2026-12-24T13:42:08.933Z"
-      },
-      {
-        "name": "MUTT",
-        "artists": "Leon Thomas",
-        "album": "MUTT",
-        "art": "https://i.scdn.co/image/ab67616d00001e027fc4fb3453f841652d2e4814",
-        "url": "https://open.spotify.com/track/2uvE4L5ZsYKpv8hbK4TIOt",
-        "playedAt": "2026-12-24T13:39:21.871Z"
-      },
-      {
-        "name": "Vodka Cranberry",
-        "artists": "Conan Gray",
-        "album": "Vodka Cranberry",
-        "art": "https://i.scdn.co/image/ab67616d00001e0248433bb115b85cc2246f16c1",
-        "url": "https://open.spotify.com/track/6Ql76QUTIXajTh9cVjrAZl",
-        "playedAt": "2026-12-24T13:36:08.458Z"
-      },
-      {
-        "name": "Youuu",
-        "artists": "COIN",
-        "album": "Dreamland",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c4149c0dcfd5b44342b6b298",
-        "url": "https://open.spotify.com/track/1JsVSz41mZAl02GXUApmGp",
-        "playedAt": "2026-12-24T13:32:02.266Z"
       }
     ],
-    "top": [
-      {
-        "name": "War Pigs / Luke's Wall - 2012 - Remaster",
-        "artists": "Black Sabbath",
-        "album": "Paranoid (Remaster)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
-      },
-      {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
-      },
-      {
-        "name": "hate that i made you love me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
-      },
-      {
-        "name": "Baby Steps",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
-      },
-      {
-        "name": "petal",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
-      },
-      {
-        "name": "So Easy (To Fall In Love)",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397"
-      },
-      {
-        "name": "Nice To Each Other",
-        "artists": "Olivia Dean",
-        "album": "Nice To Each Other",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a9e75099d7065c71cc7ede72",
-        "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l"
-      },
-      {
-        "name": "Man I Need",
-        "artists": "Olivia Dean",
-        "album": "Man I Need",
-        "art": "https://i.scdn.co/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-        "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX"
-      }
-    ],
+    "top": [],
     "genres": [
       "Pop",
       "Rock",
