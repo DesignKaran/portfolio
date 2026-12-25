@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2026-12-24T14:46:16.340Z",
+  "updatedAt": "2026-12-25T00:33:39.979Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "Blood",
+        "artists": "The Middle East",
+        "album": "The Recordings of the Middle East",
+        "art": "https://i.scdn.co/image/ab67616d00001e02ae0da5d21ea7fbd95e4a9b82",
+        "url": "https://open.spotify.com/track/5G9Y4QGIaIxmnWwV5JYWV1",
+        "playedAt": "2026-12-24T18:29:48.511Z"
+      },
+      {
+        "name": "It Isn’t Perfect But It Might Be - from “Bridget Jones: Mad About the Boy” Original Motion Picture Soundtrack",
+        "artists": "Olivia Dean",
+        "album": "It Isn’t Perfect But It Might Be (from “Bridget Jones: Mad About the Boy” Original Motion Picture Soundtrack)",
+        "art": "https://i.scdn.co/image/ab67616d00001e023af34b93a5eb9b68b62c6aab",
+        "url": "https://open.spotify.com/track/1wsLt0uxVHxUMXfwfI6Gsn",
+        "playedAt": "2026-12-24T18:24:21.008Z"
+      },
       {
         "name": "Softly",
         "artists": "Clairo",
@@ -10,6 +26,14 @@
         "art": "https://i.scdn.co/image/ab67616d00001e023e4fc846c2b52b9cb6ff2e1f",
         "url": "https://open.spotify.com/track/3T5UHXDib3oiEArakaVQtM",
         "playedAt": "2026-12-24T14:30:33.483Z"
+      },
+      {
+        "name": "Always",
+        "artists": "Daniel Caesar",
+        "album": "NEVER ENOUGH",
+        "art": "https://i.scdn.co/image/ab67616d00001e027c68face1dc58127f3a7b1cc",
+        "url": "https://open.spotify.com/track/2LlOeW5rVcvl3QcPNPcDus",
+        "playedAt": "2026-12-24T13:42:08.933Z"
       },
       {
         "name": "MUTT",
@@ -42,30 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e023921e3e980d81e65f259cc78",
         "url": "https://open.spotify.com/track/65GbQI9VDTs7vo6MJL2iJA",
         "playedAt": "2026-12-24T13:28:06.561Z"
-      },
-      {
-        "name": "San Francisco",
-        "artists": "The Mowgli's",
-        "album": "Waiting For The Dawn",
-        "art": "https://i.scdn.co/image/ab67616d00001e02788567ccc4d13d0f4a8474d6",
-        "url": "https://open.spotify.com/track/5RRWirYSE08FPKD6Mx4v0V",
-        "playedAt": "2026-12-24T13:24:39.661Z"
-      },
-      {
-        "name": "All the Pretty Girls",
-        "artists": "KALEO",
-        "album": "A/B",
-        "art": "https://i.scdn.co/image/ab67616d00001e02f793a842c1642b09a768a63b",
-        "url": "https://open.spotify.com/track/0QQIhT6PtJ5glyn4HKNKQ6",
-        "playedAt": "2026-12-24T13:21:46.059Z"
-      },
-      {
-        "name": "Flowers In Your Hair",
-        "artists": "The Lumineers",
-        "album": "The Lumineers",
-        "art": "https://i.scdn.co/image/ab67616d00001e02f350c13195ce048876b5fea4",
-        "url": "https://open.spotify.com/track/5PbdVk09VHHcvGa0pX86RP",
-        "playedAt": "2026-12-24T13:17:15.638Z"
       }
     ],
     "top": [
