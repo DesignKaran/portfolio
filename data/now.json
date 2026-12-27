@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-27T02:12:52.456Z",
+  "updatedAt": "2026-12-27T09:10:30.358Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "The Happiest Time Of The Year",
+        "artists": "Christmas Jazz",
+        "album": "More Christmas Jazz",
+        "art": "https://i.scdn.co/image/ab67616d00001e024b476bc6e073c0e7cadaefa2",
+        "url": "https://open.spotify.com/track/4y6SWjvr9j10PU60GWneVI",
+        "playedAt": "2026-12-27T02:19:02.110Z"
+      },
       {
         "name": "We Wish You A Merry Christmas",
         "artists": "Christmas Jazz",
@@ -58,14 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e024b476bc6e073c0e7cadaefa2",
         "url": "https://open.spotify.com/track/03I6JFVJ7boXD0VBfqYY64",
         "playedAt": "2026-12-27T01:53:53.969Z"
-      },
-      {
-        "name": "Hanukkah Blessings",
-        "artists": "Christmas Jazz",
-        "album": "Hanukkah Jazz",
-        "art": "https://i.scdn.co/image/ab67616d00001e027108f7683b7608cf2cd2b92c",
-        "url": "https://open.spotify.com/track/6E42yc1CQ5wqd4x5aYOwne",
-        "playedAt": "2026-12-27T01:52:20.177Z"
       }
     ],
     "top": [
