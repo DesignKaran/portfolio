@@ -1,8 +1,40 @@
 {
-  "updatedAt": "2026-12-27T09:10:30.358Z",
+  "updatedAt": "2026-12-29T17:41:06.219Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "kiss me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw",
+        "playedAt": "2026-12-29T13:35:16.974Z"
+      },
+      {
+        "name": "stay",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY",
+        "playedAt": "2026-12-29T13:33:00.652Z"
+      },
+      {
+        "name": "nowhere, nobody",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/5JbnupagBhD0AanbkCELdH",
+        "playedAt": "2026-12-29T13:30:31.748Z"
+      },
+      {
+        "name": "Coming Up Roses",
+        "artists": "Harry Styles",
+        "album": "Kiss All The Time. Disco, Occasionally.",
+        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
+        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
+        "playedAt": "2026-12-29T13:23:40.025Z"
+      },
       {
         "name": "The Happiest Time Of The Year",
         "artists": "Christmas Jazz",
@@ -34,38 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02592822c9db95ecbfd4733b58",
         "url": "https://open.spotify.com/track/0Jpx9LCaksebW4VdaJXj3F",
         "playedAt": "2026-12-27T02:04:59.491Z"
-      },
-      {
-        "name": "Greensleeves (What Child Is This?)",
-        "artists": "Christmas Jazz",
-        "album": "Vol. 3/4",
-        "art": "https://i.scdn.co/image/ab67616d00001e02592822c9db95ecbfd4733b58",
-        "url": "https://open.spotify.com/track/3rWYECQkCwHhZkTbKtwJs2",
-        "playedAt": "2026-12-27T02:02:25.251Z"
-      },
-      {
-        "name": "Joy To The World",
-        "artists": "Christmas Jazz",
-        "album": "Vol. 3/4",
-        "art": "https://i.scdn.co/image/ab67616d00001e02592822c9db95ecbfd4733b58",
-        "url": "https://open.spotify.com/track/0tR5uC4WRT0ZX2HUBx8TDA",
-        "playedAt": "2026-12-27T01:58:44.659Z"
-      },
-      {
-        "name": "O Little Town Of Bethlehem",
-        "artists": "Christmas Jazz",
-        "album": "Vol. 3/4",
-        "art": "https://i.scdn.co/image/ab67616d00001e02592822c9db95ecbfd4733b58",
-        "url": "https://open.spotify.com/track/4ZQZfjpiHXZ9aq0u8VcIx6",
-        "playedAt": "2026-12-27T01:56:32.360Z"
-      },
-      {
-        "name": "Christmas Time In The City",
-        "artists": "Christmas Jazz",
-        "album": "More Christmas Jazz",
-        "art": "https://i.scdn.co/image/ab67616d00001e024b476bc6e073c0e7cadaefa2",
-        "url": "https://open.spotify.com/track/03I6JFVJ7boXD0VBfqYY64",
-        "playedAt": "2026-12-27T01:53:53.969Z"
       }
     ],
     "top": [
@@ -75,13 +75,6 @@
         "album": "Paranoid (Remaster)",
         "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
         "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
-      },
-      {
-        "name": "A Couple Minutes",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk"
       },
       {
         "name": "hate that i made you love me",
@@ -105,18 +98,18 @@
         "url": "https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY"
       },
       {
-        "name": "back to friends",
-        "artists": "sombr",
-        "album": "I Barely Know Her",
-        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
-        "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe"
+        "name": "kiss me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw"
       },
       {
-        "name": "Baby Steps",
-        "artists": "Olivia Dean",
-        "album": "The Art of Loving",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-        "url": "https://open.spotify.com/track/5SruEBX3KpgpDvEcIuN53P"
+        "name": "stay",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY"
       },
       {
         "name": "Santa Tell Me",
@@ -124,6 +117,13 @@
         "album": "Santa Tell Me",
         "art": "https://i.scdn.co/image/ab67616d00001e02a1db745e63940bc06985dea5",
         "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
+      },
+      {
+        "name": "sweetener",
+        "artists": "Ariana Grande",
+        "album": "Sweetener",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
+        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
       }
     ],
     "genres": [
