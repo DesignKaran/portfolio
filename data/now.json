@@ -1,71 +1,71 @@
 {
-  "updatedAt": "2026-12-29T17:41:06.219Z",
+  "updatedAt": "2026-12-29T23:01:48.005Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "bad thing (bunny hop)",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
+        "playedAt": "2026-12-29T21:55:58.155Z"
+      },
+      {
+        "name": "freak",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/6QhsCYcFdfyMbPWCiViI8K",
+        "playedAt": "2026-12-29T21:52:29.616Z"
+      },
       {
         "name": "kiss me",
         "artists": "Ariana Grande",
         "album": "petal",
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw",
-        "playedAt": "2026-12-29T13:35:16.974Z"
+        "playedAt": "2026-12-29T21:49:09.339Z"
       },
       {
-        "name": "stay",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY",
-        "playedAt": "2026-12-29T13:33:00.652Z"
+        "name": "Fake Plastic Trees",
+        "artists": "Radiohead",
+        "album": "The Bends",
+        "art": "https://i.scdn.co/image/ab67616d00001e029293c743fa542094336c5e12",
+        "url": "https://open.spotify.com/track/73CKjW3vsUXRpy3NnX4H7F",
+        "playedAt": "2026-12-29T18:27:52.631Z"
       },
       {
-        "name": "nowhere, nobody",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/5JbnupagBhD0AanbkCELdH",
-        "playedAt": "2026-12-29T13:30:31.748Z"
+        "name": "B.Y.O.B.",
+        "artists": "System Of A Down",
+        "album": "Mezmerize",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c65f8d04502eeddbdd61fa71",
+        "url": "https://open.spotify.com/track/0EYOdF5FCkgOJJla8DI2Md",
+        "playedAt": "2026-12-29T18:23:01.433Z"
       },
       {
-        "name": "Coming Up Roses",
-        "artists": "Harry Styles",
-        "album": "Kiss All The Time. Disco, Occasionally.",
-        "art": "https://i.scdn.co/image/ab67616d00001e0274959140f550b11049c18a38",
-        "url": "https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ",
-        "playedAt": "2026-12-29T13:23:40.025Z"
+        "name": "Chop Suey!",
+        "artists": "System Of A Down",
+        "album": "Toxicity",
+        "art": "https://i.scdn.co/image/ab67616d00001e0207bc7d2a745636c356b4d0aa",
+        "url": "https://open.spotify.com/track/2DlHlPMa4M17kufBvI2lEN",
+        "playedAt": "2026-12-29T18:18:45.525Z"
       },
       {
-        "name": "The Happiest Time Of The Year",
-        "artists": "Christmas Jazz",
-        "album": "More Christmas Jazz",
-        "art": "https://i.scdn.co/image/ab67616d00001e024b476bc6e073c0e7cadaefa2",
-        "url": "https://open.spotify.com/track/4y6SWjvr9j10PU60GWneVI",
-        "playedAt": "2026-12-27T02:19:02.110Z"
+        "name": "Toxicity",
+        "artists": "System Of A Down",
+        "album": "Toxicity",
+        "art": "https://i.scdn.co/image/ab67616d00001e0207bc7d2a745636c356b4d0aa",
+        "url": "https://open.spotify.com/track/0snQkGI5qnAmohLE7jTsTn",
+        "playedAt": "2026-12-29T18:15:14.732Z"
       },
       {
-        "name": "We Wish You A Merry Christmas",
-        "artists": "Christmas Jazz",
-        "album": "Christmas Jazz",
-        "art": "https://i.scdn.co/image/ab67616d00001e02774c80792d710771a94b7165",
-        "url": "https://open.spotify.com/track/0gaJ6LdoykCQL5507YQISB",
-        "playedAt": "2026-12-27T02:09:11.732Z"
-      },
-      {
-        "name": "The First Noel",
-        "artists": "Christmas Jazz",
-        "album": "Vol. 3/4",
-        "art": "https://i.scdn.co/image/ab67616d00001e02592822c9db95ecbfd4733b58",
-        "url": "https://open.spotify.com/track/3LbLFVuEuBwGVBPz6U0hd3",
-        "playedAt": "2026-12-27T02:07:08.806Z"
-      },
-      {
-        "name": "God Rest Ye Merry Gentlemen",
-        "artists": "Christmas Jazz",
-        "album": "Vol. 3/4",
-        "art": "https://i.scdn.co/image/ab67616d00001e02592822c9db95ecbfd4733b58",
-        "url": "https://open.spotify.com/track/0Jpx9LCaksebW4VdaJXj3F",
-        "playedAt": "2026-12-27T02:04:59.491Z"
+        "name": "Aerials",
+        "artists": "System Of A Down",
+        "album": "Toxicity",
+        "art": "https://i.scdn.co/image/ab67616d00001e0207bc7d2a745636c356b4d0aa",
+        "url": "https://open.spotify.com/track/4e9eGQYsOiBcftrWXwsVco",
+        "playedAt": "2026-12-29T18:11:35.331Z"
       }
     ],
     "top": [
@@ -75,6 +75,13 @@
         "album": "Paranoid (Remaster)",
         "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
         "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
+      },
+      {
+        "name": "kiss me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw"
       },
       {
         "name": "hate that i made you love me",
@@ -96,13 +103,6 @@
         "album": "The Reason (20th Anniversary)",
         "art": "https://i.scdn.co/image/ab67616d00001e0294f8b5f85bad2c8affe6cc7d",
         "url": "https://open.spotify.com/track/5B5eTk7DF8KVp1zpQoY1XY"
-      },
-      {
-        "name": "kiss me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw"
       },
       {
         "name": "stay",
