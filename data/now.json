@@ -1,8 +1,40 @@
 {
-  "updatedAt": "2026-12-31T15:35:23.354Z",
+  "updatedAt": "2026-12-31T21:41:44.762Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
+      {
+        "name": "honeybee",
+        "artists": "Olivia Rodrigo",
+        "album": "you seem pretty sad for a girl so in love",
+        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
+        "url": "https://open.spotify.com/track/4kX7xkopoXZCfE1D6fNwl2",
+        "playedAt": "2026-12-31T18:33:22.085Z"
+      },
+      {
+        "name": "we never dated",
+        "artists": "sombr",
+        "album": "I Barely Know Her",
+        "art": "https://i.scdn.co/image/ab67616d00001e024229702de91cb3d3a4383302",
+        "url": "https://open.spotify.com/track/0t1fdMrn7JOg9DDsT95bxt",
+        "playedAt": "2026-12-31T18:32:38.983Z"
+      },
+      {
+        "name": "Vodka Cranberry",
+        "artists": "Conan Gray",
+        "album": "Wishbone",
+        "art": "https://i.scdn.co/image/ab67616d00001e029939165f617ebca847c4ac10",
+        "url": "https://open.spotify.com/track/6qGVKjUodwfWPg4ZzZiA6S",
+        "playedAt": "2026-12-31T18:29:21.523Z"
+      },
+      {
+        "name": "Die For You (with Ariana Grande) - Remix",
+        "artists": "The Weeknd, Ariana Grande",
+        "album": "Starboy (Deluxe)",
+        "art": "https://i.scdn.co/image/ab67616d00001e028ad8f5243d6534e03b656c8b",
+        "url": "https://open.spotify.com/track/4W4fNrZYkobj539TOWsLO2",
+        "playedAt": "2026-12-30T23:22:45.807Z"
+      },
       {
         "name": "Angel Of My Dreams",
         "artists": "JADE",
@@ -34,38 +66,6 @@
         "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
         "url": "https://open.spotify.com/track/2aL4lMGhWdPpyPL6COPou7",
         "playedAt": "2026-12-30T23:10:51.206Z"
-      },
-      {
-        "name": "stupid song",
-        "artists": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
-        "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
-        "playedAt": "2026-12-30T23:07:26.508Z"
-      },
-      {
-        "name": "Homewrecker",
-        "artists": "sombr",
-        "album": "Homewrecker",
-        "art": "https://i.scdn.co/image/ab67616d00001e029a8d41dca4c7d0ef23d76dd7",
-        "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z",
-        "playedAt": "2026-12-30T23:03:56.298Z"
-      },
-      {
-        "name": "Normal Girl",
-        "artists": "SZA",
-        "album": "Ctrl",
-        "art": "https://i.scdn.co/image/ab67616d00001e0206d56b057cce5797538a16d5",
-        "url": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
-        "playedAt": "2026-12-30T23:00:26.806Z"
-      },
-      {
-        "name": "DAISIES",
-        "artists": "Justin Bieber",
-        "album": "SWAG",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
-        "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
-        "playedAt": "2026-12-30T22:56:12.702Z"
       }
     ],
     "top": [
