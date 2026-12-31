@@ -1,88 +1,74 @@
 {
-  "updatedAt": "2026-12-30T03:36:50.499Z",
+  "updatedAt": "2026-12-31T00:24:05.270Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
       {
-        "name": "bad thing (bunny hop)",
+        "name": "Angel Of My Dreams",
+        "artists": "JADE",
+        "album": "THAT'S SHOWBIZ BABY!",
+        "art": "https://i.scdn.co/image/ab67616d00001e027b08557c87f65f674d141953",
+        "url": "https://open.spotify.com/track/3Zu0AWO9PN2lP2kCls5mkq",
+        "playedAt": "2026-12-30T23:22:12.917Z"
+      },
+      {
+        "name": "Close Up",
+        "artists": "Olivia Dean",
+        "album": "The Art of Loving",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a336bfb6d40bbd90a507417",
+        "url": "https://open.spotify.com/track/15yaPgTazHHemSnHYYl8HO",
+        "playedAt": "2026-12-30T23:17:16.708Z"
+      },
+      {
+        "name": "goodnight n go",
         "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/4zmXWmILSBkn7gTvIyCiNi",
-        "playedAt": "2026-12-29T21:55:58.155Z"
+        "album": "Sweetener",
+        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
+        "url": "https://open.spotify.com/track/14kYOiFVPb7E7NfFbqhdln",
+        "playedAt": "2026-12-30T23:14:01.206Z"
       },
       {
-        "name": "freak",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/6QhsCYcFdfyMbPWCiViI8K",
-        "playedAt": "2026-12-29T21:52:29.616Z"
+        "name": "Soft Spot",
+        "artists": "keshi",
+        "album": "Requiem",
+        "art": "https://i.scdn.co/image/ab67616d00001e02617997bc09bb7fa23624eff5",
+        "url": "https://open.spotify.com/track/2aL4lMGhWdPpyPL6COPou7",
+        "playedAt": "2026-12-30T23:10:51.206Z"
       },
       {
-        "name": "kiss me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw",
-        "playedAt": "2026-12-29T21:49:09.339Z"
+        "name": "stupid song",
+        "artists": "Olivia Rodrigo",
+        "album": "you seem pretty sad for a girl so in love",
+        "art": "https://i.scdn.co/image/ab67616d00001e026949b83f85d782b21ce70583",
+        "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
+        "playedAt": "2026-12-30T23:07:26.508Z"
       },
       {
-        "name": "Fake Plastic Trees",
-        "artists": "Radiohead",
-        "album": "The Bends",
-        "art": "https://i.scdn.co/image/ab67616d00001e029293c743fa542094336c5e12",
-        "url": "https://open.spotify.com/track/73CKjW3vsUXRpy3NnX4H7F",
-        "playedAt": "2026-12-29T18:27:52.631Z"
+        "name": "Homewrecker",
+        "artists": "sombr",
+        "album": "Homewrecker",
+        "art": "https://i.scdn.co/image/ab67616d00001e029a8d41dca4c7d0ef23d76dd7",
+        "url": "https://open.spotify.com/track/7tICCrK3CcyRFKza7yrR0z",
+        "playedAt": "2026-12-30T23:03:56.298Z"
       },
       {
-        "name": "B.Y.O.B.",
-        "artists": "System Of A Down",
-        "album": "Mezmerize",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c65f8d04502eeddbdd61fa71",
-        "url": "https://open.spotify.com/track/0EYOdF5FCkgOJJla8DI2Md",
-        "playedAt": "2026-12-29T18:23:01.433Z"
+        "name": "Normal Girl",
+        "artists": "SZA",
+        "album": "Ctrl",
+        "art": "https://i.scdn.co/image/ab67616d00001e0206d56b057cce5797538a16d5",
+        "url": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
+        "playedAt": "2026-12-30T23:00:26.806Z"
       },
       {
-        "name": "Chop Suey!",
-        "artists": "System Of A Down",
-        "album": "Toxicity",
-        "art": "https://i.scdn.co/image/ab67616d00001e0207bc7d2a745636c356b4d0aa",
-        "url": "https://open.spotify.com/track/2DlHlPMa4M17kufBvI2lEN",
-        "playedAt": "2026-12-29T18:18:45.525Z"
-      },
-      {
-        "name": "Toxicity",
-        "artists": "System Of A Down",
-        "album": "Toxicity",
-        "art": "https://i.scdn.co/image/ab67616d00001e0207bc7d2a745636c356b4d0aa",
-        "url": "https://open.spotify.com/track/0snQkGI5qnAmohLE7jTsTn",
-        "playedAt": "2026-12-29T18:15:14.732Z"
-      },
-      {
-        "name": "Aerials",
-        "artists": "System Of A Down",
-        "album": "Toxicity",
-        "art": "https://i.scdn.co/image/ab67616d00001e0207bc7d2a745636c356b4d0aa",
-        "url": "https://open.spotify.com/track/4e9eGQYsOiBcftrWXwsVco",
-        "playedAt": "2026-12-29T18:11:35.331Z"
+        "name": "DAISIES",
+        "artists": "Justin Bieber",
+        "album": "SWAG",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d65c4773bc5061fd27facc5b",
+        "url": "https://open.spotify.com/track/5BZsQlgw21vDOAjoqkNgKb",
+        "playedAt": "2026-12-30T22:56:12.702Z"
       }
     ],
     "top": [
-      {
-        "name": "War Pigs / Luke's Wall - 2012 - Remaster",
-        "artists": "Black Sabbath",
-        "album": "Paranoid (Remaster)",
-        "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
-        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
-      },
-      {
-        "name": "kiss me",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw"
-      },
       {
         "name": "hate that i made you love me",
         "artists": "Ariana Grande",
@@ -96,6 +82,27 @@
         "album": "petal",
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
+      },
+      {
+        "name": "kiss me",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0lok0VDJn0zRvHLBCITSSw"
+      },
+      {
+        "name": "big feelings",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/6MFSqc8pzXlwfzXqWZEKd4"
+      },
+      {
+        "name": "War Pigs / Luke's Wall - 2012 - Remaster",
+        "artists": "Black Sabbath",
+        "album": "Paranoid (Remaster)",
+        "art": "https://i.scdn.co/image/ab67616d00001e02d5fccf9ce08b6a1e7d12a222",
+        "url": "https://open.spotify.com/track/2rd9ETlulTbz6BYZcdvIE1"
       },
       {
         "name": "The Reason",
@@ -112,18 +119,11 @@
         "url": "https://open.spotify.com/track/0QltPqkR4dnhbINyBOU5SY"
       },
       {
-        "name": "Santa Tell Me",
+        "name": "warning signs (interlude)",
         "artists": "Ariana Grande",
-        "album": "Santa Tell Me",
-        "art": "https://i.scdn.co/image/ab67616d00001e02a1db745e63940bc06985dea5",
-        "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb"
-      },
-      {
-        "name": "sweetener",
-        "artists": "Ariana Grande",
-        "album": "Sweetener",
-        "art": "https://i.scdn.co/image/ab67616d00001e02c3af0c2355c24ed7023cd394",
-        "url": "https://open.spotify.com/track/70khXICDeTTxgYtw3EysKH"
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/0cJRr7kw5FkV5e8ejEB2j6"
       }
     ],
     "genres": [
@@ -204,7 +204,7 @@
         "title": "Interstellar",
         "year": 2014,
         "url": "https://letterboxd.com/film/interstellar/",
-        "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        "poster": null
       },
       {
         "title": "Before Sunrise",
