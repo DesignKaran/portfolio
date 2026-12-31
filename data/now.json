@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:01:15.187Z",
+  "updatedAt": "2026-12-31T15:35:23.354Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
@@ -216,7 +216,7 @@
         "title": "Eternal Sunshine of the Spotless Mind",
         "year": 2004,
         "url": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/",
-        "poster": null
+        "poster": "https://upload.wikimedia.org/wikipedia/en/a/a4/Eternal_Sunshine_of_the_Spotless_Mind.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
       }
     ]
   }
