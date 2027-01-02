@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:56:37.936Z",
+  "updatedAt": "2027-01-02T12:30:30.450Z",
   "spotify": {
     "nowPlaying": null,
     "recent": [
@@ -70,18 +70,18 @@
     ],
     "top": [
       {
-        "name": "petal",
-        "artists": "Ariana Grande",
-        "album": "petal",
-        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
-        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
-      },
-      {
         "name": "hate that i made you love me",
         "artists": "Ariana Grande",
         "album": "petal",
         "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
         "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
+      },
+      {
+        "name": "petal",
+        "artists": "Ariana Grande",
+        "album": "petal",
+        "art": "https://i.scdn.co/image/ab67616d00001e028baf677ee2d8dda6cc9fcbd7",
+        "url": "https://open.spotify.com/track/70pVCVMGjmIWPbWXDwf11e"
       },
       {
         "name": "kiss me",
